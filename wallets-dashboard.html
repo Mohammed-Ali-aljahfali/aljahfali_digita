@@ -84,7 +84,20 @@
         <!-- Tab 1: Identity & Theme -->
         <section class="dash-panel" id="tabIdentity" role="tabpanel">
           <h2>هوية صفحتك ومظهرها</h2>
-          <p class="dash-panel-sub">البيانات التي تظهر لعملائك أعلى صفحة الدفع وعلى بطاقة باركود QR.</p>
+          <p class="dash-panel-sub">ارفع شعار متجرك وأدخل البيانات التي تظهر لعملائك أعلى صفحة الدفع وعلى بطاقة باركود QR.</p>
+
+          <div class="logo-upload-box">
+            <div class="logo-preview-thumb" id="logoPreviewBox">م</div>
+            <div class="logo-upload-copy">
+              <strong>شعار المتجر (اختياري)</strong>
+              <p>يظهر أعلى صفحتك العامة وفي معاينة الجوال. يدعم PNG و JPG و WebP ويُضغط تلقائياً بأعلى جودة.</p>
+              <div class="logo-upload-actions">
+                <input id="pageLogoInput" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+                <button type="button" class="btn btn-dark btn-sm" id="uploadLogoBtn">رفع شعار المتجر</button>
+                <button type="button" class="btn btn-danger btn-sm" id="removeLogoBtn" hidden>حذف الشعار</button>
+              </div>
+            </div>
+          </div>
 
           <div class="form-grid">
             <div class="field">

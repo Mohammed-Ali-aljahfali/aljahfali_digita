@@ -24,7 +24,8 @@ const NEW_FILES = [
   'assets/js/wallets-detail.js',
   'assets/js/wallets-pay.js',
   'assets/js/wallets-dashboard.js',
-  'supabase/migrations/202612030001_wallet_hub.sql'
+  'supabase/migrations/202612030001_wallet_hub.sql',
+  'supabase/migrations/202612030002_wallet_logo.sql'
 ];
 
 async function openWalletPage(t, filename, { query = '', storage = {} } = {}) {
@@ -185,6 +186,10 @@ test('pay.html renders official Al-Jahfali page, currency filters, multi-branch 
   const sarCount = h.document.querySelectorAll('.pay-wallet-card').length;
   assert(sarCount >= 2 && sarCount < 8);
 
+  // Verify EVERY wallet card has clean "التفاصيل" button and ZERO download icon buttons
+  assert.equal(h.document.querySelectorAll('.pay-dl-icon-btn').length, 0, 'No download icon buttons should appear on pay.html cards');
+  assert.equal(h.document.querySelectorAll('.pay-details-btn').length, h.document.querySelectorAll('.pay-wallet-card').length);
+
   // Reset to ALL and open branch modal on a multi-branch wallet
   h.document.querySelector('[data-pay-currency="ALL"]').click();
   const branchBtn = h.document.querySelector('[data-open-branches]');
@@ -252,6 +257,7 @@ test('PostgreSQL RLS migration 202612030001_wallet_hub.sql installs cleanly and 
   try {
     const baseMigration = fs.readFileSync(path.join(root, 'supabase/migrations/202611250001_secure_store.sql'), 'utf8');
     const walletMigration = fs.readFileSync(path.join(root, 'supabase/migrations/202612030001_wallet_hub.sql'), 'utf8');
+    const logoMigration = fs.readFileSync(path.join(root, 'supabase/migrations/202612030002_wallet_logo.sql'), 'utf8');
 
     const alice = '00000000-0000-4000-a000-000000000012';
     const bob = '00000000-0000-4000-a000-000000000013';
@@ -270,8 +276,10 @@ test('PostgreSQL RLS migration 202612030001_wallet_hub.sql installs cleanly and 
     `);
     await db.exec(baseMigration);
     await db.exec(walletMigration);
-    // Re-run migration to confirm idempotency
+    await db.exec(logoMigration);
+    // Re-run migrations to confirm idempotency
     await db.exec(walletMigration);
+    await db.exec(logoMigration);
 
     await db.query('INSERT INTO auth.users(id, email) VALUES($1, $2), ($3, $4)', [alice, 'alice@test.ye', bob, 'bob@test.ye']);
 
@@ -279,11 +287,12 @@ test('PostgreSQL RLS migration 202612030001_wallet_hub.sql installs cleanly and 
     await db.query("SELECT set_config('request.jwt.claim.sub', $1, false)", [alice]);
     await db.exec('SET ROLE authenticated');
 
+    const sampleLogo = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==';
     const ins = await db.query(`
-      INSERT INTO public.wallet_pages(user_id, slug, title, beneficiary, whatsapp)
-      VALUES($1, 'alice-shop', 'متجر أليس', 'أليس اليماني', '967771234567')
+      INSERT INTO public.wallet_pages(user_id, slug, title, beneficiary, logo_url, whatsapp)
+      VALUES($1, 'alice-shop', 'متجر أليس', 'أليس اليماني', $2, '967771234567')
       RETURNING id
-    `, [alice]);
+    `, [alice, sampleLogo]);
     const pageId = ins.rows[0].id;
 
     const savedCount = await db.query(
@@ -313,6 +322,7 @@ test('PostgreSQL RLS migration 202612030001_wallet_hub.sql installs cleanly and 
     const pub = (await db.query("SELECT public.get_public_wallet_page('alice-shop') AS data")).rows[0].data;
     assert.equal(pub.slug, 'alice-shop');
     assert.equal(pub.title, 'متجر أليس');
+    assert.equal(pub.logo_url, sampleLogo);
     assert.equal(pub.user_id, undefined, 'user_id must never be leaked publicly');
     assert.equal(pub.entries.length, 1, 'Disabled wallet entries must not be exposed publicly');
     assert.equal(pub.entries[0].wallet_id, 'jaib');

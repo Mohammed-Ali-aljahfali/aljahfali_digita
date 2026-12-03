@@ -90,6 +90,14 @@
     };
   }
 
+  function sanitizeLogoUrl(raw) {
+    const val = String(raw || '').trim();
+    if (!val || val.length > 115000) return '';
+    if (/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(val)) return val;
+    if (/^assets\/[A-Za-z0-9_./-]+\.(png|jpg|jpeg|webp)$/i.test(val)) return val;
+    return '';
+  }
+
   function sanitizePage(raw) {
     const p = raw && typeof raw === 'object' ? raw : {};
     const slug = sanitizeSlug(p.slug) || 'my-store';
@@ -100,6 +108,7 @@
       title: String(p.title || 'متجري').trim().slice(0, 80) || 'متجري',
       subtitle: String(p.subtitle || 'اختر المحفظة المناسبة للتحويل المباشر').trim().slice(0, 120),
       beneficiary: String(p.beneficiary || '').trim().slice(0, 80),
+      logo_url: sanitizeLogoUrl(p.logo_url),
       whatsapp: sanitizePhone(p.whatsapp),
       notice: String(p.notice || 'تأكد من مطابقة اسم المستفيد قبل إتمام التحويل').trim().slice(0, 140),
       theme: p.theme === 'dark' ? 'dark' : 'light',
@@ -338,6 +347,7 @@
             title: p.title,
             subtitle: p.subtitle,
             beneficiary: p.beneficiary,
+            logo_url: p.logo_url || '',
             whatsapp: p.whatsapp,
             notice: p.notice,
             theme: p.default_theme,
@@ -419,6 +429,7 @@
         title: clean.title,
         subtitle: clean.subtitle,
         beneficiary: clean.beneficiary,
+        logo_url: clean.logo_url || '',
         whatsapp: clean.whatsapp,
         notice: clean.notice,
         default_theme: clean.theme,
@@ -497,6 +508,7 @@
               title: d.title,
               subtitle: d.subtitle,
               beneficiary: d.beneficiary,
+              logo_url: d.logo_url || '',
               whatsapp: d.whatsapp,
               notice: d.notice,
               theme: d.default_theme,
@@ -648,6 +660,7 @@
     sanitizeSlug,
     sanitizeNumber,
     sanitizePhone,
+    sanitizeLogoUrl,
     sanitizePage,
     uid,
     generateShortSlug,

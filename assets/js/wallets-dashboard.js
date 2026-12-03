@@ -73,12 +73,79 @@
     pageData.layout = $('pageLayout').value === 'two' ? 'two' : 'one';
   }
 
+  function renderLogoUI() {
+    const thumb = $('logoPreviewBox');
+    const removeBtn = $('removeLogoBtn');
+    const liveAvatar = $('livePreviewAvatar');
+    const logoUrl = store.sanitizeLogoUrl ? store.sanitizeLogoUrl(pageData?.logo_url) : '';
+    const initial = (pageData?.title || 'م').trim().charAt(0);
+
+    if (thumb) {
+      if (logoUrl) {
+        thumb.innerHTML = `<img src="${store.escapeHtml(logoUrl)}" alt="شعار المتجر">`;
+      } else {
+        thumb.textContent = initial;
+      }
+    }
+    if (removeBtn) removeBtn.hidden = !logoUrl;
+    if (liveAvatar) {
+      if (logoUrl) {
+        liveAvatar.innerHTML = `<img src="${store.escapeHtml(logoUrl)}" alt="شعار المتجر">`;
+      } else {
+        liveAvatar.textContent = initial;
+      }
+    }
+  }
+
+  function compressLogoFile(file) {
+    return new Promise((resolve, reject) => {
+      if (!file || !/^image\/(png|jpeg|webp)$/.test(file.type)) {
+        return reject(new Error('اختر صورة بصيغة PNG أو JPG أو WebP فقط.'));
+      }
+      if (file.size > 5 * 1024 * 1024) {
+        return reject(new Error('حجم الصورة كبير جداً (الحد الأقصى 5 ميجابايت).'));
+      }
+      const reader = new window.FileReader();
+      reader.onerror = () => reject(new Error('تعذر قراءة ملف الصورة.'));
+      reader.onload = () => {
+        const img = new window.Image();
+        img.onerror = () => reject(new Error('الملف لا يحتوي على صورة صالحة.'));
+        img.onload = () => {
+          const maxDim = 256;
+          const canvas = window.document.createElement('canvas');
+          canvas.width = maxDim;
+          canvas.height = maxDim;
+          const ctx = canvas.getContext('2d');
+          ctx.clearRect(0, 0, maxDim, maxDim);
+          const scale = Math.min(maxDim / img.width, maxDim / img.height);
+          const w = Math.round(img.width * scale);
+          const h = Math.round(img.height * scale);
+          ctx.drawImage(img, Math.round((maxDim - w) / 2), Math.round((maxDim - h) / 2), w, h);
+
+          let out = canvas.toDataURL('image/webp', 0.86);
+          if (!out.startsWith('data:image/webp')) {
+            out = canvas.toDataURL('image/png');
+          }
+          if (out.length > 105000) {
+            out = canvas.toDataURL('image/jpeg', 0.8);
+          }
+          if (out.length > 110000) {
+            return reject(new Error('تعذر ضغط الشعار للحجم المناسب، اختر صورة أبسط.'));
+          }
+          resolve(out);
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
   function renderLivePreview() {
     const screen = $('livePreviewScreen');
     if (!screen || !pageData) return;
 
     screen.setAttribute('data-phone-theme', pageData.theme === 'dark' ? 'dark' : 'light');
-    $('livePreviewAvatar').textContent = (pageData.title || 'م').trim().charAt(0);
+    renderLogoUI();
     $('livePreviewTitle').textContent = pageData.title || 'متجري';
     $('livePreviewSub').textContent = pageData.subtitle || '';
 
@@ -389,6 +456,35 @@
     });
 
     $('savePageBtn').addEventListener('click', saveAll);
+
+    const logoBtn = $('uploadLogoBtn');
+    const logoInput = $('pageLogoInput');
+    const removeLogoBtn = $('removeLogoBtn');
+    if (logoBtn && logoInput) {
+      logoBtn.addEventListener('click', () => logoInput.click());
+      logoInput.addEventListener('change', async () => {
+        const file = logoInput.files && logoInput.files[0];
+        logoInput.value = '';
+        if (!file) return;
+        try {
+          const dataUrl = await compressLogoFile(file);
+          pageData.logo_url = dataUrl;
+          store.saveLocalPage(pageData);
+          renderLivePreview();
+          showToast('تم رفع شعار المتجر بنجاح! اضغط حفظ لنشره');
+        } catch (err) {
+          showNotice(err.message || 'تعذر رفع الشعار.', 'warn');
+        }
+      });
+    }
+    if (removeLogoBtn) {
+      removeLogoBtn.addEventListener('click', () => {
+        pageData.logo_url = '';
+        store.saveLocalPage(pageData);
+        renderLivePreview();
+        showToast('تم حذف الشعار');
+      });
+    }
 
     $('loadOfficialPresetBtn').addEventListener('click', () => {
       const preset = cat.createOfficialDemoPage();

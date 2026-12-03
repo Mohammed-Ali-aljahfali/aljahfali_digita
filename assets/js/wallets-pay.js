@@ -76,20 +76,14 @@
       const primaryText = activeLayout === 'two'
         ? (hasStore ? 'نسخ وفتح' : 'نسخ الرقم')
         : (hasStore ? 'نسخ الرقم وفتح المحفظة' : 'نسخ الرقم');
-      const detailUrl = `wallet.html?id=${encodeURIComponent(w.id)}&num=${encodeURIComponent(first.number)}`;
-      const secondaryBtn = multi
-        ? `<button type="button" class="pay-details-btn" data-open-branches="${store.escapeHtml(entry.id)}">التفاصيل</button>`
-        : (hasStore ? `<a class="pay-dl-icon-btn" href="${store.escapeHtml(detailUrl)}" aria-label="تفاصيل وتحميل ${store.escapeHtml(w.name)}" title="تفاصيل وتحميل ${store.escapeHtml(w.name)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>` : '');
 
       return `
         <article class="pay-wallet-card" style="--wallet-name-color:${w.nameColor || w.color}">
           <div class="pay-card-head">
-            <a href="${store.escapeHtml(detailUrl)}" class="pay-wallet-link" aria-label="${store.escapeHtml(w.name)}">
-              ${cat.renderWalletIcon(w.id, 52)}
-            </a>
+            ${cat.renderWalletIcon(w.id, 52)}
             <div class="pay-card-info">
               <div class="pay-card-title-row">
-                <h2><a href="${store.escapeHtml(detailUrl)}">${store.escapeHtml(w.name)}</a></h2>
+                <h2>${store.escapeHtml(w.name)}</h2>
                 ${multi ? `<span class="pay-branch-badge">${accounts.length} خيارات</span>` : ''}
               </div>
               <div class="pay-sub-meta">${store.escapeHtml(typeLabel)} · ${store.escapeHtml(curShort)}${benef ? ` · ${store.escapeHtml(benef)}` : ''}</div>
@@ -101,7 +95,7 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               <span>${primaryText}</span>
             </button>
-            ${secondaryBtn}
+            <button type="button" class="pay-details-btn" data-open-branches="${store.escapeHtml(entry.id)}">التفاصيل</button>
           </div>
         </article>`;
     }).join('');
@@ -123,8 +117,8 @@
     const noteBox = window.document.getElementById('branchNoteBox');
     const actionBtn = window.document.getElementById('branchCopyAction');
 
-    title.textContent = `اختر رقم ${w.name}`;
-    sub.innerHTML = `${cat.renderWalletIcon(w.id, 38)}<span>اختر الفرع أو العملة التي تريد التحويل إليها</span>`;
+    title.textContent = accounts.length > 1 ? `اختر رقم ${w.name}` : `تفاصيل ${w.name}`;
+    sub.innerHTML = `${cat.renderWalletIcon(w.id, 38)}<span>${accounts.length > 1 ? 'اختر الفرع أو الحساب الذي تريده' : 'بيانات الحساب المعتمد للتحويل'}</span>`;
 
     list.innerHTML = accounts.map((acc, idx) => {
       const selected = idx === selectedIndex;
@@ -219,7 +213,10 @@
     window.document.title = `${page.title} — صفحة الدفع الموحد | الجحفلي`;
 
     const logoBox = window.document.getElementById('payMerchantLogo');
-    if (page.is_demo || page.slug === 'aljahfali') {
+    const customLogo = store.sanitizeLogoUrl ? store.sanitizeLogoUrl(page.logo_url) : '';
+    if (customLogo) {
+      logoBox.innerHTML = `<img src="${store.escapeHtml(customLogo)}" alt="${store.escapeHtml(page.title)}">`;
+    } else if (page.is_demo || page.slug === 'aljahfali') {
       logoBox.innerHTML = '<img src="assets/logo.png" alt="شعار الجحفلي">';
     } else {
       logoBox.textContent = (page.title || 'م').trim().charAt(0);
@@ -236,14 +233,15 @@
       noticeWrap.hidden = true;
     }
 
-    const waBar = window.document.getElementById('payWaBar');
     const waLink = window.document.getElementById('payWaLink');
-    if (page.whatsapp) {
-      const msg = encodeURIComponent(`مرحباً ${page.title}، أرفق لكم صورة سند التحويل.`);
-      waLink.href = `https://wa.me/${encodeURIComponent(page.whatsapp)}?text=${msg}`;
-      waBar.hidden = false;
-    } else {
-      waBar.hidden = true;
+    if (waLink) {
+      if (page.whatsapp) {
+        const msg = encodeURIComponent(`مرحباً ${page.title}، أرفق لكم صورة سند التحويل.`);
+        waLink.href = `https://wa.me/${encodeURIComponent(page.whatsapp)}?text=${msg}`;
+        waLink.hidden = false;
+      } else {
+        waLink.hidden = true;
+      }
     }
 
     const layoutBtn = window.document.getElementById('payLayoutToggle');

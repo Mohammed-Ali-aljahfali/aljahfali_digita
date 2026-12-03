@@ -1831,10 +1831,99 @@ html[data-theme="dark"] .wd-head-copy h1 {
   box-shadow: var(--shadow-card);
 }
 
+.merchant-wa-chip {
+  margin: 12px auto 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--wa-green);
+  font-size: 13px;
+  font-weight: 700;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.merchant-wa-chip:hover {
+  border-color: var(--wa-green);
+  background: var(--success-bg);
+}
+
+.pay-powered-link {
+  font-size: 13px;
+  color: var(--muted) !important;
+  font-weight: 600 !important;
+}
+
+.pay-powered-link:hover {
+  color: var(--brand) !important;
+}
+
+.logo-upload-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--soft);
+  border: 1px dashed var(--line-strong);
+  margin-bottom: 18px;
+}
+
+.logo-preview-thumb {
+  width: 74px;
+  height: 74px;
+  border-radius: 20px;
+  background: var(--brand-solid);
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1.5px solid var(--line);
+  flex-shrink: 0;
+}
+
+.logo-preview-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.logo-upload-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.logo-upload-copy strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+
+.logo-upload-copy p {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.logo-upload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .merchant-logo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background: #ffffff;
 }
 
 .merchant-hero h1 {
