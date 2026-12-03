@@ -8,7 +8,8 @@ const server = http.createServer(async (req,res) => {
   try {
     if (!['GET','HEAD'].includes(req.method)) { res.writeHead(405); return res.end(); }
     const pathname = decodeURIComponent(new URL(req.url, `http://127.0.0.1:${port}`).pathname);
-    const relative = pathname.replace(/^\/+/, '') || 'index.html';
+    const cleaned = pathname.replace(/^\/+/, '');
+    const relative = !cleaned ? 'index.html' : (cleaned.endsWith('/') ? cleaned + 'index.html' : cleaned);
     const target = path.resolve(root, relative);
     if (!target.startsWith(root + path.sep) || relative.split(/[\\/]/).some(p => p.startsWith('.') || ['node_modules','supabase','test-results','tests','scratch','docs'].includes(p))) { res.writeHead(404); return res.end('Not found'); }
     if (!(await stat(target)).isFile()) { res.writeHead(404); return res.end('Not found'); }

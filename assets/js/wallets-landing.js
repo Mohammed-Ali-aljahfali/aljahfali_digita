@@ -143,8 +143,8 @@
 
     function tileHtml(w) {
       return `
-        <a class="wallet-tile" href="wallets-directory.html#${encodeURIComponent(w.id)}" draggable="false">
-          ${cat.renderWalletIcon(w.id, 50)}
+        <a class="wallet-tile" href="wallet.html?id=${encodeURIComponent(w.id)}" draggable="false">
+          ${cat.renderWalletIcon(w.id, 54)}
           <span>${store.escapeHtml(w.name)}</span>
         </a>`;
     }

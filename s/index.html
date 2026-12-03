@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جاري فتح صفحة المحافظ | الجحفلي</title>
+  <script>
+    (function () {
+      var raw = (window.location.search || '').replace(/^\?/, '');
+      var slug = 'aljahfali';
+      if (raw) {
+        if (raw.indexOf('=') === -1) {
+          slug = decodeURIComponent(raw);
+        } else {
+          var p = new URLSearchParams(window.location.search);
+          slug = p.get('s') || p.get('id') || 'aljahfali';
+        }
+      }
+      window.location.replace('../pay.html?s=' + encodeURIComponent(slug));
+    })();
+  </script>
+</head>
+<body>
+  <p style="font-family:Tahoma,sans-serif;text-align:center;margin-top:40px;">جاري تحويلك إلى صفحة الدفع الموحد...</p>
+</body>
+</html>

@@ -215,10 +215,15 @@
 
   function renderQrTab() {
     if (!pageData || !qr) return;
-    const shareUrl = store.buildShareUrl(pageData, Boolean(cloudUser && pageData.id));
+    const shareUrl = store.buildShareUrl(pageData);
     $('shareUrlInput').value = shareUrl;
     $('dashPosterTitle').textContent = pageData.title;
     $('dashPosterSub').textContent = pageData.subtitle || 'امسح الباركود لعرض جميع المحافظ والحسابات';
+
+    const cloudPrompt = $('qrCloudPrompt');
+    if (cloudPrompt) {
+      cloudPrompt.hidden = Boolean(cloudUser && pageData.id);
+    }
 
     $('dashQrSvgBox').innerHTML = qr.toSVG(safeQrUrl(shareUrl), {
       size: 216,

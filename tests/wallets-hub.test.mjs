@@ -10,6 +10,8 @@ const root = process.cwd();
 const NEW_FILES = [
   'wallets-hub.html',
   'wallets-directory.html',
+  'wallet.html',
+  's/index.html',
   'pay.html',
   'wallets-dashboard.html',
   'assets/css/wallets-hub.css',
@@ -19,6 +21,7 @@ const NEW_FILES = [
   'assets/js/wallets-launcher.js',
   'assets/js/wallets-landing.js',
   'assets/js/wallets-directory.js',
+  'assets/js/wallets-detail.js',
   'assets/js/wallets-pay.js',
   'assets/js/wallets-dashboard.js',
   'supabase/migrations/202612030001_wallet_hub.sql'
@@ -142,7 +145,7 @@ test('wallets-hub.html landing renders interactive phone preview, marquee, and t
   assert.equal(h.document.documentElement.getAttribute('data-theme'), 'dark');
 });
 
-test('wallets-directory.html lists all 19 wallets, searches, filters, and opens guide modal', async t => {
+test('wallets-directory.html lists all 19 wallets, searches, filters, and links to dedicated wallet.html pages', async t => {
   const h = await openWalletPage(t, 'wallets-directory.html');
   assert.equal(h.document.querySelectorAll('.dir-card').length, 19);
 
@@ -159,11 +162,17 @@ test('wallets-directory.html lists all 19 wallets, searches, filters, and opens 
   h.document.querySelector('[data-dir-filter="bank"]').click();
   assert.equal(h.document.querySelectorAll('.dir-card').length, 3);
 
-  h.document.querySelector('[data-guide-wallet]').click();
-  assert.equal(h.get('walletGuideModal').hidden, false);
+  const detailLink = h.document.querySelector('.dir-card a[href^="wallet.html?id="]');
+  assert(detailLink, 'Expected direct link to dedicated wallet.html page instead of modal');
+
+  // Verify dedicated wallet.html page renders full wallet guide + store download links
+  const detailPage = await openWalletPage(t, 'wallet.html', { query: '?id=floosak&num=782611415' });
+  assert.match(detailPage.get('wdHeroCard').textContent, /فلوسك/);
+  assert(detailPage.get('wdHeroCard').innerHTML.includes('play.google.com/store/apps/details?id=co.ysys.floosak'));
+  assert(detailPage.get('wdHeroCard').innerHTML.includes('apps.apple.com/ye/app/floosak'));
 });
 
-test('pay.html renders official Al-Jahfali page, currency filters, multi-branch modal, and QR modal', async t => {
+test('pay.html renders official Al-Jahfali page, currency filters, multi-branch modal, direct launcher without blocking modal, and QR modal', async t => {
   const h = await openWalletPage(t, 'pay.html', { query: '?s=aljahfali' });
   assert.equal(h.get('payContent').hidden, false);
   assert.match(h.get('payMerchantTitle').textContent, /الجحفلي/);
@@ -183,16 +192,16 @@ test('pay.html renders official Al-Jahfali page, currency filters, multi-branch 
   branchBtn.click();
   assert.equal(h.get('branchModal').hidden, false);
   assert(h.document.querySelectorAll('.radio-account-card').length >= 2);
+  h.get('branchModalClose').click();
 
-  // Click primary "نسخ الرقم وفتح المحفظة" button -> opens copied + official download links sheet on desktop
+  // Click primary "نسخ الرقم وفتح المحفظة" button -> NEVER opens blocking modal, shows compact toast with wallet.html link
   const firstCopyBtn = h.document.querySelector('[data-copy-entry]');
   assert(firstCopyBtn, 'Expected primary copy+open button');
   firstCopyBtn.click();
   await new Promise(resolve => setTimeout(resolve, 20));
-  const sheet = h.get('walletLaunchSheet');
-  assert(sheet && sheet.hidden === false, 'Expected launch & download fallback sheet to open');
-  assert(sheet.innerHTML.includes('play.google.com/store/apps/details?id=com.ahd.jaib'));
-  assert(sheet.innerHTML.includes('apps.apple.com/ye/app/jaib-digital-wallet'));
+  assert.equal(h.get('walletLaunchSheet'), null, 'Blocking download modal must not appear on click');
+  assert.equal(h.get('whToast').hidden, false);
+  assert(h.get('whToast').innerHTML.includes('wallet.html?id=jaib'));
 
   // Verify smart launcher plans for Android & iOS
   const launcher = h.window.AlJahfaliWalletLauncher;
@@ -213,8 +222,10 @@ test('pay.html renders official Al-Jahfali page, currency filters, multi-branch 
   assert(h.get('payQrSvgBox').innerHTML.includes('<svg'));
 });
 
-test('wallets-dashboard.html builds custom page, live-updates preview, saves locally, and generates portable pay link', async t => {
+test('wallets-dashboard.html builds custom page, generates ultra-short share URL (s/?slug), and renders crisp QR', async t => {
   const h = await openWalletPage(t, 'wallets-dashboard.html');
+  assert.match(h.get('pageSlug').value, /^j-[a-f0-9]{10}$/, 'Default slug must be clean short j-xxxxxxxxxx format');
+
   h.get('pageTitle').value = 'متجر صنعاء للإلكترونيات';
   h.get('pageTitle').dispatchEvent(new h.window.Event('input', { bubbles: true }));
   assert.equal(h.get('livePreviewTitle').textContent, 'متجر صنعاء للإلكترونيات');
@@ -228,16 +239,12 @@ test('wallets-dashboard.html builds custom page, live-updates preview, saves loc
   assert.equal(saved.slug, 'sanaa-shop');
   assert.equal(saved.title, 'متجر صنعاء للإلكترونيات');
 
-  // Open QR tab and verify share URL & SVG
+  // Open QR tab and verify short share URL (NO long ?d= token!) & sharp SVG QR
   h.document.querySelector('[data-dash-tab="qr"]').click();
   const shareUrl = h.get('shareUrlInput').value;
-  assert(shareUrl.includes('pay.html?s=sanaa-shop&d='));
+  assert.equal(shareUrl, 'https://aljahfalidigital.test/s/?sanaa-shop');
+  assert(!shareUrl.includes('&d='), 'Share URL must stay ultra-short without base64 bloat');
   assert(h.get('dashQrSvgBox').innerHTML.includes('<svg'));
-
-  // Open portable share URL on pay.html and verify custom merchant loads without backend
-  const parsed = new URL(shareUrl);
-  const payH = await openWalletPage(t, 'pay.html', { query: parsed.search });
-  assert.equal(payH.get('payMerchantTitle').textContent, 'متجر صنعاء للإلكترونيات');
 });
 
 test('PostgreSQL RLS migration 202612030001_wallet_hub.sql installs cleanly and enforces strict security', async () => {

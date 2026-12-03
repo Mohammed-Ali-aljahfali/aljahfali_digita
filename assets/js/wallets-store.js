@@ -51,6 +51,19 @@
     return `${prefix}_${Math.random().toString(36).slice(2, 8)}${Date.now().toString(36).slice(-4)}`;
   }
 
+  function generateShortSlug() {
+    let hex = '';
+    try {
+      if (window.crypto?.getRandomValues) {
+        const arr = new Uint8Array(5);
+        window.crypto.getRandomValues(arr);
+        hex = Array.from(arr, b => b.toString(16).padStart(2, '0')).join('');
+      }
+    } catch (_) {}
+    if (!hex) hex = (Math.random().toString(16).slice(2) + Date.now().toString(16)).slice(0, 10);
+    return 'j-' + hex;
+  }
+
   function sanitizeAccount(acc) {
     const a = acc && typeof acc === 'object' ? acc : {};
     return {
@@ -344,10 +357,10 @@
       return { page: local, source: user ? 'local_unsynced' : 'local', user };
     }
 
-    // First-time builder starter template
+    // First-time builder starter template with clean short slug (e.g. j-d5a1a7094b)
     const starter = sanitizePage({
-      slug: 'my-store',
-      title: 'متجر الجحفلي للتجربة',
+      slug: generateShortSlug(),
+      title: 'متجري الرقمي',
       subtitle: 'اختر المحفظة المناسبة للتحويل المباشر',
       beneficiary: 'محمد الجحفلي',
       whatsapp: '967782611415',
@@ -553,18 +566,10 @@
     return Object.assign({ source: 'local' }, fallback);
   }
 
-  function buildShareUrl(page, preferCloudSlug) {
-    const base = new URL('pay.html', window.location.href);
-    if (preferCloudSlug && page.id && /^[0-9a-f-]{36}$/i.test(page.id)) {
-      base.search = '?s=' + encodeURIComponent(page.slug);
-      return base.href;
-    }
-    if (page.is_demo || page.slug === 'aljahfali') {
-      base.search = '?s=aljahfali';
-      return base.href;
-    }
-    const token = encodePortablePage(page);
-    base.search = '?s=' + encodeURIComponent(page.slug) + '&d=' + encodeURIComponent(token);
+  function buildShareUrl(page) {
+    const slug = sanitizeSlug(page?.slug) || 'aljahfali';
+    const base = new URL('s/', window.location.href);
+    base.search = '?' + encodeURIComponent(slug);
     return base.href;
   }
 
@@ -645,6 +650,7 @@
     sanitizePhone,
     sanitizePage,
     uid,
+    generateShortSlug,
     encodePortablePage,
     decodePortablePage,
     getLocalPage,

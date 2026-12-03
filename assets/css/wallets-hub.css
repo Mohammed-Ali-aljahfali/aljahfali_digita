@@ -1552,7 +1552,234 @@ svg {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  margin-bottom: 20px;
+}
+
+.pay-topbar-minimal {
+  justify-content: flex-end;
+}
+
+.pay-wallet-link {
+  flex-shrink: 0;
+  display: inline-flex;
+}
+
+.pay-sub-meta {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.45;
+}
+
+.wh-toast-check {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #10b981;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wh-toast-action {
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--amber);
+  color: var(--amber-ink);
+  font-size: 12.5px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.wh-toast-action:hover {
+  background: var(--amber-hover);
+}
+
+/* ==================== Dedicated Wallet Detail Page (wallet.html) ==================== */
+.wallet-detail-main {
+  padding-block: 28px 72px;
+  max-width: 860px;
+}
+
+.wd-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.wd-breadcrumb a:hover {
+  color: var(--brand);
+}
+
+.wd-hero-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+  margin-bottom: 36px;
+}
+
+.wd-head {
+  display: flex;
+  align-items: center;
+  gap: 20px;
   margin-bottom: 22px;
+}
+
+.wd-head .wallet-emblem {
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
+}
+
+.wd-en-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.wd-head-copy h1 {
+  margin: 0 0 6px;
+  font-size: clamp(26px, 3.6vw, 34px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+html[data-theme="dark"] .wd-head-copy h1 {
+  color: var(--text) !important;
+}
+
+.wd-head-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.wd-copied-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+
+.wd-copied-label {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.wd-copied-val {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  direction: ltr;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.wd-primary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.wd-open-btn {
+  flex: 1;
+  min-width: 220px;
+}
+
+.wd-stores-block {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  margin-bottom: 22px;
+}
+
+.wd-stores-block h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.wd-stores-block p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.wd-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.wd-info-box {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.wd-info-box h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.wd-info-box p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.wd-pkg {
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.wd-other-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.wd-other-tile {
+  width: 100%;
+}
+
+@media (max-width: 720px) {
+  .wd-head {
+    flex-direction: column;
+    text-align: center;
+  }
+  .wd-info-grid {
+    grid-template-columns: 1fr;
+  }
+  .wd-other-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .wd-hero-card {
+    padding: 20px;
+  }
 }
 
 .pay-tool-group {
@@ -1914,25 +2141,21 @@ html[data-theme="dark"] .pay-card-title-row h2 {
 }
 
 .pay-number {
-  margin-top: 3px;
+  margin-top: 0;
   font-size: 20px;
   font-weight: 800;
   direction: ltr;
-  text-align: right;
+  text-align: left;
   letter-spacing: 0.4px;
   font-variant-numeric: tabular-nums;
   color: var(--text);
-}
-
-.pay-beneficiary {
-  font-size: 12.5px;
-  color: var(--muted);
-  margin-top: 2px;
+  flex-shrink: 0;
 }
 
 .pay-wallets-grid.two-col .pay-card-head {
   flex-direction: column;
   text-align: center;
+  gap: 8px;
 }
 
 .pay-wallets-grid.two-col .pay-card-title-row {
@@ -1941,7 +2164,12 @@ html[data-theme="dark"] .pay-card-title-row h2 {
 
 .pay-wallets-grid.two-col .pay-number {
   text-align: center;
-  font-size: 17px;
+  font-size: 16.5px;
+}
+
+.pay-wallets-grid.two-col .pay-sub-meta {
+  text-align: center;
+  font-size: 11.5px;
 }
 
 .pay-card-actions {

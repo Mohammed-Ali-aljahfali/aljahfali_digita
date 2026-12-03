@@ -76,23 +76,25 @@
       const primaryText = activeLayout === 'two'
         ? (hasStore ? 'نسخ وفتح' : 'نسخ الرقم')
         : (hasStore ? 'نسخ الرقم وفتح المحفظة' : 'نسخ الرقم');
+      const detailUrl = `wallet.html?id=${encodeURIComponent(w.id)}&num=${encodeURIComponent(first.number)}`;
       const secondaryBtn = multi
         ? `<button type="button" class="pay-details-btn" data-open-branches="${store.escapeHtml(entry.id)}">التفاصيل</button>`
-        : (hasStore ? `<button type="button" class="pay-dl-icon-btn" data-open-download="${store.escapeHtml(entry.id)}" aria-label="تحميل تطبيق ${store.escapeHtml(w.name)}" title="تحميل تطبيق ${store.escapeHtml(w.name)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></button>` : '');
+        : (hasStore ? `<a class="pay-dl-icon-btn" href="${store.escapeHtml(detailUrl)}" aria-label="تفاصيل وتحميل ${store.escapeHtml(w.name)}" title="تفاصيل وتحميل ${store.escapeHtml(w.name)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>` : '');
 
       return `
         <article class="pay-wallet-card" style="--wallet-name-color:${w.nameColor || w.color}">
           <div class="pay-card-head">
-            ${cat.renderWalletIcon(w.id, 52)}
+            <a href="${store.escapeHtml(detailUrl)}" class="pay-wallet-link" aria-label="${store.escapeHtml(w.name)}">
+              ${cat.renderWalletIcon(w.id, 52)}
+            </a>
             <div class="pay-card-info">
               <div class="pay-card-title-row">
-                <h2>${store.escapeHtml(w.name)}</h2>
-                <span class="pay-branch-badge">${store.escapeHtml(typeLabel)} · ${store.escapeHtml(curShort)}</span>
+                <h2><a href="${store.escapeHtml(detailUrl)}">${store.escapeHtml(w.name)}</a></h2>
                 ${multi ? `<span class="pay-branch-badge">${accounts.length} خيارات</span>` : ''}
               </div>
-              <div class="pay-number">${store.escapeHtml(first.number)}</div>
-              ${benef ? `<div class="pay-beneficiary">المستفيد: ${store.escapeHtml(benef)}</div>` : ''}
+              <div class="pay-sub-meta">${store.escapeHtml(typeLabel)} · ${store.escapeHtml(curShort)}${benef ? ` · ${store.escapeHtml(benef)}` : ''}</div>
             </div>
+            <div class="pay-number">${store.escapeHtml(first.number)}</div>
           </div>
           <div class="pay-card-actions">
             <button type="button" class="pay-primary-btn" style="background:${w.color};color:${w.btnInk || '#ffffff'}" data-copy-entry="${store.escapeHtml(entry.id)}">
@@ -158,13 +160,6 @@
     const hasStore = Boolean(w.playStoreUrl || w.appStoreUrl);
     const btnSpan = actionBtn.querySelector('span');
     if (btnSpan) btnSpan.textContent = hasStore ? 'نسخ الرقم وفتح المحفظة' : 'نسخ الرقم المختار';
-
-    const dlBtn = window.document.getElementById('branchDownloadLink');
-    const dlLabel = window.document.getElementById('branchDownloadLabel');
-    if (dlBtn && dlLabel) {
-      dlBtn.hidden = !hasStore;
-      dlLabel.textContent = `لا تملك التطبيق؟ عرض روابط تحميل ${w.name}`;
-    }
 
     modal.hidden = false;
   }
@@ -330,23 +325,6 @@
           }
           return;
         }
-        const dlBtn = e.target.closest('[data-open-download]');
-        if (dlBtn && activePage && launcher) {
-          const id = dlBtn.getAttribute('data-open-download');
-          const entry = activeWallets(activePage).find(x => x.id === id);
-          if (!entry) return;
-          const acc = filteredAccounts(entry)[0];
-          const w = cat.getWallet(entry.wallet_id);
-          launcher.openDownloadSheet({
-            wallet: w,
-            number: acc ? acc.number : '',
-            beneficiary: entry.beneficiary || activePage.beneficiary || activePage.title,
-            branch: acc ? acc.branch : '',
-            whatsapp: activePage.whatsapp,
-            mode: 'download_only'
-          });
-          return;
-        }
         const copyBtn = e.target.closest('[data-copy-entry]');
         if (copyBtn && activePage) {
           const id = copyBtn.getAttribute('data-copy-entry');
@@ -368,7 +346,6 @@
               whatsapp: activePage.whatsapp,
               onCopied: () => {
                 span.textContent = 'تم النسخ';
-                showToast(`تم نسخ رقم ${w.name}: ${acc.number}`);
                 setTimeout(() => { span.textContent = old; }, 1600);
               }
             });
@@ -409,10 +386,7 @@
             number: acc.number,
             beneficiary: benef,
             branch: acc.branch,
-            whatsapp: activePage.whatsapp,
-            onCopied: () => {
-              showToast(`تم نسخ رقم ${w.name} (${acc.branch}): ${acc.number}`);
-            }
+            whatsapp: activePage.whatsapp
           });
         } else {
           await store.copyText(acc.number);
@@ -420,22 +394,6 @@
         }
       });
     }
-
-    window.document.getElementById('branchDownloadLink')?.addEventListener('click', () => {
-      const { entry, selectedIndex } = modalState;
-      if (!entry || !activePage || !launcher) return;
-      const acc = filteredAccounts(entry)[selectedIndex] || filteredAccounts(entry)[0];
-      const w = cat.getWallet(entry.wallet_id);
-      closeBranchModal();
-      launcher.openDownloadSheet({
-        wallet: w,
-        number: acc ? acc.number : '',
-        beneficiary: entry.beneficiary || activePage.beneficiary || activePage.title,
-        branch: acc ? acc.branch : '',
-        whatsapp: activePage.whatsapp,
-        mode: 'download_only'
-      });
-    });
 
     window.document.getElementById('branchModalClose')?.addEventListener('click', closeBranchModal);
     window.document.getElementById('branchModal')?.addEventListener('click', e => {
