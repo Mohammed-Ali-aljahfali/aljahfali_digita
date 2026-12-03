@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اجمع محافظك اليمنية في رابط واحد وباركود QR | الجحفلي للحلول الرقمية</title>
+  <meta name="description" content="أنشئ صفحة دفع موحدة تجمع كل محافظك الإلكترونية وحساباتك البنكية اليمنية (جيب، جوالي، فلوسك، الكريمي، ون كاش، كاش وغيرها) في رابط واحد وباركود QR مجانًا بالكامل من الجحفلي للحلول الرقمية.">
+  <meta name="theme-color" content="#064e83">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/wallets-hub.css">
+  <script defer src="assets/js/store-config.js"></script>
+  <script defer src="assets/vendor/supabase.min.js"></script>
+  <script defer src="assets/js/store-core.js"></script>
+  <script defer src="assets/js/supabase-client.js"></script>
+  <script defer src="assets/js/wallets-qr.js"></script>
+  <script defer src="assets/js/wallets-catalog.js"></script>
+  <script defer src="assets/js/wallets-store.js"></script>
+  <script defer src="assets/js/wallets-launcher.js"></script>
+  <script defer src="assets/js/wallets-landing.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">انتقل إلى المحتوى</a>
+
+  <header class="wh-header">
+    <div class="wrap wh-nav">
+      <a href="wallets-hub.html" class="wh-brand" aria-label="الجحفلي — اجمع محافظك">
+        <img src="assets/logo.png" alt="شعار الجحفلي للحلول الرقمية" width="40" height="40">
+        <span class="wh-brand-text">
+          <span>الجحفلي</span>
+          <span class="wh-brand-sep" aria-hidden="true"></span>
+          <span class="wh-brand-sub">محافظك</span>
+        </span>
+      </a>
+
+      <nav class="wh-links" id="whNav" aria-label="التنقل الرئيسي">
+        <a href="#features">المميزات</a>
+        <a href="#how">كيف تعمل؟</a>
+        <a href="wallets-directory.html">المحافظ</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="subscriptions.html">متجر الاشتراكات</a>
+        <a href="index.html">الرئيسية</a>
+      </nav>
+
+      <div class="wh-actions">
+        <button type="button" class="theme-pill" data-theme-toggle aria-pressed="false" aria-label="تبديل المظهر الفاتح والداكن">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span class="theme-label">داكن</span>
+        </button>
+        <a href="wallets-dashboard.html" class="btn btn-dark btn-sm">لوحة محافظي</a>
+        <button type="button" class="wh-menu-btn" id="whMenuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="whNav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="landing-main">
+    <!-- Hero Section -->
+    <section class="wrap landing-hero">
+      <div class="landing-copy">
+        <span class="hero-eyebrow"><span class="hero-eyebrow-dot" aria-hidden="true"></span>خدمة الجحفلي للحلول الرقمية</span>
+        <h1>
+          اجمع محافظك الآن.
+          <span class="free-line">مجانًا بالكامل.</span>
+        </h1>
+        <p class="landing-lead">
+          أنشئ صفحة دفع موحدة وباركود QR احترافي يضم كل محافظك اليمنية وحساباتك البنكية وفروعك بمختلف العملات، ليدفع لك عملاؤك بضغطة زر دون أخطاء.
+        </p>
+        <div class="hero-cta-row">
+          <a href="wallets-dashboard.html" class="btn btn-amber">أنشئ صفحتك الآن</a>
+          <a href="pay.html?s=aljahfali" class="btn btn-outline">شاهد صفحة الجحفلي</a>
+        </div>
+        <ul class="hero-points">
+          <li>19 محفظة وبنكاً يمنياً</li>
+          <li>متعدد الفروع والعملات</li>
+          <li>باركود QR جاهز للطباعة</li>
+        </ul>
+      </div>
+
+      <div class="landing-preview" aria-label="معاينة تفاعلية لصفحة المحافظ">
+        <div class="preview-switches">
+          <div class="seg-pill" role="group" aria-label="مظهر معاينة الجوال">
+            <button type="button" class="active" data-preview-theme="light">فاتح</button>
+            <button type="button" data-preview-theme="dark">داكن</button>
+          </div>
+          <div class="seg-pill" role="group" aria-label="تخطيط بطاقات الجوال">
+            <button type="button" class="active" data-preview-layout="one">محفظة</button>
+            <button type="button" data-preview-layout="two">محفظتان</button>
+          </div>
+        </div>
+
+        <div class="phone-stage">
+          <div class="phone-blob" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen" id="heroPhoneScreen" data-phone-theme="light">
+              <div class="phone-store-head">
+                <div class="phone-avatar">
+                  <img src="assets/logo.png" alt="الجحفلي">
+                </div>
+                <strong>الجحفلي للحلول الرقمية</strong>
+                <small>بوابة الدفع الموحدة</small>
+              </div>
+              <div class="phone-notice">تأكد من الاسم (محمد الجحفلي) قبل التحويل</div>
+              <div class="phone-wallets" id="heroPhoneWallets"></div>
+              <button type="button" class="phone-add-btn" id="heroAddWalletBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <span>إضافة محفظة للتجربة</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="preview-caption">جرّب المظهر والتخطيط والنسخ وإضافة المحافظ مباشرة من شاشة المعاينة.</p>
+      </div>
+    </section>
+
+    <!-- Supported Wallets Dual-Track Marquee -->
+    <section class="wallet-band" aria-labelledby="walletsBandTitle">
+      <div class="wrap band-head">
+        <h2 id="walletsBandTitle">كل محافظك اليمنية، في مكان واحد.</h2>
+        <p>اضغط على أي محفظة للتعرف على تفاصيلها أو إضافتها مباشرة إلى صفحة الدفع الخاصة بك.</p>
+      </div>
+
+      <div class="marquee-viewport" id="walletMarqueeViewport" aria-label="شريط المحافظ اليمنية المدعومة">
+        <div class="marquee-stack">
+          <div class="marquee-track" id="marqueeTrackTop"></div>
+          <div class="marquee-track reverse" id="marqueeTrackBottom"></div>
+        </div>
+      </div>
+
+      <div class="wrap band-foot">
+        <span>اسحب يمينًا ويسارًا للتصفح</span>
+        <a href="wallets-directory.html">
+          <span>عرض جميع المحافظ (19)</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Features 3x2 Grid -->
+    <section class="wrap wh-section" id="features" aria-labelledby="featuresTitle">
+      <div class="section-split">
+        <h2 id="featuresTitle">كل ما تحتاجه لصفحة دفعك.</h2>
+        <a href="pay.html?s=aljahfali" class="text-link">
+          <span>جرّب الفروع والعملات</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+          </div>
+          <h3>أكثر من رقم للمحفظة</h3>
+          <p>أضف رقم النقطة، رقم المشترك، أو عدة فروع لمتجرك داخل بطاقة واحدة أنيقة يختار منها العميل بسهولة.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.8 9A2 2 0 0 0 13 8h-2a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4h-2a2 2 0 0 1-1.8-1"/><path d="M12 6v2m0 8v2"/></svg>
+          </div>
+          <h3>حساب لكل عملة</h3>
+          <p>نظّم حساباتك بالريال اليمني والريال السعودي والدولار الأمريكي مع اسم المستفيد وملاحظة التحويل.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          </div>
+          <h3>صفحة بهويتك الخاصة</h3>
+          <p>اختر اسم متجرك، نبذتك، المظهر الفاتح أو الداكن، وعرض محفظة أو محفظتين في كل صف.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3v-2M14 20h.01"/></svg>
+          </div>
+          <h3>رابط وباركود QR ثابت</h3>
+          <p>احصل على رابط جاهز للمشاركة عبر واتساب وبطاقة QR عالية الدقة للطباعة وتعليقها في محلك.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg>
+          </div>
+          <h3>إحصائيات واضحة</h3>
+          <p>تابع عدد زيارات صفحتك وعدد عمليات نسخ الأرقام واكتشف أكثر المحافظ التي يفضلها عملاؤك.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>حفظ سحابي آمن</h3>
+          <p>تعمل فوراً على متصفحك وتتزامن بأمان مع حسابك في الجحفلي عبر Supabase بسياسات حماية صارمة.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How It Works (3 Steps with Miniature UI Previews) -->
+    <section class="wrap wh-section" id="how" aria-labelledby="howTitle">
+      <div class="section-center">
+        <h2 id="howTitle">ابدأ بثلاث خطوات.</h2>
+        <p>لا تحتاج لأي خبرة تقنية؛ جهّز صفحة دفع متجرك في أقل من دقيقتين.</p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-copy">
+            <span class="step-num">1</span>
+            <h3>أنشئ صفحتك واختر الرابط</h3>
+            <p>أدخل اسم متجرك واسم المستفيد واختر الرابط المختصر الخاص بك مع مزامنة آمنة لحسابك.</p>
+          </div>
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-ui">
+              <div class="mini-field">الجحفلي للحلول الرقمية</div>
+              <div class="mini-field mini-slug">pay.html?s=aljahfali</div>
+              <div class="mini-pill-btn">جاهز للنشر الفوري</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="step-card">
+          <div class="step-copy">
+            <span class="step-num">2</span>
+            <h3>أضف محافظك والفروع والعملات</h3>
+            <p>اختر من 19 محفظة وبنكاً يمنياً، رتبها كما تحب، وأضف أرقام المشتركين ونقاط البيع والعملات.</p>
+          </div>
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-ui" id="stepDemoWallets"></div>
+          </div>
+        </article>
+
+        <article class="step-card">
+          <div class="step-copy">
+            <span class="step-num">3</span>
+            <h3>شارك الرابط أو اطبع باركود QR</h3>
+            <p>أرسل الرابط لعملائك في واتساب أو حمّل بطاقة الـ QR الجاهزة للطباعة وضعها على طاولة الدفع.</p>
+          </div>
+          <div class="step-demo" aria-hidden="true">
+            <div class="mini-ui mini-qr-card">
+              <div class="mini-qr-box" id="stepDemoQr"></div>
+              <div class="mini-qr-actions">
+                <span class="mini-pill-btn">نسخ الرابط</span>
+                <span class="mini-pill-btn">طباعة QR</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="wrap wh-section" id="faq" aria-labelledby="faqTitle">
+      <div class="section-center">
+        <h2 id="faqTitle">أسئلة سريعة.</h2>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq-item" open>
+          <summary>
+            <span>هل خدمة «اجمع محافظك» مجانية بالكامل؟</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-body">
+            نعم، إنشاء صفحة المحافظ الموحدة وتوليد باركود QR القابل للطباعة ونسخ الأرقام متاح مجانًا بالكامل من الجحفلي للحلول الرقمية دون أي عمولات على تحويلاتك.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>هل يمكنني إضافة أكثر من فرع أو عملة لنفس المحفظة؟</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-body">
+            بالتأكيد! يمكنك داخل كل محفظة إضافة رقم المشترك، رقم النقطة، أو حسابات منفصلة للريال اليمني والسعودي والدولار، وعندما يضغط العميل على «التفاصيل» يختار الفرع أو العملة المناسبة وينسخ الرقم مباشرة.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>هل تعمل الصفحة وباركود QR فوراً قبل ربط حساب سحابي؟</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-body">
+            نعم، بمجرد إدخال محافظك في «لوحة محافظي» يتم حفظها على جهازك وإنشاء رابط قابل للمشاركة وباركود QR يعمل على أي جوال فوراً، وعند تسجيل دخولك في حساب الجحفلي تتم مزامنة صفحتك سحابياً عبر Supabase برابط مختصر ثابت وإحصائيات دقيقة.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>هل الخدمة تستلم أموالاً أو تطلب كلمات مرور محافظي؟</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-body">
+            أبداً. الخدمة تعرض فقط أرقام الحسابات العامة التي تختار مشاركتها مع عملائك لتسهيل النسخ وتقليل أخطاء التحويل، ولا تطلب أي كلمات مرور أو رموز تحقق أو وصول إلى حساباتك المالية.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>كيف أطلب مساعدة أو تخصيصاً إضافياً لمتجري؟</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-body">
+            يمكنك التواصل مباشرة مع فريق الجحفلي للحلول الرقمية عبر واتساب على الرقم <bdi>782611415</bdi> وسنساعدك في إعداد صفحتك أو ربطها بمتجرك الإلكتروني.
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Bottom CTA Bar -->
+  <a href="wallets-dashboard.html" class="floating-start" aria-label="أنشئ صفحة محافظك الآن مجاناً">
+    <span class="floating-start-right">
+      <span class="floating-qr-badge" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3v-2M14 20h.01"/></svg>
+      </span>
+      <span>
+        <strong>أنشئ صفحة محافظك الآن</strong>
+        <small>رابط واحد وباركود QR — مجانًا بالكامل</small>
+      </span>
+    </span>
+    <span class="floating-arrow" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </span>
+  </a>
+
+  <!-- Floating WhatsApp Help Widget -->
+  <div class="wa-help-widget" id="waHelpWidget">
+    <a href="https://wa.me/967782611415" target="_blank" rel="noopener noreferrer" class="wa-help-btn" aria-label="تواصل مع الدعم عبر واتساب">
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <div class="wa-bubble" id="waBubble">
+      <span>تحتاج مساعدة؟</span>
+      <button type="button" class="wa-bubble-close" id="waBubbleClose" aria-label="إخفاء الرسالة">×</button>
+    </div>
+  </div>
+
+  <footer class="wh-footer">
+    <div class="wrap wh-footer-inner">
+      <span>تطوير <strong>الجحفلي للحلول الرقمية</strong> · محمد الجحفلي (<bdi>782611415</bdi>)</span>
+      <nav class="wh-footer-links" aria-label="روابط التذييل">
+        <a href="index.html">الموقع الرئيسي</a>
+        <a href="subscriptions.html">متجر الاشتراكات</a>
+        <a href="wallets-directory.html">دليل المحافظ</a>
+        <a href="pay.html?s=aljahfali">صفحة الجحفلي</a>
+        <a href="policy.html?slug=privacy">الخصوصية</a>
+        <a href="policy.html?slug=terms">الاستخدام</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="wh-toast" id="whToast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

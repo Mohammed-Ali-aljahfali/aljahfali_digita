@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل المحافظ والبنوك اليمنية المدعومة | الجحفلي للحلول الرقمية</title>
+  <meta name="description" content="استعرض جميع المحافظ الإلكترونية والبنوك اليمنية المدعومة في خدمة اجمع محافظك من الجحفلي للحلول الرقمية: جيب، جوالي، فلوسك، الكريمي، ون كاش، كاش، سبأ كاش وغيرها.">
+  <meta name="theme-color" content="#064e83">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/wallets-hub.css">
+  <script defer src="assets/js/wallets-qr.js"></script>
+  <script defer src="assets/js/wallets-catalog.js"></script>
+  <script defer src="assets/js/wallets-store.js"></script>
+  <script defer src="assets/js/wallets-launcher.js"></script>
+  <script defer src="assets/js/wallets-directory.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">انتقل إلى المحتوى</a>
+
+  <header class="wh-header">
+    <div class="wrap wh-nav">
+      <a href="wallets-hub.html" class="wh-brand" aria-label="الجحفلي — اجمع محافظك">
+        <img src="assets/logo.png" alt="شعار الجحفلي للحلول الرقمية" width="40" height="40">
+        <span class="wh-brand-text">
+          <span>الجحفلي</span>
+          <span class="wh-brand-sep" aria-hidden="true"></span>
+          <span class="wh-brand-sub">محافظك</span>
+        </span>
+      </a>
+
+      <nav class="wh-links" id="whNav" aria-label="التنقل الرئيسي">
+        <a href="wallets-hub.html#features">المميزات</a>
+        <a href="wallets-hub.html#how">كيف تعمل؟</a>
+        <a href="wallets-directory.html" aria-current="page">المحافظ</a>
+        <a href="wallets-hub.html#faq">الأسئلة الشائعة</a>
+        <a href="subscriptions.html">متجر الاشتراكات</a>
+        <a href="index.html">الرئيسية</a>
+      </nav>
+
+      <div class="wh-actions">
+        <button type="button" class="theme-pill" data-theme-toggle aria-pressed="false" aria-label="تبديل المظهر الفاتح والداكن">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span class="theme-label">داكن</span>
+        </button>
+        <a href="wallets-dashboard.html" class="btn btn-dark btn-sm">لوحة محافظي</a>
+        <button type="button" class="wh-menu-btn" id="whMenuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="whNav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" style="padding-bottom: 64px;">
+    <section class="dir-hero">
+      <h1>دليل المحافظ والبنوك اليمنية</h1>
+      <p>19 محفظة إلكترونية وبنكاً وشبكة حوالات مدعومة بالكامل في صفحة الدفع الموحدة من الجحفلي للحلول الرقمية.</p>
+    </section>
+
+    <section class="dir-controls" aria-label="البحث والتصفية">
+      <div class="search-field">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="dirSearch" class="visually-hidden">ابحث عن محفظة أو بنك</label>
+        <input id="dirSearch" type="search" placeholder="ابحث باسم المحفظة بالعربية أو الإنجليزية...">
+      </div>
+
+      <div class="filter-pills" role="group" aria-label="تصنيف القنوات">
+        <button type="button" class="pill-btn active" data-dir-filter="all">الكل (19)</button>
+        <button type="button" class="pill-btn" data-dir-filter="wallet">محافظ إلكترونية</button>
+        <button type="button" class="pill-btn" data-dir-filter="bank">بنوك</button>
+        <button type="button" class="pill-btn" data-dir-filter="remittance">حوالات مالية</button>
+      </div>
+    </section>
+
+    <div class="dir-grid" id="dirGrid"></div>
+
+    <section class="dash-banner" style="margin-top: 12px;">
+      <div>
+        <h2 style="margin:0 0 4px;font-size:21px;">جاهز لجمع محافظك في رابط واحد؟</h2>
+        <p style="margin:0;color:var(--muted);font-size:14.5px;">أنشئ صفحة الدفع الخاصة بمتجرك واحصل على باركود QR قابل للطباعة مجانًا بالكامل.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="wallets-dashboard.html" class="btn btn-amber">ابدأ الآن مجانًا</a>
+        <a href="pay.html?s=aljahfali" class="btn btn-outline">شاهد مثالاً حياً</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Wallet Details Modal -->
+  <div class="wh-modal-backdrop" id="walletGuideModal" hidden>
+    <div class="wh-modal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+      <div class="wh-modal-head">
+        <h3 id="guideModalTitle">تفاصيل المحفظة</h3>
+        <button type="button" class="wh-modal-close" id="guideModalClose" aria-label="إغلاق">×</button>
+      </div>
+      <div id="guideModalBody"></div>
+    </div>
+  </div>
+
+  <footer class="wh-footer">
+    <div class="wrap wh-footer-inner">
+      <span>تطوير <strong>الجحفلي للحلول الرقمية</strong> · محمد الجحفلي (<bdi>782611415</bdi>)</span>
+      <nav class="wh-footer-links" aria-label="روابط التذييل">
+        <a href="wallets-hub.html">عن الخدمة</a>
+        <a href="wallets-dashboard.html">لوحة محافظي</a>
+        <a href="pay.html?s=aljahfali">صفحة الجحفلي</a>
+        <a href="subscriptions.html">متجر الاشتراكات</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

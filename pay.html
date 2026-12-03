@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة الدفع الموحد | الجحفلي للحلول الرقمية</title>
+  <meta name="description" content="صفحة الدفع الموحد لجميع المحافظ والبنوك اليمنية مع نسخ فوري للرقم وباركود QR — مدعوم من الجحفلي للحلول الرقمية.">
+  <meta name="theme-color" content="#064e83">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/wallets-hub.css">
+  <script defer src="assets/js/store-config.js"></script>
+  <script defer src="assets/vendor/supabase.min.js"></script>
+  <script defer src="assets/js/store-core.js"></script>
+  <script defer src="assets/js/supabase-client.js"></script>
+  <script defer src="assets/js/wallets-qr.js"></script>
+  <script defer src="assets/js/wallets-catalog.js"></script>
+  <script defer src="assets/js/wallets-store.js"></script>
+  <script defer src="assets/js/wallets-launcher.js"></script>
+  <script defer src="assets/js/wallets-pay.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">انتقل إلى المحتوى</a>
+
+  <main id="main" class="pay-shell">
+    <div class="pay-container">
+      <!-- Compact Distraction-Free Top Utility Bar -->
+      <div class="pay-topbar">
+        <a href="wallets-hub.html" class="btn btn-sm btn-outline" aria-label="العودة إلى خدمة اجمع محافظك">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          <span>اجمع محافظك</span>
+        </a>
+
+        <div class="pay-tool-group">
+          <button type="button" class="icon-btn" id="payLayoutToggle" aria-pressed="false" aria-label="تبديل العرض بين عمود وعمودين" title="عمود / عمودان">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="payQrBtn" aria-label="عرض باركود QR للطباعة" title="باركود QR">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3v-2M14 20h.01"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="payShareBtn" aria-label="مشاركة رابط الصفحة" title="مشاركة الرابط">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+          </button>
+          <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="تبديل المظهر الفاتح والداكن" title="فاتح / داكن">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Loading / Not Found State -->
+      <div id="payStateBox" class="dash-panel" style="text-align:center;" hidden></div>
+
+      <!-- Active Merchant Payment View -->
+      <div id="payContent" hidden>
+        <section class="merchant-hero">
+          <div class="merchant-logo" id="payMerchantLogo"></div>
+          <h1 id="payMerchantTitle">الجحفلي للحلول الرقمية</h1>
+          <p id="payMerchantSub"></p>
+          <div class="safety-pill" id="payNotice">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+            <span id="payNoticeText">تأكد من مطابقة اسم المستفيد قبل إتمام التحويل</span>
+          </div>
+        </section>
+
+        <div class="currency-bar" id="payCurrencyBar" hidden></div>
+
+        <section class="pay-wallets-grid" id="payWalletsGrid" aria-label="قائمة المحافظ والحسابات"></section>
+
+        <div class="pay-wa-bar" id="payWaBar" hidden>
+          <a id="payWaLink" href="https://wa.me/967782611415" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>إرسال صورة سند التحويل عبر واتساب</span>
+          </a>
+        </div>
+      </div>
+
+      <footer class="pay-powered">
+        <span>مدعوم عبر خدمة «اجمع محافظك» — الجحفلي للحلول الرقمية</span>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
+          <a href="wallets-dashboard.html">أنشئ صفحتك مجانًا</a>
+          <a href="subscriptions.html">تصفح متجر الجحفلي</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Multi-Branch / Multi-Currency Radio Selection Modal -->
+  <div class="wh-modal-backdrop" id="branchModal" hidden>
+    <div class="wh-modal" role="dialog" aria-modal="true" aria-labelledby="branchModalTitle">
+      <div class="wh-modal-head">
+        <h3 id="branchModalTitle">اختر رقم المحفظة</h3>
+        <button type="button" class="wh-modal-close" id="branchModalClose" aria-label="إغلاق">×</button>
+      </div>
+      <div class="wh-modal-sub" id="branchModalSub"></div>
+      <div class="radio-account-list" id="branchRadioList" role="radiogroup" aria-label="اختر الفرع أو العملة"></div>
+      <div class="modal-beneficiary-box" id="branchBeneficiaryBox"></div>
+      <div class="modal-note-box" id="branchNoteBox" hidden></div>
+      <button type="button" class="pay-primary-btn btn-full" id="branchCopyAction">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span>نسخ الرقم وفتح المحفظة</span>
+      </button>
+      <button type="button" class="modal-dl-link-btn" id="branchDownloadLink" hidden>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span id="branchDownloadLabel">لا تملك التطبيق؟ حمّل التطبيق الآن</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Printable QR Modal -->
+  <div class="wh-modal-backdrop" id="payQrModal" hidden>
+    <div class="wh-modal" role="dialog" aria-modal="true" aria-labelledby="payQrModalTitle">
+      <div class="wh-modal-head">
+        <h3 id="payQrModalTitle">باركود QR لصفحة الدفع</h3>
+        <button type="button" class="wh-modal-close" id="payQrModalClose" aria-label="إغلاق">×</button>
+      </div>
+      <div class="qr-poster-preview printable-qr-area" id="payQrPoster">
+        <div class="qr-poster-header">
+          <h3 id="qrPosterName"></h3>
+          <p>امسح الباركود لعرض جميع المحافظ والحسابات</p>
+        </div>
+        <div class="qr-svg-wrap" id="payQrSvgBox"></div>
+        <div class="qr-poster-wallets" id="qrPosterWallets"></div>
+        <div style="font-size:12px;color:#6b7485;font-weight:700;">الجحفلي للحلول الرقمية — خدمة اجمع محافظك</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button type="button" class="btn btn-amber btn-sm" id="downloadPosterPngBtn">تحميل بطاقة PNG</button>
+        <button type="button" class="btn btn-dark btn-sm" id="printPosterBtn">طباعة البطاقة</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wh-toast" id="whToast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -3,8 +3,8 @@
  * Set these values for the deployed site after testing the SQL migrations in staging.
  */
 window.ALJAHFALI_CONFIG = Object.freeze({
-  supabaseUrl: 'https://rwvlgsqxmpeiucouxerz.supabase.co',
-  supabasePublishableKey: '',
+  supabaseUrl: 'https://rwxlgsqxmpeiucouxerz.supabase.co',
+  supabasePublishableKey: 'sb_publishable_hNKz5ntlXRIYYFjJGMYN-g_67PhkAI4',
   auth: { googleEnabled: false },
   assistant: { enabled: true, timeoutMs: 25000 },
   requestTimeoutMs: 12000,

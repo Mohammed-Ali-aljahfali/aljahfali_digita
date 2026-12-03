@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id), api = window.AlJahfaliCloud;
   const params = new URLSearchParams(location.search);
   let recovery = params.get('recovery') === '1' || /type=recovery/.test(location.hash), recoveryReady = false, busy = false;
-  const destination = (() => { const next = params.get('next'); if (!next) return 'account.html'; try { const url = new URL(next, location.href); return url.origin === location.origin && /\/(account|admin|checkout|subscriptions)\.html$/.test(url.pathname) ? url.pathname + url.search : 'account.html'; } catch (_) { return 'account.html'; } })();
+  const destination = (() => { const next = params.get('next'); if (!next) return 'account.html'; try { const url = new URL(next, location.href); return url.origin === location.origin && /\/(account|admin|checkout|subscriptions|wallets-dashboard)\.html$/.test(url.pathname) ? url.pathname + url.search : 'account.html'; } catch (_) { return 'account.html'; } })();
   function message(text, error) { $('authMessage').textContent = text; $('authMessage').className = 'notice ' + (error ? 'error' : 'success'); $('authMessage').hidden = false; }
   function view(name) {
     ['signin', 'signup', 'recovery', 'newPassword'].forEach(key => $(key + 'Form').hidden = key !== name);

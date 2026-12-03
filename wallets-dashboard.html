@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>لوحة محافظي | اجمع محافظك — الجحفلي للحلول الرقمية</title>
+  <meta name="theme-color" content="#064e83">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/wallets-hub.css">
+  <script defer src="assets/js/store-config.js"></script>
+  <script defer src="assets/vendor/supabase.min.js"></script>
+  <script defer src="assets/js/store-core.js"></script>
+  <script defer src="assets/js/supabase-client.js"></script>
+  <script defer src="assets/js/wallets-qr.js"></script>
+  <script defer src="assets/js/wallets-catalog.js"></script>
+  <script defer src="assets/js/wallets-store.js"></script>
+  <script defer src="assets/js/wallets-launcher.js"></script>
+  <script defer src="assets/js/wallets-dashboard.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">انتقل إلى المحتوى</a>
+
+  <header class="wh-header">
+    <div class="wrap wh-nav">
+      <a href="wallets-hub.html" class="wh-brand" aria-label="الجحفلي — اجمع محافظك">
+        <img src="assets/logo.png" alt="شعار الجحفلي" width="40" height="40">
+        <span class="wh-brand-text">
+          <span>الجحفلي</span>
+          <span class="wh-brand-sep" aria-hidden="true"></span>
+          <span class="wh-brand-sub">لوحة محافظي</span>
+        </span>
+      </a>
+
+      <nav class="wh-links" id="whNav" aria-label="التنقل الرئيسي">
+        <a href="wallets-hub.html">عن الخدمة</a>
+        <a href="wallets-directory.html">دليل المحافظ</a>
+        <a href="pay.html?s=aljahfali">صفحة الجحفلي</a>
+        <a href="subscriptions.html">متجر الاشتراكات</a>
+        <a href="account.html">حسابي</a>
+      </nav>
+
+      <div class="wh-actions">
+        <button type="button" class="theme-pill" data-theme-toggle aria-pressed="false" aria-label="تبديل المظهر الفاتح والداكن">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span class="theme-label">داكن</span>
+        </button>
+        <button type="button" class="btn btn-amber btn-sm" id="savePageBtn">حفظ ونشر الصفحة</button>
+        <button type="button" class="wh-menu-btn" id="whMenuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="whNav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap dash-main">
+    <section class="dash-banner">
+      <div>
+        <h1>بناء صفحة الدفع الموحد</h1>
+        <p>خصص هوية صفحتك، أضف محافظك اليمنية بفروعها وعملاتها، واحصل على رابط وباركود QR فوري.</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="sync-badge" id="syncStatusBadge">حفظ محلي فوري</span>
+        <a href="login.html?next=wallets-dashboard.html" class="btn btn-outline btn-sm" id="cloudLoginBtn" hidden>تسجيل الدخول للمزامنة السحابية</a>
+        <a href="pay.html?s=aljahfali" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm" id="openLivePageBtn">فتح صفحتي</a>
+      </div>
+    </section>
+
+    <div id="dashNotice" class="wh-notice" role="status" aria-live="polite" hidden></div>
+
+    <div class="dash-tabs" role="tablist" aria-label="أقسام لوحة المحافظ">
+      <button type="button" class="dash-tab-btn active" role="tab" aria-selected="true" data-dash-tab="identity">1. هوية الصفحة</button>
+      <button type="button" class="dash-tab-btn" role="tab" aria-selected="false" data-dash-tab="wallets">2. المحافظ والفروع</button>
+      <button type="button" class="dash-tab-btn" role="tab" aria-selected="false" data-dash-tab="qr">3. الرابط وباركود QR</button>
+      <button type="button" class="dash-tab-btn" role="tab" aria-selected="false" data-dash-tab="stats">4. الإحصائيات</button>
+    </div>
+
+    <div class="dash-grid">
+      <div>
+        <!-- Tab 1: Identity & Theme -->
+        <section class="dash-panel" id="tabIdentity" role="tabpanel">
+          <h2>هوية صفحتك ومظهرها</h2>
+          <p class="dash-panel-sub">البيانات التي تظهر لعملائك أعلى صفحة الدفع وعلى بطاقة باركود QR.</p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="pageTitle">اسم المتجر أو صاحب الصفحة</label>
+              <input id="pageTitle" type="text" maxlength="80" placeholder="مثال: متجر الجحفلي للحلول الرقمية">
+            </div>
+
+            <div class="field">
+              <label for="pageBeneficiary">اسم المستفيد الافتراضي</label>
+              <input id="pageBeneficiary" type="text" maxlength="80" placeholder="مثال: محمد علي الجحفلي">
+            </div>
+
+            <div class="field full">
+              <label for="pageSubtitle">وصف مختصر أسفل الاسم</label>
+              <input id="pageSubtitle" type="text" maxlength="120" placeholder="اختر المحفظة المناسبة للتحويل المباشر">
+            </div>
+
+            <div class="field">
+              <label for="pageSlug">الرابط المختصر (بالإنجليزية)</label>
+              <div class="slug-input-wrap">
+                <span class="slug-prefix">pay.html?s=</span>
+                <input id="pageSlug" type="text" maxlength="48" dir="ltr" placeholder="my-store">
+              </div>
+              <span class="field-hint">حروف إنجليزية وأرقام وشرطة (-) فقط.</span>
+            </div>
+
+            <div class="field">
+              <label for="pageWhatsapp">رقم واتساب لاستقبال السندات (اختياري)</label>
+              <input id="pageWhatsapp" type="tel" maxlength="20" dir="ltr" placeholder="967782611415">
+              <span class="field-hint">يظهر كزر مباشر أسفل الصفحة لإرسال سند التحويل.</span>
+            </div>
+
+            <div class="field full">
+              <label for="pageNotice">تنبيه أمان قبل التحويل</label>
+              <input id="pageNotice" type="text" maxlength="140" placeholder="تأكد من مطابقة اسم المستفيد قبل إتمام التحويل">
+            </div>
+
+            <div class="field">
+              <label for="pageTheme">المظهر الافتراضي للصفحة</label>
+              <select id="pageTheme">
+                <option value="light">فاتح (Light)</option>
+                <option value="dark">داكن (Dark)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="pageLayout">تخطيط عرض المحافظ</label>
+              <select id="pageLayout">
+                <option value="one">محفظة واحدة في الصف (مفصّل)</option>
+                <option value="two">محفظتان في الصف (مختصر)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
+            <button type="button" class="btn btn-outline btn-sm" id="loadOfficialPresetBtn">تحميل نموذج الجحفلي الكامل</button>
+            <button type="button" class="btn btn-dark btn-sm" data-goto-tab="wallets">التالي: إدارة المحافظ</button>
+          </div>
+        </section>
+
+        <!-- Tab 2: Wallets & Branches Manager -->
+        <section class="dash-panel" id="tabWallets" role="tabpanel" hidden>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;">
+            <div>
+              <h2>المحافظ والفروع والعملات</h2>
+              <p class="dash-panel-sub" style="margin:0;">أضف محافظك اليمنية، رتبها، وأضف عدة فروع أو عملات داخل نفس المحفظة.</p>
+            </div>
+            <button type="button" class="btn btn-amber btn-sm" id="openWalletPickerBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              <span>إضافة محفظة</span>
+            </button>
+          </div>
+
+          <div id="builderWalletsList"></div>
+
+          <div style="margin-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" data-goto-tab="identity">السابق: هوية الصفحة</button>
+            <button type="button" class="btn btn-dark btn-sm" data-goto-tab="qr">التالي: الرابط وباركود QR</button>
+          </div>
+        </section>
+
+        <!-- Tab 3: Share Link & Printable QR Poster -->
+        <section class="dash-panel" id="tabQr" role="tabpanel" hidden>
+          <h2>رابط صفحتك وباركود QR القابل للطباعة</h2>
+          <p class="dash-panel-sub">شارك الرابط مباشرة عبر واتساب أو حمّل بطاقة الـ QR واطبعها لمتجرك.</p>
+
+          <label for="shareUrlInput" style="display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;">رابط صفحتك الجاهز للمشاركة:</label>
+          <div class="share-url-box">
+            <input id="shareUrlInput" type="text" readonly>
+            <button type="button" class="btn btn-dark btn-sm" id="copyShareUrlBtn">نسخ الرابط</button>
+          </div>
+
+          <div class="qr-poster-preview printable-qr-area" id="dashQrPoster">
+            <div class="qr-poster-header">
+              <h3 id="dashPosterTitle"></h3>
+              <p id="dashPosterSub">امسح الباركود لعرض جميع المحافظ والحسابات</p>
+            </div>
+            <div class="qr-svg-wrap" id="dashQrSvgBox"></div>
+            <div class="qr-poster-wallets" id="dashPosterWallets"></div>
+            <div style="font-size:12px;color:#6b7485;font-weight:700;">خدمة اجمع محافظك — الجحفلي للحلول الرقمية</div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;">
+            <button type="button" class="btn btn-amber" id="dashDownloadPosterBtn">تحميل بطاقة الطباعة PNG</button>
+            <button type="button" class="btn btn-outline" id="dashDownloadQrOnlyBtn">تحميل QR فقط PNG</button>
+            <button type="button" class="btn btn-dark" id="dashPrintPosterBtn">طباعة البطاقة</button>
+            <a id="dashShareWaBtn" href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">مشاركة عبر واتساب</a>
+          </div>
+        </section>
+
+        <!-- Tab 4: Analytics -->
+        <section class="dash-panel" id="tabStats" role="tabpanel" hidden>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;">
+            <div>
+              <h2>إحصائيات صفحتك</h2>
+              <p class="dash-panel-sub" style="margin:0;">متابعة زيارات الصفحة وعمليات نسخ أرقام المحافظ.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="refreshStatsBtn">تحديث الإحصائيات</button>
+          </div>
+
+          <div class="stats-cards">
+            <div class="stat-tile">
+              <span>إجمالي الزيارات</span>
+              <strong id="statVisits">0</strong>
+            </div>
+            <div class="stat-tile">
+              <span>عمليات نسخ الأرقام</span>
+              <strong id="statCopies">0</strong>
+            </div>
+            <div class="stat-tile">
+              <span>المحافظ المفعلة</span>
+              <strong id="statActiveWallets">0</strong>
+            </div>
+          </div>
+
+          <h3 style="margin:0 0 12px;font-size:16.5px;">أكثر المحافظ استخداماً</h3>
+          <div id="statWalletBars"></div>
+        </section>
+      </div>
+
+      <!-- Sticky Live Phone Preview Pane -->
+      <aside class="sticky-preview" aria-label="معاينة فورية لصفحة العميل">
+        <div class="phone-frame">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen" id="livePreviewScreen" data-phone-theme="light">
+            <div class="phone-store-head">
+              <div class="phone-avatar" id="livePreviewAvatar">ج</div>
+              <strong id="livePreviewTitle">متجري</strong>
+              <small id="livePreviewSub"></small>
+            </div>
+            <div class="phone-notice" id="livePreviewNotice"></div>
+            <div class="phone-wallets" id="livePreviewWallets"></div>
+          </div>
+        </div>
+        <div style="text-align:center;font-size:13px;color:var(--muted);">معاينة فورية تتحدث مع كل تعديل تقوم به</div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Wallet Picker Modal (18 Yemeni Wallets) -->
+  <div class="wh-modal-backdrop" id="walletPickerModal" hidden>
+    <div class="wh-modal" role="dialog" aria-modal="true" aria-labelledby="pickerModalTitle">
+      <div class="wh-modal-head">
+        <h3 id="pickerModalTitle">اختر محفظة أو بنكاً لإضافته</h3>
+        <button type="button" class="wh-modal-close" id="pickerModalClose" aria-label="إغلاق">×</button>
+      </div>
+      <div class="picker-grid" id="walletPickerGrid"></div>
+    </div>
+  </div>
+
+  <footer class="wh-footer">
+    <div class="wrap wh-footer-inner">
+      <span>تطوير <strong>الجحفلي للحلول الرقمية</strong> · محمد الجحفلي (<bdi>782611415</bdi>)</span>
+      <nav class="wh-footer-links" aria-label="روابط التذييل">
+        <a href="wallets-hub.html">عن الخدمة</a>
+        <a href="wallets-directory.html">دليل المحافظ</a>
+        <a href="subscriptions.html">متجر الاشتراكات</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="wh-toast" id="whToast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

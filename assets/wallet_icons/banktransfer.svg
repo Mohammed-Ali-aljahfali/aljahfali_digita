@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="تحويل بنكي">
+  <rect width="64" height="64" rx="16" fill="#0f3d6e"/>
+  <path d="M32 13L13 23h38L32 13z" fill="#ffffff"/>
+  <rect x="16" y="26" width="5" height="17" rx="1.5" fill="#e2eef9"/>
+  <rect x="25" y="26" width="5" height="17" rx="1.5" fill="#e2eef9"/>
+  <rect x="34" y="26" width="5" height="17" rx="1.5" fill="#e2eef9"/>
+  <rect x="43" y="26" width="5" height="17" rx="1.5" fill="#e2eef9"/>
+  <rect x="13" y="46" width="38" height="5" rx="2" fill="#f4971f"/>
+</svg>
