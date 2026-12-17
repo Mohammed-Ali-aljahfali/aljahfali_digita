@@ -1,254 +1,289 @@
-// الجحفلي للحلول الرقمية - Professional Interactions
+// الجحفلي للحلول الرقمية — Interactive UI, Marquee Showcase, and Hardened Form Actions
+(function () {
+  'use strict';
 
-const siteHeader = document.getElementById('siteHeader');
-const scrollProgress = document.getElementById('scrollProgress');
-const menuToggle = document.getElementById('menuToggle');
-const mainNav = document.getElementById('mainNav');
+  const siteHeader = document.getElementById('siteHeader');
+  const scrollProgress = document.getElementById('scrollProgress');
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
 
-window.addEventListener('scroll', () => {
-  siteHeader.classList.toggle('scrolled', window.scrollY > 35);
-  const max = document.documentElement.scrollHeight - window.innerHeight;
-  const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
-  scrollProgress.style.width = `${pct}%`;
-});
-
-if (menuToggle) {
-  menuToggle.addEventListener('click', () => {
-    mainNav.classList.toggle('active');
-    menuToggle.classList.toggle('active');
-  });
-}
-
-document.querySelectorAll('.main-nav a').forEach(link => {
-  link.addEventListener('click', () => {
-    mainNav.classList.remove('active');
-    menuToggle?.classList.remove('active');
-  });
-});
-
-const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('active');
-      observer.unobserve(entry.target);
+  window.addEventListener('scroll', () => {
+    if (siteHeader) siteHeader.classList.toggle('scrolled', window.scrollY > 35);
+    if (scrollProgress) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+      scrollProgress.style.width = `${pct}%`;
     }
-  });
-}, { threshold: 0.12 });
-reveals.forEach(el => observer.observe(el));
+  }, { passive: true });
 
-// Contact forms handler - sends prepared WhatsApp message or copies and redirects to Telegram Bot.
-document.querySelectorAll('.contact-form').forEach(form => {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-
-    const data = new FormData(form);
-    let text = `طلب خدمة جديد من موقع الجحفلي للحلول الرقمية:\n`;
-    text += `------------------------------------------\n`;
-    text += `الاسم: ${data.get('name') || ''}\n`;
-    text += `الهاتف: ${data.get('phone') || ''}\n`;
-    
-    if (data.get('email')) {
-      text += `البريد الإلكتروني: ${data.get('email')}\n`;
-    }
-    if (data.get('service')) {
-      text += `نوع الخدمة: ${data.get('service')}\n`;
-    }
-    if (data.get('budget')) {
-      text += `الميزانية: ${data.get('budget')}\n`;
-    }
-    
-    text += `وصف المشروع:\n${data.get('message') || ''}\n`;
-    text += `------------------------------------------\n`;
-    text += `تم الإرسال من موقع: aljahfalidigital.com`;
-
-    const submitter = e.submitter;
-    const action = submitter ? submitter.getAttribute('data-action') : 'whatsapp';
-    const note = form.querySelector('.form-note') || document.getElementById('formNote');
-
-    if (action === 'telegram') {
-      // Copy to clipboard and open Telegram bot
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => {
-          if (note) note.textContent = 'تم نسخ تفاصيل طلبك تلقائياً! سيفتح تليجرام الآن، يرجى لصق الرسالة وإرسالها للبوت.';
-          setTimeout(() => {
-            window.open('https://t.me/AljahfaliDigitalBot', '_blank');
-          }, 1500);
-        }).catch(() => {
-          if (note) note.textContent = 'يرجى فتح تليجرام ومراسلة البوت @AljahfaliDigitalBot مباشرة.';
-          window.open('https://t.me/AljahfaliDigitalBot', '_blank');
-        });
-      } else {
-        // Fallback if clipboard API is not supported
-        if (note) note.textContent = 'سيفتح تليجرام الآن لمراسلة البوت @AljahfaliDigitalBot.';
-        window.open('https://t.me/AljahfaliDigitalBot', '_blank');
-      }
-    } else {
-      // Default: WhatsApp redirection
-      const url = `https://wa.me/967782611415?text=${encodeURIComponent(text)}`;
-      if (note) note.textContent = 'تم تجهيز رسالتك، سيتم فتح واتساب لإرسال الطلب.';
-      window.open(url, '_blank');
-    }
-  });
-});
-
-// Dynamic Section Glow Background Observer (Design Inspiration from e-jaib.com)
-const glowSections = document.querySelectorAll('section[data-glow-color], header[data-glow-color], footer[data-glow-color]');
-const glowContainer = document.getElementById('dynamicGlowContainer');
-const glowLayers = [
-  document.getElementById('glowLayer1'),
-  document.getElementById('glowLayer2')
-];
-let activeGlowLayerIdx = 0;
-
-if (glowContainer && glowLayers[0] && glowLayers[1]) {
-  const glowObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const section = entry.target;
-        const color = section.getAttribute('data-glow-color') || 'rgba(0, 174, 239, 0.08)';
-        const posX = section.getAttribute('data-glow-x') || '50%';
-        const posY = section.getAttribute('data-glow-y') || '50%';
-        
-        // Target the inactive layer
-        const inactiveLayerIdx = 1 - activeGlowLayerIdx;
-        const inactiveLayer = glowLayers[inactiveLayerIdx];
-        const activeLayer = glowLayers[activeGlowLayerIdx];
-        
-        // Update styling of the inactive layer
-        inactiveLayer.style.setProperty('--glow-color', color);
-        inactiveLayer.style.setProperty('--glow-x', posX);
-        inactiveLayer.style.setProperty('--glow-y', posY);
-        
-        // Crossfade layers
-        inactiveLayer.classList.add('active');
-        activeLayer.classList.remove('active');
-        
-        // Swap indices
-        activeGlowLayerIdx = inactiveLayerIdx;
-      }
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener('click', () => {
+      const active = mainNav.classList.toggle('active');
+      menuToggle.classList.toggle('active', active);
+      menuToggle.setAttribute('aria-expanded', String(active));
     });
-  }, {
-    threshold: 0.15, // trigger when 15% of the section enters the viewport
-    rootMargin: '-20% 0px -30% 0px' // offset boundaries to focus on current scroll section
-  });
-
-  glowSections.forEach(sec => glowObserver.observe(sec));
-}
-
-// Auto Image Slideshow Slider for Hero Section
-const heroSlides = document.querySelectorAll('.hero-slide');
-const heroDots = document.querySelectorAll('.hero-slider-dots .dot');
-if (heroSlides.length > 0 && heroDots.length > 0) {
-  let currentSlide = 0;
-  const slideInterval = 4000; // 4 seconds
-
-  function nextSlide() {
-    heroSlides[currentSlide].classList.remove('active');
-    heroDots[currentSlide].classList.remove('active');
-    currentSlide = (currentSlide + 1) % heroSlides.length;
-    heroSlides[currentSlide].classList.add('active');
-    heroDots[currentSlide].classList.add('active');
   }
 
-  let slideTimer = setInterval(nextSlide, slideInterval);
-
-  heroDots.forEach((dot, idx) => {
-    dot.addEventListener('click', () => {
-      clearInterval(slideTimer);
-      heroSlides[currentSlide].classList.remove('active');
-      heroDots[currentSlide].classList.remove('active');
-      currentSlide = idx;
-      heroSlides[currentSlide].classList.add('active');
-      heroDots[currentSlide].classList.add('active');
-      slideTimer = setInterval(nextSlide, slideInterval);
+  document.querySelectorAll('.main-nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav?.classList.remove('active');
+      menuToggle?.classList.remove('active');
+      menuToggle?.setAttribute('aria-expanded', 'false');
     });
   });
-}
 
-// Auto Image/GIF Slideshow for Service Cards
-const cardSliders = document.querySelectorAll('.card-slider');
-cardSliders.forEach(slider => {
-  const slides = slider.querySelectorAll('.card-slide');
-  const dots = slider.parentElement.querySelectorAll('.card-slider-dots .card-dot');
-  if (slides.length > 0 && dots.length > 0) {
-    let current = 0;
-    const interval = 3500; // 3.5 seconds
-    
-    function nextCardSlide() {
-      slides[current].classList.remove('active');
-      dots[current].classList.remove('active');
-      current = (current + 1) % slides.length;
-      slides[current].classList.add('active');
-      dots[current].classList.add('active');
+  const reveals = document.querySelectorAll('.reveal');
+  if (reveals.length && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('active'));
+  }
+
+  function cleanField(value, maxLen = 500) {
+    return String(value || '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '').trim().slice(0, maxLen);
+  }
+
+  function openExternalSafe(url) {
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }
+
+  // Contact forms handler — builds a WhatsApp or Telegram message locally (no database).
+  document.querySelectorAll('.contact-form').forEach(form => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const data = new FormData(form);
+      const name = cleanField(data.get('name'), 120);
+      const phone = cleanField(data.get('phone'), 40);
+      const email = cleanField(data.get('email'), 120);
+      const service = cleanField(data.get('service'), 80);
+      const budget = cleanField(data.get('budget'), 80);
+      const message = cleanField(data.get('message'), 1200);
+
+      let text = 'طلب خدمة جديد من موقع الجحفلي للحلول الرقمية:\n';
+      text += '------------------------------------------\n';
+      text += `الاسم: ${name}\n`;
+      text += `الهاتف: ${phone}\n`;
+      if (email) text += `البريد الإلكتروني: ${email}\n`;
+      if (service) text += `نوع الخدمة: ${service}\n`;
+      if (budget) text += `الميزانية: ${budget}\n`;
+      text += `وصف المشروع:\n${message}\n`;
+      text += '------------------------------------------\n';
+      text += 'تم الإرسال من موقع: aljahfalidigital.com';
+
+      const submitter = e.submitter;
+      const action = submitter ? submitter.getAttribute('data-action') : 'whatsapp';
+      const note = form.querySelector('.form-note') || document.getElementById('formNote');
+
+      if (action === 'telegram') {
+        const tgUrl = 'https://t.me/AljahfaliDigitalBot';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            if (note) note.textContent = 'تم نسخ تفاصيل طلبك تلقائياً! سيفتح تليجرام الآن، يرجى لصق الرسالة وإرسالها للبوت.';
+            setTimeout(() => openExternalSafe(tgUrl), 1200);
+          }).catch(() => {
+            if (note) note.textContent = 'يرجى فتح تليجرام ومراسلة البوت @AljahfaliDigitalBot مباشرة.';
+            openExternalSafe(tgUrl);
+          });
+        } else {
+          if (note) note.textContent = 'سيفتح تليجرام الآن لمراسلة البوت @AljahfaliDigitalBot.';
+          openExternalSafe(tgUrl);
+        }
+      } else {
+        const supportPhone = window.ALJAHFALI_CONFIG?.supportPhone || '967782611415';
+        const url = `https://wa.me/${supportPhone}?text=${encodeURIComponent(text)}`;
+        if (note) note.textContent = 'تم تجهيز رسالتك، سيتم فتح واتساب لإرسال الطلب.';
+        openExternalSafe(url);
+      }
+    });
+  });
+
+  // Auto Image Slideshow Slider for Hero Section
+  const heroSlides = document.querySelectorAll('.hero-slide');
+  const heroDots = document.querySelectorAll('.hero-slider-dots .dot');
+  if (heroSlides.length > 0 && heroDots.length > 0) {
+    let currentSlide = 0;
+    const slideInterval = 4000;
+
+    function showHeroSlide(index) {
+      heroSlides[currentSlide].classList.remove('active');
+      heroDots[currentSlide].classList.remove('active');
+      currentSlide = index % heroSlides.length;
+      heroSlides[currentSlide].classList.add('active');
+      heroDots[currentSlide].classList.add('active');
     }
-    
-    let timer = setInterval(nextCardSlide, interval);
-    
-    dots.forEach((dot, idx) => {
+
+    let slideTimer = setInterval(() => showHeroSlide(currentSlide + 1), slideInterval);
+    heroDots.forEach((dot, idx) => {
       dot.addEventListener('click', () => {
-        clearInterval(timer);
-        slides[current].classList.remove('active');
-        dots[current].classList.remove('active');
-        current = idx;
-        slides[current].classList.add('active');
-        dots[current].classList.add('active');
-        timer = setInterval(nextCardSlide, interval);
+        clearInterval(slideTimer);
+        showHeroSlide(idx);
+        slideTimer = setInterval(() => showHeroSlide(currentSlide + 1), slideInterval);
       });
     });
   }
-});
 
-// FAQ Accordion + Typewriter Effect
-const faqItems = document.querySelectorAll('.faq-item');
+  // Auto Image/GIF Slideshow for Service Cards
+  document.querySelectorAll('.card-slider').forEach(slider => {
+    const slides = slider.querySelectorAll('.card-slide');
+    const dots = slider.parentElement?.querySelectorAll('.card-slider-dots .card-dot') || [];
+    if (slides.length > 0 && dots.length > 0) {
+      let current = 0;
+      const interval = 3500;
 
-function typeAnswer(typedEl, text, speed = 18) {
-  typedEl.textContent = '';
-  typedEl.classList.add('typing');
-  let i = 0;
-  const interval = setInterval(() => {
-    typedEl.textContent += text[i];
-    i++;
-    if (i >= text.length) {
-      clearInterval(interval);
-      typedEl.classList.remove('typing');
-    }
-  }, speed);
-  return interval;
-}
-
-let activeTypingInterval = null;
-
-faqItems.forEach(item => {
-  const question = item.querySelector('.faq-question');
-  const typedEl = item.querySelector('.faq-typed');
-  const answerText = item.dataset.answer || '';
-
-  question.addEventListener('click', () => {
-    const isOpen = item.classList.contains('faq-open');
-
-    // Close all items (use faq-open NOT active, to avoid breaking reveal system)
-    faqItems.forEach(other => {
-      other.classList.remove('faq-open');
-      const otherTyped = other.querySelector('.faq-typed');
-      if (otherTyped) {
-        otherTyped.textContent = '';
-        otherTyped.classList.remove('typing');
+      function showCardSlide(index) {
+        slides[current].classList.remove('active');
+        dots[current].classList.remove('active');
+        current = index % slides.length;
+        slides[current].classList.add('active');
+        dots[current].classList.add('active');
       }
-    });
-    if (activeTypingInterval) {
-      clearInterval(activeTypingInterval);
-      activeTypingInterval = null;
-    }
 
-    // Open clicked item if it was closed
-    if (!isOpen) {
-      item.classList.add('faq-open');
-      if (typedEl && answerText) {
-        activeTypingInterval = typeAnswer(typedEl, answerText, 18);
-      }
+      let timer = setInterval(() => showCardSlide(current + 1), interval);
+      dots.forEach((dot, idx) => {
+        dot.addEventListener('click', () => {
+          clearInterval(timer);
+          showCardSlide(idx);
+          timer = setInterval(() => showCardSlide(current + 1), interval);
+        });
+      });
     }
   });
-});
 
+  // Homepage Dual-Track Subscriptions Marquee Showcase
+  function initHomeSubscriptionsMarquee() {
+    const top = document.getElementById('homeSubMarqueeTop');
+    const bottom = document.getElementById('homeSubMarqueeBottom');
+    const viewport = document.getElementById('homeSubMarqueeViewport');
+    const catalog = Array.isArray(window.PRODUCTS_CATALOG) ? window.PRODUCTS_CATALOG : [];
+    const core = window.StoreCore;
+    if (!top || !bottom || !viewport || !catalog.length || !core) return;
 
+    const categoryLabels = {
+      ai: 'الذكاء الاصطناعي',
+      design: 'التصميم والمونتاج',
+      entertainment: 'الترفيه',
+      productivity: 'الإنتاجية والتعليم',
+      microsoft: 'مايكروسوفت',
+      security: 'الحماية والأمان'
+    };
+
+    const mid = Math.ceil(catalog.length / 2);
+    const firstHalf = catalog.slice(0, mid);
+    const secondHalf = catalog.slice(mid);
+
+    function tileHtml(product) {
+      const accent = core.safeHexColor(product.brand_color, '#0070F0');
+      const iconSrc = core.safeURL(product.icon, 'assets/logo.png');
+      const label = product.brand_label || product.title || '';
+      const cat = categoryLabels[product.category] || 'اشتراك رقمي';
+      return `<a class="home-ticker-tile" href="product.html?id=${encodeURIComponent(product.id)}" draggable="false" style="--tile-accent:${core.escapeHTML(accent)}">
+        <span class="home-ticker-icon"><img src="${core.escapeHTML(iconSrc)}" width="26" height="26" alt="" loading="lazy"></span>
+        <span class="home-ticker-info">
+          <strong>${core.escapeHTML(label)}</strong>
+          <span>${core.escapeHTML(cat)}</span>
+        </span>
+      </a>`;
+    }
+
+    top.innerHTML = firstHalf.concat(firstHalf).map(tileHtml).join('');
+    bottom.innerHTML = secondHalf.concat(secondHalf).map(tileHtml).join('');
+
+    let isDown = false;
+    let startX = 0;
+    let startScroll = 0;
+    let dragged = false;
+
+    viewport.addEventListener('pointerdown', e => {
+      isDown = true;
+      dragged = false;
+      startX = e.clientX;
+      startScroll = viewport.scrollLeft;
+      viewport.classList.add('dragging');
+    });
+
+    viewport.addEventListener('pointermove', e => {
+      if (!isDown) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 6) dragged = true;
+      viewport.scrollLeft = startScroll - dx;
+    });
+
+    const endDrag = () => {
+      isDown = false;
+      viewport.classList.remove('dragging');
+    };
+
+    viewport.addEventListener('pointerup', endDrag);
+    viewport.addEventListener('pointerleave', endDrag);
+    viewport.addEventListener('pointercancel', endDrag);
+    viewport.addEventListener('click', e => {
+      if (dragged) e.preventDefault();
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHomeSubscriptionsMarquee);
+  } else {
+    initHomeSubscriptionsMarquee();
+  }
+
+  // FAQ Accordion + Typewriter Effect
+  const faqItems = document.querySelectorAll('.faq-item');
+  let activeTypingInterval = null;
+
+  function typeAnswer(typedEl, text, speed = 18) {
+    typedEl.textContent = '';
+    typedEl.classList.add('typing');
+    let i = 0;
+    const interval = setInterval(() => {
+      typedEl.textContent += text[i];
+      i++;
+      if (i >= text.length) {
+        clearInterval(interval);
+        typedEl.classList.remove('typing');
+      }
+    }, speed);
+    return interval;
+  }
+
+  faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+    const typedEl = item.querySelector('.faq-typed');
+    const answerText = item.dataset.answer || '';
+    if (!question) return;
+
+    question.addEventListener('click', () => {
+      const isOpen = item.classList.contains('faq-open');
+
+      faqItems.forEach(other => {
+        other.classList.remove('faq-open');
+        const otherTyped = other.querySelector('.faq-typed');
+        if (otherTyped) {
+          otherTyped.textContent = '';
+          otherTyped.classList.remove('typing');
+        }
+      });
+
+      if (activeTypingInterval) {
+        clearInterval(activeTypingInterval);
+        activeTypingInterval = null;
+      }
+
+      if (!isOpen) {
+        item.classList.add('faq-open');
+        if (typedEl && answerText) {
+          activeTypingInterval = typeAnswer(typedEl, answerText, 18);
+        }
+      }
+    });
+  });
+})();

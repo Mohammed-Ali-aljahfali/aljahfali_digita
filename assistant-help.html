@@ -1,31 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="noindex,follow"><meta name="theme-color" content="#081d35">
-  <title>مركز المساعدة | الجحفلي للحلول الرقمية</title>
-  <meta name="description" content="إجابات ومعلومات معتمدة عن خدمات الجحفلي والاشتراكات والشراء.">
-  <link rel="icon" href="favicon.ico"><link rel="stylesheet" href="assets/css/storefront.css">
-  <script defer src="assets/js/store-config.js"></script><script defer src="assets/js/store-core.js"></script>
-  <script defer src="assets/vendor/supabase.min.js"></script><script defer src="assets/js/supabase-client.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061426">
+  <title>مركز المساعدة والخصوصية | الجحفلي للحلول الرقمية</title>
+  <meta name="description" content="معلومات عن المساعد الذكي وسياسة الخصوصية وآلية طلب الباقات والخدمات عبر واتساب لدى الجحفلي للحلول الرقمية.">
+  <link rel="canonical" href="https://aljahfalidigital.com/assistant-help.html">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/storefront.css">
+  <link rel="stylesheet" href="assets/css/assistant.css">
+  <script defer src="assets/js/store-config.js"></script>
+  <script defer src="assets/js/store-core.js"></script>
+  <script defer src="assets/data/products.js"></script>
   <script defer src="assets/js/assistant-help.js"></script>
-<link rel="stylesheet" href="assets/css/assistant.css">
-<script defer src="assets/data/products.js"></script>
-<script defer src="assets/js/assistant-knowledge.js"></script>
-<script defer src="assets/js/assistant.js"></script>
+  <script defer src="assets/js/assistant-knowledge.js"></script>
+  <script defer src="assets/js/assistant.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#mainContent">انتقل إلى المحتوى</a>
-  <header class="store-header"><div class="site-shell header-inner"><a class="store-brand" href="index.html"><img src="assets/logo.png" width="48" height="48" alt="شعار الجحفلي"><strong>الجحفلي</strong></a><nav aria-label="التنقل"><a href="subscriptions.html">المتجر</a> · <a href="contact.html">الدعم</a> · <a href="account.html">حسابي</a></nav></div></header>
+  <div class="top-note">الجحفلي للحلول الرقمية • مركز المساعدة والخصوصية</div>
+
+  <header class="store-header">
+    <div class="site-shell header-inner">
+      <a class="store-brand" href="index.html" aria-label="الجحفلي للحلول الرقمية — الرئيسية">
+        <img src="assets/logo.png" width="44" height="44" alt="شعار الجحفلي">
+        <div><strong>الجحفلي</strong><span>للحلول الرقمية</span></div>
+      </a>
+      <nav class="store-nav" id="storeNav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="index.html#services">خدماتنا</a>
+        <a href="pricing.html">باقات الخدمات</a>
+        <a href="subscriptions.html">الاشتراكات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-whatsapp btn-small" href="https://wa.me/967782611415" target="_blank" rel="noopener noreferrer"><span>واتساب</span></a>
+        <button type="button" class="menu-button" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="storeNav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
   <main class="site-shell page-main" id="mainContent">
-    <nav class="breadcrumb" aria-label="مسار الصفحة"><a href="index.html">الرئيسية</a> / <a href="assistant-help.html">مركز المساعدة</a></nav>
-    <h1 id="helpTitle" class="page-title">مركز المساعدة</h1>
-    <p class="page-intro">معلومات عامة اعتمدتها إدارة المتجر. للأسئلة الخاصة بطلبك، افتح حسابك أو تواصل مع الدعم.</p>
-    <section class="panel detail-section" aria-labelledby="aboutAssistant"><h2 id="aboutAssistant">عن المساعد وخصوصيتك</h2><p>المساعد آلي، ويستند إلى كتالوج المتجر والمعلومات المنشورة. قد يخطئ؛ راجع رابط المصدر والسعر النهائي قبل الشراء. عند عدم توفر المعلومة يمكنك التواصل مع فريق الدعم.</p><p>عند تفعيل الردود الذكية، تُرسل الأسئلة وسياق المحادثة العام والمعلومات ذات الصلة إلى Groq لصياغة الإجابة. لا تكتب كلمات مرور أو رموز تحقق أو بيانات دفع. نتائج متابعة طلباتك تُعرض بعد تسجيل الدخول، ولا تُرسل إلى Groq.</p><p>تحتفظ هذه الصفحة بالمحادثة في الذاكرة أثناء فتحها، دون حفظ نصها في قاعدة بيانات المتجر. «محادثة جديدة» أو إعادة تحميل الصفحة يمسحان المحادثة المحلية. لمعرفة التفاصيل المتعلقة بمعالجة البيانات، راجع <a href="policy.html?slug=privacy">سياسة الخصوصية</a>.</p></section>
-    <p id="helpStatus" class="notice" role="status">جارٍ تحميل المعلومات…</p>
-    <section id="helpContent" class="panel policy-content" aria-label="معلومات المساعدة" hidden></section>
-    <button id="helpRetry" class="btn btn-secondary" type="button" hidden>إعادة المحاولة</button>
+    <nav class="breadcrumb" aria-label="مسار الصفحة">
+      <a href="index.html">الرئيسية</a>
+      <span aria-hidden="true">/</span>
+      <span>مركز المساعدة</span>
+    </nav>
+
+    <h1 class="page-title">عن المساعد الذكي وخصوصيتك</h1>
+    <p class="page-intro">إجابات واضحة حول آلية عمل المساعد الذكي وطريقة التواصل وطلب الباقات والخدمات لدى الجحفلي للحلول الرقمية.</p>
+
+    <section class="panel detail-section">
+      <h2>كيف يعمل المساعد الذكي؟</h2>
+      <p>يعمل المساعد الذكي بشكل فوري ومحلي داخل متصفحك استناداً إلى دليل الباقات والخدمات الرسمي في موقع الجحفلي للحلول الرقمية.</p>
+      <p>يمكنه مساعدتك في التعرف على مميزات باقات الاشتراكات الرقمية، مدة كل باقة، نوع التفعيل والضمان، وخدمات تطوير المواقع والتطبيقات وبوتات تليجرام.</p>
+    </section>
+
+    <section class="panel detail-section">
+      <h2>حماية الخصوصية وعدم استخدام قواعد بيانات</h2>
+      <p>لا يُرسل المساعد أي سؤال إلى خوادم خارجية ولا يُخزّن المحادثات في أي قاعدة بيانات. تبقى المحادثة مؤقتة في الذاكرة فقط وتُمسح تلقائياً عند إغلاق الصفحة أو الضغط على «محادثة جديدة».</p>
+      <p>لضمان أمانك، يُنصح دائماً بعدم كتابة أي كلمات مرور أو رموز تحقق سرية داخل أي محادثة. لمزيد من التفاصيل راجع <a href="policy.html?slug=privacy">سياسة الخصوصية</a>.</p>
+    </section>
+
+    <section class="panel detail-section">
+      <h2>طلب الباقات والدعم المباشر</h2>
+      <p>لطلب أي باقة اشتراك أو الاستفسار عن العروض والتفاصيل أو بدء مشروع برمجي، تواصل معنا مباشرة عبر واتساب على الرقم <strong><bdi>782611415</bdi></strong>.</p>
+      <div class="hero-actions space-top">
+        <a class="btn btn-whatsapp" href="https://wa.me/967782611415" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
+        <a class="btn btn-secondary" href="subscriptions.html">تصفح باقات الاشتراكات</a>
+      </div>
+    </section>
   </main>
-  <footer class="store-footer"><div class="site-shell"><p>الجحفلي للحلول الرقمية</p><a href="contact.html">التواصل مع الدعم</a> · <a href="policy.html?slug=privacy">الخصوصية</a></div></footer>
+
+  <footer class="store-footer">
+    <div class="site-shell">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
+        <span>© 2026 الجحفلي للحلول الرقمية — محمد الجحفلي</span>
+        <a href="policy.html?slug=privacy">سياسة الخصوصية</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

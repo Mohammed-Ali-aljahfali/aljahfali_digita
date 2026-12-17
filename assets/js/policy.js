@@ -1,21 +1,122 @@
+/* Static descriptive policies — no database required. */
 (function () {
   'use strict';
-  const titles = { terms: 'شروط الاستخدام', privacy: 'سياسة الخصوصية', refunds: 'سياسة الاستبدال والاسترجاع', warranty: 'سياسة الضمان', 'payment-delivery': 'سياسة الدفع والتسليم' };
+
+  const policies = {
+    terms: {
+      title: 'شروط الاستخدام',
+      body: [
+        'مرحباً بك في موقع الجحفلي للحلول الرقمية (aljahfalidigital.com). باستخدامك لهذا الموقع فإنك توافق على الضوابط التالية:',
+        '',
+        '1. طبيعة الموقع:',
+        'الموقع تعريفي لعرض خدمات تطوير المواقع والتطبيقات وبوتات تليجرام ودليل باقات الاشتراكات الرقمية المتوفرة لدينا. يتم الاتفاق وطلب جميع الباقات والخدمات مباشرة عبر قنوات التواصل المعتمدة وفي مقدمتها واتساب على الرقم 782611415.',
+        '',
+        '2. دقة التفاصيل والتوفر:',
+        'نحرص على تحديث وصف الباقات والمميزات بشكل مستمر. يتم تأكيد التوفر وتفاصيل التفعيل النهائية مباشرة عند التواصل عبر واتساب قبل بدء التنفيذ.',
+        '',
+        '3. الاستخدام المشروع:',
+        'يلتزم العميل باستخدام الباقات والخدمات البرمجية بما يتوافق مع القوانين وسياسات المنصات الرسمية وعدم مشاركة بيانات الحسابات الشخصية المخصصة مع أطراف غير مصرح لها.',
+        '',
+        '4. التواصل والاستفسار:',
+        'لأي استفسار حول هذه الشروط يمكنك التواصل معنا مباشرة عبر واتساب على الرقم 782611415 أو البريد الإلكتروني aljahfalisolutiondigital@gmail.com.'
+      ].join('\n')
+    },
+    privacy: {
+      title: 'سياسة الخصوصية',
+      body: [
+        'نلتزم في الجحفلي للحلول الرقمية بحماية خصوصية زوارنا بأعلى درجات الشفافية:',
+        '',
+        '1. عدم جمع قواعد بيانات للمستخدمين:',
+        'هذا الموقع تعريفي وثابت بالكامل، ولا يطلب إنشاء حسابات أو تسجيل دخول، ولا يخزّن بيانات الزوار في أي قاعدة بيانات.',
+        '',
+        '2. المساعد الذكي:',
+        'يعمل المساعد الذكي محلياً داخل متصفحك فقط للإجابة على الأسئلة العامة عن الخدمات والباقات، ولا يرسل محادثاتك إلى أي خادم خارجي ولا يحفظها بعد إغلاق الصفحة.',
+        '',
+        '3. نموذج التواصل وواتساب:',
+        'عند استخدامك لنموذج التواصل في الموقع، يتم تجهيز رسالتك محلياً في متصفحك لفتح تطبيق واتساب أو تليجرام بإرادتك المباشرة دون تخزين البيانات على الموقع.',
+        '',
+        '4. حماية بياناتك:',
+        'لا تطلب إدارة الجحفلي أبداً كلمات مرور محافظك البنكية أو رموز التحقق السرية الخاصة بك.'
+      ].join('\n')
+    },
+    refunds: {
+      title: 'سياسة الاستبدال والاسترجاع',
+      body: [
+        'نحرص في الجحفلي للحلول الرقمية على تقديم باقات وخدمات موثوقة وواضحة:',
+        '',
+        '1. الباقات والاشتراكات الرقمية:',
+        'بمجرد تفعيل الاشتراك أو تسليم المفتاح الرقمي وفق الاتفاق، يخضع الاشتراك لسياسة الضمان الموضحة في تفاصيل الباقة.',
+        '',
+        '2. الاستبدال والتعويض:',
+        'في حال حدوث أي عطل فني أو توقف غير متوقع في الباقة خلال فترة الضمان المحددة، نلتزم بالمعالجة الفورية أو الاستبدال الكامل دون أي تعقيد.',
+        '',
+        '3. التواصل السريع:',
+        'لطلب الدعم أو معالجة أي مشكلة في باقتك، راسلنا مباشرة عبر واتساب على الرقم 782611415 وسيتابع فريقنا طلبك فوراً.'
+      ].join('\n')
+    },
+    warranty: {
+      title: 'سياسة الضمان',
+      body: [
+        'تخضع جميع باقات الاشتراكات الرقمية المعروضة في دليل الجحفلي لضمان واضح وموثوق:',
+        '',
+        '1. مدة الضمان:',
+        'يشمل الضمان كامل المدة المحددة في صفحة تفاصيل كل باقة (شهر كامل، سنة كاملة، أو تنشيط دائم بحسب نوع الباقة).',
+        '',
+        '2. ما يشمله الضمان:',
+        '• معالجة أي توقف فني مفاجئ أثناء فترة الاشتراك.',
+        '• استبدال فوري في حال تعذر استعادة الخدمة.',
+        '• دعم فني وإرشاد مباشر عبر واتساب طوال مدة الباقة.',
+        '',
+        '3. شروط الحفاظ على الضمان:',
+        'الالتزام بعدد الأجهزة المسموح به وعدم تغيير بيانات الحسابات المشتركة خارج التعليمات المرسلة عند التسليم.'
+      ].join('\n')
+    },
+    'payment-delivery': {
+      title: 'آلية التواصل والتسليم',
+      body: [
+        'نعتمد في الجحفلي للحلول الرقمية أسلوباً مباشراً وسريعاً لخدمتكم:',
+        '',
+        '1. اختيار الباقة أو الخدمة:',
+        'تصفّح دليل الاشتراكات الرقمية أو باقات تطوير المواقع والخدمات، واطّلع على المميزات والتفاصيل.',
+        '',
+        '2. التواصل عبر واتساب:',
+        'اضغط على زر «اطلب عبر واتساب» في أي باقة للتواصل المباشر على الرقم 782611415 ومعرفة العرض الحالي وتأكيد الطلب.',
+        '',
+        '3. التسليم والتفعيل:',
+        'يتم تجهيز وتفعيل الباقة وإرسال بيانات الاستخدام وخطوات التفعيل مباشرة عبر محادثة واتساب بسرعة وموثوقية عالية.'
+      ].join('\n')
+    }
+  };
+
   const slug = new URLSearchParams(location.search).get('slug') || 'terms';
-  const title = titles[slug];
-  const notice = document.getElementById('policyNotice'), body = document.getElementById('policyBody'), retry = document.getElementById('policyRetry');
-  document.getElementById('policyTitle').textContent = title || 'السياسة غير موجودة';
-  document.title = (title || 'سياسات المتجر') + ' | الجحفلي للحلول الرقمية';
-  async function load() {
-    if (!title) { notice.textContent = 'اختر إحدى السياسات من الروابط أعلاه.'; return; }
-    retry.hidden = true; notice.hidden = false; notice.textContent = 'جارٍ تحميل السياسة…'; body.hidden = true;
-    try {
-      const policy = await window.AlJahfaliCloud.fetchPolicy(slug);
-      if (!policy) { notice.textContent = 'لم تُنشر نسخة معتمدة من هذه السياسة بعد. تواصل مع إدارة المتجر لمعرفة الشروط قبل الشراء.'; return; }
-      body.textContent = policy.body; body.hidden = false; notice.hidden = true;
-      document.getElementById('policyRobots').content = 'index,follow';
-      const canonical = document.createElement('link'); canonical.rel = 'canonical'; canonical.href = 'https://aljahfalidigital.com/policy.html?slug=' + encodeURIComponent(slug); document.head.append(canonical);
-    } catch { notice.textContent = 'تعذر تحميل السياسة. تحقق من الاتصال وأعد المحاولة.'; retry.hidden = false; }
+  const entry = policies[slug];
+  const titleEl = document.getElementById('policyTitle');
+  const noticeEl = document.getElementById('policyNotice');
+  const bodyEl = document.getElementById('policyBody');
+
+  if (titleEl) titleEl.textContent = entry ? entry.title : 'السياسة غير موجودة';
+  document.title = (entry ? entry.title : 'سياسات الموقع') + ' | الجحفلي للحلول الرقمية';
+
+  document.querySelectorAll('.policy-nav a').forEach(link => {
+    const isCurrent = link.getAttribute('href') === 'policy.html?slug=' + slug;
+    if (isCurrent) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+
+  if (entry && bodyEl) {
+    bodyEl.textContent = entry.body;
+    bodyEl.hidden = false;
+    if (noticeEl) noticeEl.hidden = true;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = 'https://aljahfalidigital.com/policy.html?slug=' + encodeURIComponent(slug);
+  } else if (noticeEl) {
+    noticeEl.textContent = 'اختر إحدى السياسات من الروابط أعلاه.';
+    noticeEl.hidden = false;
   }
-  retry.addEventListener('click', load); load();
+
+  document.getElementById('menuToggle')?.addEventListener('click', () => {
+    const nav = document.getElementById('storeNav');
+    const open = nav?.classList.toggle('open');
+    document.getElementById('menuToggle')?.setAttribute('aria-expanded', String(Boolean(open)));
+  });
 })();
