@@ -92,7 +92,8 @@
     'aria-label': 'المساعد الذكي'
   });
 
-  const launch = el('button', 'sa-launch', '', {
+  const dock = document.querySelector('.floating-actions');
+  const launch = el('button', dock ? 'floating-btn sa-launch sa-launch-docked' : 'sa-launch', '', {
     type: 'button',
     'aria-label': 'فتح مساعد الجحفلي',
     title: 'مساعد الجحفلي الذكي',
@@ -186,7 +187,12 @@
   footer.append(support, clear, help);
 
   dialog.append(header, description, log, controls, form, privacy, footer);
-  root.append(launch, dialog);
+  if (dock) {
+    dock.append(launch);
+    root.append(dialog);
+  } else {
+    root.append(launch, dialog);
+  }
   document.body.append(root);
 
   function scrollLog() {

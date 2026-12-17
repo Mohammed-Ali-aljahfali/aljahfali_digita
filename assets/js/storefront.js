@@ -230,9 +230,8 @@
         <div class="product-logo-wrap">
           <img class="product-logo" src="${esc(iconSrc)}" width="34" height="34" alt="شعار ${esc(product.brand_label || product.title)}" loading="lazy">
         </div>
-        <span class="availability">${icons.shield}<span>${product.is_guaranteed !== false ? 'ضمان كامل' : 'متاح للطلب'}</span></span>
+        ${catName ? `<span class="category-chip">${esc(catName)}</span>` : ''}
       </div>
-      <div class="service-label">${esc(catName)}</div>
       <h3><a href="${productUrl(product.id)}">${esc(product.title || product.brand_label)}</a></h3>
       <p class="card-description">${esc(product.card_desc || product.modal_data?.raw_description_ar || '')}</p>
       <div class="card-meta">
@@ -346,7 +345,7 @@
     const iconSrc = safe(product.icon, 'assets/logo.png');
     const waHref = whatsappPackageLink(product);
     const act = activationLabel(product) || 'حسب الباقة المختارة';
-    const warranty = product.warranty_policy || product.warranty_text || 'ضمان كامل طوال مدة الاشتراك مع دعم فني مباشر.';
+    const supportInfo = m.support_info || 'دعم فني مباشر عبر واتساب 782611415.';
     const pageUrl = absoluteProductUrl(product.id);
 
     if ($('productBreadcrumb')) $('productBreadcrumb').textContent = product.brand_label || product.title;
@@ -374,7 +373,6 @@
               <span class="eyebrow">${esc(categoryLabels[product.category] || product.service_name || 'اشتراك رقمي')}</span>
               <h1>${esc(product.title)}</h1>
               <div class="card-meta" style="margin-bottom:0">
-                <span class="availability">${icons.shield}<span>${product.is_guaranteed !== false ? 'ضمان كامل' : 'متاح للطلب'}</span></span>
                 ${product.duration ? `<span>${esc(product.duration)}</span>` : ''}
                 ${act ? `<span>${esc(act)}</span>` : ''}
               </div>
@@ -386,12 +384,12 @@
         ${renderChecklistSection('مميزات الباقة', m.features)}
 
         <section class="panel detail-section">
-          <h2>تفاصيل التفعيل والضمان</h2>
+          <h2>تفاصيل التفعيل والتواصل</h2>
           <dl class="detail-grid">
             <div><dt>نوع التفعيل</dt><dd>${esc(m.activation_methods || act)}</dd></div>
             <div><dt>طريقة الطلب والتسليم</dt><dd>تواصل وطلب مباشر عبر واتساب وتفعيل سريع لحسابك.</dd></div>
             <div><dt>مدة الباقة</dt><dd>${esc(product.duration || 'حسب الاتفاق عبر واتساب')}</dd></div>
-            <div><dt>الضمان والدعم</dt><dd>${esc(warranty)}</dd></div>
+            <div><dt>الدعم الفني</dt><dd>${esc(supportInfo)}</dd></div>
           </dl>
         </section>
 
@@ -401,7 +399,7 @@
       </div>
 
       <aside class="panel inquiry-panel" aria-label="طلب الباقة عبر واتساب">
-        <span class="inquiry-badge">${icons.shield}<span>متاح للطلب والاستفسار</span></span>
+        <span class="inquiry-badge"><span>متاح للطلب والاستفسار</span></span>
         <h2 class="panel-title">اطلب هذه الباقة الآن</h2>
         <p class="small muted">للحصول على تفاصيل الباقة والتفعيل الفوري، تواصل معنا مباشرة عبر واتساب وسيتم خدمتك فوراً.</p>
 
@@ -409,13 +407,13 @@
           <div class="inquiry-spec-row"><span>المنصة</span><strong>${esc(product.brand_label || product.service_name || '')}</strong></div>
           <div class="inquiry-spec-row"><span>المدة</span><strong>${esc(product.duration || 'حسب الباقة')}</strong></div>
           <div class="inquiry-spec-row"><span>نوع التفعيل</span><strong>${esc(act)}</strong></div>
-          <div class="inquiry-spec-row"><span>الضمان</span><strong>${esc(product.warranty_text || 'ضمان كامل طوال المدة')}</strong></div>
+          <div class="inquiry-spec-row"><span>طريقة الطلب</span><strong>مباشرة عبر واتساب</strong></div>
         </div>
 
         <a class="btn btn-whatsapp btn-block" id="productWhatsappBtn" href="${esc(waHref)}" target="_blank" rel="noopener noreferrer">${icons.whatsapp}<span>اطلب الباقة عبر واتساب</span></a>
         <a class="btn btn-secondary btn-block" href="subscriptions.html">تصفح باقي الباقات</a>
-        <p class="delivery-note">خدمة العملاء عبر واتساب: <strong><bdi>782611415</bdi></strong><br>رد سريع وتفعيل مضمون بإشراف مباشر من الجحفلي للحلول الرقمية.</p>
-        <p class="small space-top"><a href="policy.html?slug=warranty">سياسة الضمان</a> · <a href="policy.html?slug=terms">شروط الاستخدام</a></p>
+        <p class="delivery-note">خدمة العملاء عبر واتساب: <strong><bdi>782611415</bdi></strong><br>رد سريع وتفعيل فوري بإشراف مباشر من الجحفلي للحلول الرقمية.</p>
+        <p class="small space-top"><a href="policy.html?slug=terms">شروط الاستخدام</a> · <a href="policy.html?slug=privacy">سياسة الخصوصية</a></p>
       </aside>
     </div>`;
 

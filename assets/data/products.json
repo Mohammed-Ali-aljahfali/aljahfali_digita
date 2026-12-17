@@ -1,7 +1,7 @@
 [
   {
     "id": "prod_chatgpt_plus",
-    "raw_name": "ChatGPT Plus 1 Month Official Subscription",
+    "raw_name": "ChatGPT Plus 1 Month Subscription",
     "title": "اشتراك شات جي بي تي بلس (ChatGPT Plus) - شهر كامل",
     "service_key": "chatgpt",
     "service_name": "شات جي بي تي (ChatGPT & OpenAI)",
@@ -10,42 +10,37 @@
     "brand_gradient": "linear-gradient(135deg, #053b2e 0%, #0c6b53 50%, #10a37f 100%)",
     "brand_label": "ChatGPT Plus",
     "icon": "assets/official_icons/openai.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال مدة الاشتراك (30 يوم)",
-    "warranty_policy": "ضمان استبدال رسمي وتعويض كامل طوال 30 يوماً في حال حدوث أي توقف أو خلل.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "وصول رسمي غير محدود لأقوى نماذج GPT-4o و Canvas مع توليد الصور DALL-E 3 وتحليل الملفات والوضع الصوتي المتقدم.",
+    "card_desc": "وصول موسّع لأحدث نماذج GPT-5 والتفكير العميق Thinking مع وكيل البرمجة Codex، والبحث العميق، وتوليد الصور، والوضع الصوتي المتقدم.",
     "modal_data": {
-      "raw_description_ar": "اشتراك شات جي بي تي بلس الرسمي يمنحك وصولاً مميزاً وسريعاً لأحدث نماذج OpenAI العالمية مع أولوية الوصول أثناء أوقات الذروة وتسليم فوري.",
+      "raw_description_ar": "باقة شات جي بي تي بلس تمنحك أحدث قدرات OpenAI للكتابة والبرمجة وتحليل البيانات، مع حدود استخدام موسّعة لنماذج التفكير العميق ووكيل البرمجة Codex والوضع الصوتي المتقدم.",
       "features": [
-        "وصول رسمي وفوري لنماذج GPT-4o و GPT-4 و Canvas المخصصة للبرمجة والكتابة",
-        "توليد وتعديل الصور بدقة فائقة واحترافية عبر DALL-E 3",
-        "تحليل مستندات العمل وملفات PDF وجداول بيانات Excel المتقدمة",
-        "الوضع الصوتي المتقدم Advanced Voice Mode للمحادثات الطبيعية الحية",
-        "إنشاء واستخدام الروبوتات المخصصة Custom GPTs من متجر OpenAI"
+        "وصول موسّع لأحدث نماذج GPT-5 وأوضاع التفكير العميق (Thinking) للمهام المعقدة",
+        "وكيل البرمجة Codex عبر الويب وسطر الأوامر وبيئات التطوير لمراجعة وكتابة الأكواد تلقائياً",
+        "أداة البحث العميق (Deep Research) لإعداد تقارير شاملة وموثّقة بالمصادر",
+        "توليد وتعديل الصور بدقة عالية مع نافذة سياق وذاكرة موسّعة عبر المحادثات",
+        "الوضع الصوتي المتقدم والمشاريع المنظّمة (Projects) والروبوتات المخصصة Custom GPTs"
       ],
       "where_to_use": [
-        "متصفح الإنترنت chatgpt.com على أجهزة الكمبيوتر والمحمول",
-        "تطبيق ChatGPT الرسمي على أنظمة الهواتف الذكية iOS و Android",
-        "تطبيق سطح المكتب الرسمي لأنظمة Windows و macOS"
+        "المتصفح عبر chatgpt.com على الكمبيوتر والجوال",
+        "تطبيق ChatGPT الرسمي لأنظمة iOS و Android",
+        "تطبيق سطح المكتب لأنظمة Windows و macOS وإضافات البرمجة لـ Codex"
       ],
       "how_to_use": [
-        "إدخال الأوامر المتقدمة لتحليل البيانات والأبحاث وكتابة الأكواد البرمجية",
-        "رفع المستندات لتلخيصها واستخراج الأفكار الرئيسية منها بدقة",
-        "المحادثة الصوتية التفاعلية المباشرة للاستشارات وترجمة اللغات"
+        "كتابة ومراجعة المشاريع البرمجية باستخدام وكيل Codex ونماذج التفكير العميق",
+        "تحليل ملفات PDF وجداول البيانات وإجراء أبحاث معمّقة وتوليد الصور الاحترافية",
+        "إدارة المشاريع بالذاكرة الممتدة والمحادثات الصوتية التفاعلية"
       ],
-      "activation_methods": "حساب رسمي جاهز وخاص بك للتسليم الفوري (بريد | كلمة سر | كود توثيق 2FA)، أو ترقية مباشرة لحسابك الشخصي.",
+      "activation_methods": "حساب رسمي جاهز للاستخدام المباشر أو تفعيل على حسابك الشخصي حسب الاتفاق عبر واتساب.",
       "step_by_step_activation": [
-        "استلم بيانات الحساب (البريد الإلكتروني وكلمة المرور) فور إتمام الطلب.",
-        "افتح موقع chatgpt.com أو التطبيق الرسمي واضغط تسجيل الدخول.",
-        "أدخل البريد الإلكتروني وكلمة المرور، وأدخل كود التحقق 2FA إذا طُلب منك.",
-        "تأكد من ظهور شارة (ChatGPT Plus) أعلى الشاشة وابدأ الاستخدام فوراً.",
-        "يُفضل الدخول للإعدادات وتحديث كلمة المرور لضمان أمان حسابك الشخصي."
+        "تواصل معنا عبر واتساب لتأكيد الباقة واستلام بيانات التفعيل.",
+        "افتح chatgpt.com أو التطبيق الرسمي وسجّل الدخول ببياناتك.",
+        "تحقّق من تفعيل شارة ChatGPT Plus وابدأ استخدام جميع الأدوات الحديثة مباشرة."
       ],
       "account_type": "حساب رسمي مفعل بالكامل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني مباشر على مدار الساعة عبر واتساب 782611415 (محمد الجحفلي)."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415 (محمد الجحفلي)."
     }
   },
   {
@@ -59,1367 +54,1268 @@
     "brand_gradient": "linear-gradient(135deg, #090d16 0%, #1e293b 50%, #334155 100%)",
     "brand_label": "ChatGPT Pro",
     "icon": "assets/official_icons/openai.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان رسمي كامل طوال مدة الاشتراك",
-    "warranty_policy": "ضمان استبدال معتمد لحسابات البرو العليا طوال الشهر.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "الباقة الأقوى عالمياً للمطورين والباحثين مع وصول غير محدود لنماذج الاستدلال العميق o1 Pro Mode وأبحاث Deep Research.",
+    "card_desc": "أعلى فئة قدرات من OpenAI مع وصول فائق السرعة لأقوى نماذج الاستدلال Pro، ومهام الوكلاء السحابية المكثّفة، وأقصى حدود للسياق والذاكرة.",
     "modal_data": {
-      "raw_description_ar": "باقة المحترفين العليا من شات جي بي تي توفر 20 ضعف قدرات باقة Plus العادية مع دعم غير محدود لنماذج الاستدلال المعقدة وأبحاث الذكاء الاصطناعي العميقة.",
+      "raw_description_ar": "صُممت باقة ChatGPT Pro للمطورين والباحثين ومحترفي الأعمال الذين يحتاجون إلى أقصى قدرة حوسبية واستدلال متقدم، مع تشغيل مهام الوكلاء والأبحاث العميقة المكثفة دون قيود الباقات العادية.",
       "features": [
-        "وصول غير محدود لأقوى نماذج الاستدلال o1 Pro Mode و GPT-5",
-        "تشغيل أبحاث عميقة غير محدودة (Deep Research) ومعالجة مئات الصفحات",
-        "نافذة سياق عملاقة تصل إلى مليون توكن للأكواد والمشاريع الضخمة",
-        "أولوية معالجة مطلقة وسرعة حسابية استثنائية دون أي انتظار"
+        "وصول كامل وبأولوية قصوى لأقوى نماذج الاستدلال والذكاء من فئة Pro بسرعة معالجة فائقة",
+        "تشغيل مهام الوكلاء السحابية والبحث العميق المكثّف وتحليل البيانات الضخمة بسلاسة",
+        "أقصى حدود لوكيل البرمجة Codex ومراجعة المشاريع البرمجية الكبيرة",
+        "أكبر نافذة سياق وذاكرة ممتدة مع أولوية تجربة الميزات والأدوات الجديدة مبكراً"
       ],
       "where_to_use": [
-        "chatgpt.com وتطبيقات Windows و Mac و iOS و Android"
+        "chatgpt.com وتطبيقات Windows و macOS و iOS و Android",
+        "بيئات التطوير وملحقات Codex الرسمية"
       ],
       "how_to_use": [
-        "حل المعضلات البرمجية والرياضية العميقة وتشغيل أبحاث السوق المؤتمتة"
+        "معالجة المسائل الهندسية والبرمجية المعقدة وتشغيل الأبحاث العميقة متعددة الخطوات",
+        "أتمتة المهام التحليلية ومراجعة الأكواد الضخمة بكفاءة عالية"
       ],
-      "activation_methods": "حساب برو رسمي جاهز ومستقل تماماً.",
+      "activation_methods": "حساب Pro رسمي ومستقل للتسليم المباشر عبر واتساب.",
       "step_by_step_activation": [
-        "استلم بيانات الدخول للحساب البرو المخصص لك.",
-        "سجل الدخول عبر المنصة الرسمية chatgpt.com.",
-        "استمتع بكامل صلاحيات Pro غير المحدودة."
+        "تواصل عبر واتساب لتأكيد الباقة واستلام بيانات حساب Pro.",
+        "سجّل الدخول عبر chatgpt.com أو التطبيق الرسمي.",
+        "اختر نماذج Pro من القائمة العلوية وابدأ العمل بأقصى قدرات."
       ],
       "account_type": "حساب برو خاص",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني خاص على مدار الساعة."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_chatgpt_team",
-    "raw_name": "ChatGPT Business Team Workspace 1 Month",
-    "title": "اشتراك شات جي بي تي للفرق والشركات (ChatGPT Team)",
+    "raw_name": "ChatGPT Business Workspace 1 Month",
+    "title": "اشتراك شات جي بي تي للأعمال والفرق (ChatGPT Business)",
     "service_key": "chatgpt",
     "service_name": "شات جي بي تي (ChatGPT & OpenAI)",
     "category": "ai",
     "brand_color": "#0284C7",
     "brand_gradient": "linear-gradient(135deg, #075985 0%, #0284c7 50%, #38bdf8 100%)",
-    "brand_label": "ChatGPT Team",
+    "brand_label": "ChatGPT Business",
     "icon": "assets/official_icons/openai.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان رسمي كامل طوال فترة الاشتراك.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "مساحة عمل احترافية للشركات وفرق العمل مع سرية تامة للبيانات وعدم تدريب النماذج عليها وحدود رسائل أعلى.",
+    "card_desc": "مساحة عمل مخصصة للفرق والشركات مع مشاركة المشاريع والروبوتات المخصصة، ودعم Codex، وخصوصية عالية باستثناء البيانات من التدريب.",
     "modal_data": {
-      "raw_description_ar": "مساحة عمل مؤسسية مخصصة للشركات والمصممين والمبرمجين مع ميزات خصوصية متقدمة لضمان أمان ملفاتك وأكوادك البرمجية.",
+      "raw_description_ar": "باقة ChatGPT Business (المعروفة سابقاً بـ Team) توفر لفرق العمل والشركات مساحة تعاونية آمنة بحدود استخدام أعلى، ومشاركة للمشاريع والمعرفة المؤسسية مع استثناء بيانات المساحة من تدريب النماذج افتراضياً.",
       "features": [
-        "عدم استخدام بياناتك أو مستنداتك في تدريب نماذج OpenAI إطلاقاً",
-        "حدود استخدام مضاعفة مقارنة بالحساب العادي",
-        "مشاركة الروبوتات المخصصة GPTs داخل مساحة العمل بأمان",
-        "لوحة إدارة متكاملة لمتابعة صلاحيات الأعضاء"
+        "مساحة عمل تعاونية آمنة مع استثناء بيانات الفريق من تدريب النماذج افتراضياً",
+        "مشاركة المشاريع (Projects) والروبوتات المخصصة (Custom GPTs) ومعرفة الشركة",
+        "حدود استخدام أعلى لنماذج GPT-5 والتفكير العميق ووكيل البرمجة Codex",
+        "لوحة إدارة مركزية للمقاعد والصلاحيات وسياسات البيانات للشركات والفرق"
       ],
       "where_to_use": [
-        "موقع وتطبيقات ChatGPT"
+        "مساحة عمل ChatGPT Business عبر الويب وتطبيقات الجوال وسطح المكتب"
       ],
       "how_to_use": [
-        "إدارة مهام الفريق والتعاون على المستندات والتحليلات"
+        "تعاون فرق البرمجة والمحتوى والتسويق داخل مساحة عمل واحدة ومنظمة",
+        "بناء أدوات ذكاء اصطناعي داخلية خاصة بأعمال شركتك"
       ],
-      "activation_methods": "دعوة بريد رسمي للانضمام إلى مساحة العمل Workspace أو حساب جاهز.",
+      "activation_methods": "دعوة رسمية مباشرة على بريدك الإلكتروني الشخصي أو حساب عمل جاهز.",
       "step_by_step_activation": [
-        "أرسل بريدك الإلكتروني لإرسال دعوة الانضمام.",
-        "افتح رسالة الدعوة في بريدك واضغط قبول Join Workspace.",
-        "تمتع بكافة مميزات باقة Team فوراً."
+        "أرسل بريدك الإلكتروني عبر واتساب بعد تأكيد الباقة.",
+        "افتح رسالة الدعوة الرسمية من OpenAI في بريدك.",
+        "اضغط قبول الدعوة للانضمام الفوري إلى مساحة عمل Business."
       ],
-      "account_type": "مساحة عمل تجارية",
+      "account_type": "مساحة عمل رسمية للأعمال",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_chatgpt_go",
-    "raw_name": "ChatGPT Go Shared Plan Budget 1 Month",
-    "title": "اشتراك شات جي بي تي جو الاقتصادي (ChatGPT Go)",
+    "raw_name": "ChatGPT Go Everyday Plan 1 Month",
+    "title": "اشتراك شات جي بي تي جو (ChatGPT Go) - شهر كامل",
     "service_key": "chatgpt",
     "service_name": "شات جي بي تي (ChatGPT & OpenAI)",
     "category": "ai",
-    "brand_color": "#0D9488",
-    "brand_gradient": "linear-gradient(135deg, #115e59 0%, #0d9488 50%, #2dd4bf 100%)",
+    "brand_color": "#059669",
+    "brand_gradient": "linear-gradient(135deg, #064e3b 0%, #059669 50%, #34d399 100%)",
     "brand_label": "ChatGPT Go",
     "icon": "assets/official_icons/openai.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال فوري عند حدوث أي عائق.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "خيار اقتصادي فائق القوة للطلاب والمبتدئين للاستفادة من مميزات GPT-4o وتلخيص الدروس وحل المسائل بأقل تكلفة.",
+    "card_desc": "باقة عملية للاستخدام اليومي بحدود أعلى للرسائل ورفع الملفات وتوليد الصور وذاكرة أطول مع نماذج GPT-5 Instant السريعة.",
     "modal_data": {
-      "raw_description_ar": "الاشتراك الاقتصادي المثالي للطلاب والباحثين يمنحك تجربة ذكاء اصطناعي حديثة بباقة مرنة ومناسبة للجميع.",
+      "raw_description_ar": "خيار مثالي للطلاب والاستخدام اليومي، يوفّر حدوداً موسّعة بكثير مقارنة بالنسخة المجانية مع استجابة فورية لنماذج GPT-5 Instant وذاكرة سياق أطول للمحادثات.",
       "features": [
-        "وصول لنماذج GPT-4o السريعة",
-        "حل الواجبات المدرسية والجامعية والمسائل الحسابية",
-        "ترجمة وتلخيص النصوص ومقالات الأبحاث",
-        "توليد الأفكار والمساعدة في كتابة المقالات"
+        "استجابة فائقة السرعة عبر نماذج GPT-5 Instant للمهام والدراسة اليومية",
+        "حدود موسّعة للرسائل ورفع الملفات وتحليل المستندات مقارنة بالخطة المجانية",
+        "قدرات أعلى لتوليد الصور ومساعدة الكتابة والترجمة والتلخيص",
+        "ذاكرة محادثات ونافذة سياق أطول لمتابعة مهامك الدراسية والمهنية"
       ],
       "where_to_use": [
-        "المتصفح وتطبيق الهاتف الرسمي"
+        "المتصفح عبر chatgpt.com وتطبيق الهاتف الرسمي لنظامي iOS و Android"
       ],
       "how_to_use": [
-        "طرح الأسئلة ومساعدة المذاكرة والترجمة اليومية"
+        "المذاكرة وتلخيص الأبحاث وحل التمارين والترجمة اليومية السريعة",
+        "صياغة الرسائل والمحتوى وتوليد الصور للأعمال اليومية"
       ],
-      "activation_methods": "حساب جاهز مفعل مسبقاً للتسليم المباشر.",
+      "activation_methods": "حساب جاهز مفعل أو تفعيل مباشر بالتنسيق عبر واتساب.",
       "step_by_step_activation": [
-        "استلم البريد وكلمة المرور فور تأكيد طلبك عبر واتساب.",
-        "سجل دخولك إلى chatgpt.com.",
-        "ابدأ محادثاتك وأبحاثك فوراً."
+        "تواصل معنا عبر واتساب لاستلام بيانات الباقة.",
+        "سجّل الدخول إلى chatgpt.com أو تطبيق الجوال.",
+        "ابدأ استخدام ChatGPT Go مباشرة بحدودك الموسّعة."
       ],
-      "account_type": "حساب مفعل جاهز",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_claude_pro",
-    "raw_name": "Claude Pro 3.5 Sonnet 1 Month",
-    "title": "اشتراك كلود برو وتوكنات (Claude 3.5 Sonnet Pro)",
+    "raw_name": "Claude Pro Official Subscription",
+    "title": "اشتراك كلود برو (Claude Pro) - شهر كامل",
     "service_key": "claude",
-    "service_name": "أنثروبيك كلود (Claude AI)",
+    "service_name": "كلود برو (Anthropic Claude)",
     "category": "ai",
-    "brand_color": "#D97706",
-    "brand_gradient": "linear-gradient(135deg, #78350f 0%, #b45309 50%, #d97706 100%)",
+    "brand_color": "#D97757",
+    "brand_gradient": "linear-gradient(135deg, #431407 0%, #9a3412 50%, #d97757 100%)",
     "brand_label": "Claude Pro",
     "icon": "assets/official_icons/anthropic.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة (30 يوم)",
-    "warranty_policy": "ضمان استبدال معتمد طوال الشهر.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "النموذج الأفضل عالمياً في البرمجة وكتابة الأكواد واللغة العربية مع ميزة Artifacts التفاعلية وسعة سياق ضخمة.",
+    "card_desc": "وصول لأحدث نماذج Claude Sonnet و Opus مع التفكير التكيّفي Extended Thinking، ووكيل البرمجة Claude Code، والمشاريع والذاكرة التفاعلية.",
     "modal_data": {
-      "raw_description_ar": "اشتراك رسمي في منصة Claude Pro من Anthropic، النموذج الأقوى عالمياً في صياغة الأكواد البرمجية وتحليل الأوراق الأكاديمية.",
+      "raw_description_ar": "تقدّم باقة Claude Pro قفزة كبيرة في البرمجة والكتابة الاحترافية بقدرة استخدام تعادل نحو 5 أضعاف الباقة المجانية، مع أحدث نماذج Sonnet و Opus وأداة Claude Code والذاكرة المستمرة.",
       "features": [
-        "وصول غير محدود لنموذج Claude 3.5 Sonnet المتفوق عالمياً",
-        "ميزة نافذة العرض التفاعلية المباشرة Artifacts لمعاينة الأكواد والتصاميم",
-        "تحليل مستندات PDF ضخمة وكتابة أكواد نظيفة خالية من الأخطاء",
-        "فهم استثنائي ودقيق جداً لقواعد وبلاغة اللغة العربية"
+        "وصول لأحدث نماذج Claude Sonnet و Opus بقدرة استخدام تقارب 5 أضعاف النسخة المجانية",
+        "وضع التفكير الممتد والتكيّفي (Extended & Adaptive Thinking) مع تشغيل الأدوات والبحث بالتوازي",
+        "الوصول إلى وكيل البرمجة Claude Code عبر الطرفية و VS Code و JetBrains لتعديل واختبار المشاريع",
+        "مساحات المشاريع (Projects) والذاكرة المستمرة عبر المحادثات وعرض Artifacts التفاعلي",
+        "دعم نوافذ سياق ضخمة وربط الأدوات الخارجية (Connectors) وتحليل قواعد الأكواد الكاملة"
       ],
       "where_to_use": [
-        "منصة claude.ai على المتصفح وتطبيقات الهاتف الذكي"
+        "المتصفح عبر claude.ai وتطبيقات سطح المكتب والهاتف (Windows / macOS / iOS / Android)",
+        "الطرفية (CLI) وبيئات التطوير VS Code و JetBrains عبر Claude Code"
       ],
       "how_to_use": [
-        "تطوير البرمجيات وكتابة المقالات المتخصصة وتدقيق المستندات"
+        "بناء وتطوير التطبيقات والمواقع عبر Claude Code و Artifacts التفاعلية",
+        "كتابة محتوى عربي وإنجليزي فصيح وتحليل الملفات والأبحاث الطويلة بدقة"
       ],
-      "activation_methods": "حساب خاص رسمي أو تفعيل مباشر على بريدك الشخصي.",
+      "activation_methods": "حساب كلود برو رسمي جاهز للاستخدام المباشر.",
       "step_by_step_activation": [
-        "استلم بيانات الحساب فور تأكيد الطلب.",
-        "افتح claude.ai وسجل الدخول مباشرة.",
-        "تأكد من تفعيل باقة Claude Pro واستمتع بكامل القدرات."
+        "استلم بيانات الحساب عبر واتساب بعد تأكيد الطلب.",
+        "سجّل الدخول على claude.ai أو تطبيق سطح المكتب.",
+        "ابدأ الاستفادة من نماذج Sonnet و Opus و Claude Code فوراً."
       ],
-      "account_type": "حساب برو خاص مفعل",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_gemini_advanced",
-    "raw_name": "Google Gemini Advanced & Google One 2TB 1 Month",
-    "title": "اشتراك جوجل جيميني المتقدم (Gemini Advanced & 2TB)",
-    "service_key": "google",
-    "service_name": "جوجل جيميني (Google Gemini)",
+    "raw_name": "Google AI Pro & Gemini Subscription",
+    "title": "اشتراك جوجل للذكاء الاصطناعي برو (Google AI Pro — Gemini)",
+    "service_key": "gemini",
+    "service_name": "جوجل جيميني (Google AI Pro)",
     "category": "ai",
     "brand_color": "#4285F4",
-    "brand_gradient": "linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #60a5fa 100%)",
-    "brand_label": "Gemini Advanced",
+    "brand_gradient": "linear-gradient(135deg, #172554 0%, #1d4ed8 50%, #3b82f6 100%)",
+    "brand_label": "Google AI Pro",
     "icon": "assets/official_icons/google.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال رسمي معتمد.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "نموذج Gemini 1.5 Pro بنافذة سياق مليون توكن مع مساحة تخزين سحابية 2 تيرابايت على Google Drive و Gmail.",
+    "card_desc": "أحدث نماذج Gemini بحدود موسّعة، وأستوديو Google Flow لتوليد الفيديو بـ Veo، و Gemini Notebook، وتكامل Workspace، ومساحة تخزين سحابية ضخمة.",
     "modal_data": {
-      "raw_description_ar": "احصل على أقوى نماذج الذكاء الاصطناعي من جوجل مع باقة Google One التخزينية العملاقة 2TB وتكامل كامل مع تطبيقات Google Workspace.",
+      "raw_description_ar": "باقة Google AI Pro (التطوير الأحدث لـ Gemini Advanced) تجمع أقوى نماذج جيميني مع أستوديو الإبداع Google Flow المدعوم بـ Veo للفيديو، وأداة الأبحاث Gemini Notebook، والتكامل الكامل داخل تطبيقات Google Workspace وتخزين سحابي واسع.",
       "features": [
-        "وصول كامل لنموذج Gemini 1.5 Pro و Gemini 2.0 Flash",
-        "مساحة سحابية 2000 جيجابايت (2TB) لـ Google Drive و Photos و Gmail",
-        "معالجة فيديوهات كاملة ومستندات تصل إلى مليون توكن دفعة واحدة",
-        "تكامل مباشر مع Docs و Gmail و Sheets لمساعدتك في العمل اليومي"
+        "حدود استخدام مرتفعة لأحدث نماذج Gemini المتقدمة للاستدلال والبرمجة والمهام متعددة الخطوات",
+        "أستوديو الإبداع Google Flow لتوليد الفيديوهات والصور بنماذج Veo مع 1,000 رصيد شهري إضافي",
+        "حدود موسّعة في Gemini Notebook (سابقاً NotebookLM) لتحليل ما يصل إلى 300 مصدر لكل دفتر",
+        "تكامل مباشر داخل Gmail و Docs و Sheets و Slides و Vids لتسريع العمل اليومي",
+        "مساحة تخزين سحابية واسعة على Google One (تصل حتى 5 تيرابايت في الفئة المحدثة) لـ Drive و Photos"
       ],
       "where_to_use": [
-        "موقع gemini.google.com وتطبيقات Google One على Android و iOS"
+        "تطبيق وموقع gemini.google.com و Google Flow و Gemini Notebook",
+        "تطبيقات Google Drive و Gmail و Docs و Sheets و Photos على جميع الأجهزة"
       ],
       "how_to_use": [
-        "رفع ملفات الفيديو والملفات الضخمة وتخزين البيانات السحابية بأمان"
+        "إنتاج الفيديوهات والصور الإبداعية عبر Flow وتلخيص عشرات المصادر في Gemini Notebook",
+        "كتابة الرسائل وتحليل الجداول مباشرة داخل Gmail و Google Docs"
       ],
-      "activation_methods": "إضافة وتفعيل رسمي لحسابك في Google أو حساب جاهز.",
+      "activation_methods": "تفعيل مباشر لحسابك الشخصي أو حساب مفعل جاهز عبر واتساب.",
       "step_by_step_activation": [
-        "استلم رابط التفعيل أو بيانات الحساب.",
-        "سجل دخولك واستفد فوراً من سعة التخزين والنموذج المتقدم."
+        "تواصل معنا عبر واتساب لتأكيد الباقة وإرسال بريدك للتفعيل أو استلام الحساب.",
+        "افتح gemini.google.com و Google Drive للتحقق من تفعيل باقة Google AI Pro."
       ],
-      "account_type": "حساب رسمي مفعل مع مساحة 2TB",
+      "account_type": "تفعيل رسمي لحساب جوجل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_perplexity_pro",
-    "raw_name": "Perplexity Pro AI Search 1 Month",
+    "raw_name": "Perplexity Pro AI Research",
     "title": "اشتراك بيربلكسيتي برو للبحث الذكي (Perplexity Pro)",
     "service_key": "perplexity",
-    "service_name": "بيربلكسيتي (Perplexity AI)",
+    "service_name": "بيربلكسيتي برو (Perplexity AI)",
     "category": "ai",
     "brand_color": "#20B2AA",
-    "brand_gradient": "linear-gradient(135deg, #004d40 0%, #00897b 50%, #20b2aa 100%)",
+    "brand_gradient": "linear-gradient(135deg, #042f2e 0%, #0f766e 50%, #14b8a6 100%)",
     "brand_label": "Perplexity Pro",
     "icon": "assets/official_icons/perplexity.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد طوال فترة الاشتراك.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "محرك البحث الأذكى عالمياً مع مصادر موثقة، والتبديل بين GPT-4o و Claude 3.5 و Sonar، وبحث عميق غير محدود.",
+    "card_desc": "منصة البحث والوكلاء الذكية مع Perplexity Computer ووضع Deep Research، وتنسيق أحدث نماذج OpenAI و Anthropic و Google مع استشهادات دقيقة.",
     "modal_data": {
-      "raw_description_ar": "بديل جوجل الثوري والأقوى للباحثين والطلاب، يقدم إجابات ذكية فورية مع روابط المصادر الرسمية وتحليل الملفات.",
+      "raw_description_ar": "تحولت Perplexity Pro إلى منصة بحث ووكلاء متكاملة تجمع بين الدقة التوثيقية العالية وتنفيذ مهام البحث المتعددة عبر Perplexity Computer ووضع Deep Research باستخدام أقوى النماذج العالمية.",
       "features": [
-        "أكثر من 300 استعلام يومياً بتقنية Pro Search المعمقة",
-        "حرية اختيار النموذج المفضل (Claude 3.5 Sonnet / GPT-4o)",
-        "رفع وتحليل ملفات PDF والمستندات وجداول البيانات",
-        "توليد الصور التوضيحية وتلخيص صفحات الويب بنقرة واحدة"
+        "ميزة Perplexity Computer لتخطيط وتنفيذ مهام البحث والعمل متعددة الخطوات تلقائياً",
+        "وضع البحث العميق (Deep Research) لإنشاء تقارير مفصّلة مع تقليل أخطاء الاستشهاد",
+        "التبديل والتنسيق بين أحدث نماذج الذكاء الاصطناعي من OpenAI و Anthropic و Google",
+        "حدود موسّعة لرفع الملفات والصور وما يصل إلى 10 أضعاف المصادر الموثّقة في الإجابات"
       ],
       "where_to_use": [
-        "موقع perplexity.ai وتطبيقات iOS و Android"
+        "المتصفح عبر perplexity.ai وتطبيقات Windows و macOS و iOS و Android"
       ],
       "how_to_use": [
-        "البحث الأكاديمي الموثق وكتابة رسائل الماجستير واستخراج المصادر"
+        "إعداد الأبحاث الأكاديمية والتقارير السوقية مع روابط المصادر الحقيقية",
+        "تحليل المستندات والملفات الطويلة ومقارنة البيانات المحدثة من الإنترنت"
       ],
-      "activation_methods": "حساب برو جاهز أو ترقية بريدك الشخصي.",
+      "activation_methods": "حساب جاهز ومفعل أو ترقية مباشرة عبر واتساب.",
       "step_by_step_activation": [
-        "سجل دخولك بالبيانات المرسلة لك على perplexity.ai.",
-        "ابدأ بالبحث عبر تبويب Pro Search واستمتع بأقوى النتائج."
+        "استلم بيانات الباقة عبر واتساب.",
+        "سجّل الدخول على perplexity.ai وفعّل وضع Deep Research أو Pro Search."
       ],
-      "account_type": "حساب برو خاص",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_cursor_pro",
-    "raw_name": "Cursor Pro AI Code Editor 1 Month",
+    "raw_name": "Cursor Pro AI Code Editor",
     "title": "محرر البرمجة الذكي كيرسور برو (Cursor Pro AI)",
     "service_key": "cursor",
-    "service_name": "كيرسور برو (Cursor AI)",
+    "service_name": "كيرسور للبرمجة (Cursor IDE)",
     "category": "ai",
-    "brand_color": "#6366F1",
-    "brand_gradient": "linear-gradient(135deg, #312e81 0%, #4f46e5 50%, #6366f1 100%)",
+    "brand_color": "#0F172A",
+    "brand_gradient": "linear-gradient(135deg, #020617 0%, #1e293b 50%, #475569 100%)",
     "brand_label": "Cursor Pro",
     "icon": "assets/official_icons/cursor.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال رسمي معتمد.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "بيئة البرمجة الأسرع انتشاراً عالمياً مع دعم التعديل متعدد الملفات التلقائي و 500 طلب سريع لنموذج Claude 3.5 Sonnet.",
+    "card_desc": "المحرر البرمجي الرائد بالذكاء الاصطناعي مع أداة Composer للتعديل متعدد الملفات، ووكلاء السحابة Cloud Agents و Bugbot لمراجعة الأكواد.",
     "modal_data": {
-      "raw_description_ar": "محرر الأكواد الأقوى للمبرمجين المبني على VS Code، يفهم مشروعك البرمجي كاملاً وينفذ التعديلات في كافة الملفات بذكاء.",
+      "raw_description_ar": "Cursor Pro هو بيئة التطوير الرائدة المبنية للعمل مع الذكاء الاصطناعي، يتيح تعديل عشرات الملفات دفعة واحدة عبر Composer، وتشغيل وكلاء السحابة و Bugbot لاكتشاف الأخطاء وتشغيل الاختبارات تلقائياً.",
       "features": [
-        "500 طلب Fast Premium شهرياً لنماذج Claude 3.5 و GPT-4o",
-        "تعديل وإنشاء ملفات متعددة تلقائياً عبر ميزة Composer",
-        "فهم شامل لكود المشروع والتنقل الذكي وحل الأخطاء البرمجية",
-        "ميزة التكملة التلقائية المتقدمة للأسطر المتتالية Tab-to-Complete"
+        "أداة Composer للتوليد وإعادة الهيكلة البرمجية عبر ملفات المشروع بالكامل بذكاء وكيل متقدم",
+        "وكلاء السحابة (Cloud Agents) وأداة Bugbot لاكتشاف الأعطال وتشغيل الاختبارات ومراجعة الأكواد تلقائياً",
+        "مرونة التبديل بين أحدث نماذج البرمجة العالمية (Claude و GPT و Gemini ونماذج Cursor السريعة)",
+        "إكمال تلقائي ذكي فائق السرعة (Tab) وفهرسة متقدمة لمستودعات الكود الكبيرة"
       ],
       "where_to_use": [
-        "برنامج Cursor على أنظمة Windows و macOS و Linux"
+        "برنامج Cursor IDE على أنظمة Windows و macOS و Linux"
       ],
       "how_to_use": [
-        "تطوير التطبيقات والمواقع وكتابة واجهات API وتصحيح الأخطاء"
+        "افتح مشروعك في Cursor واستخدم Composer أو Cloud Agents لبناء الميزات وإصلاح الأخطاء"
       ],
-      "activation_methods": "حساب جاهز مفعل باشتراك Pro أو ترقية حسابك.",
+      "activation_methods": "حساب Cursor Pro مفعل وجاهز للتشغيل المباشر.",
       "step_by_step_activation": [
-        "حمل برنامج Cursor وسجل الدخول بالبيانات المسلمة لك.",
-        "افتح مجلد مشروعك واضغط Ctrl+I لتجربة ميزة Composer الثورية."
+        "حمّل محرر Cursor من الموقع الرسمي cursor.com.",
+        "سجّل الدخول ببيانات حساب Pro المستلمة عبر واتساب.",
+        "استمتع بقدرات Composer ووكلاء البرمجة الذكية فوراً."
       ],
-      "account_type": "حساب برو مفعل",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_github_copilot",
-    "raw_name": "GitHub Copilot Pro Individual 1 Month",
+    "raw_name": "GitHub Copilot Pro Developers",
     "title": "اشتراك جيت هب كوبايلوت (GitHub Copilot Pro)",
     "service_key": "github",
     "service_name": "جيت هب كوبايلوت (GitHub Copilot)",
     "category": "ai",
-    "brand_color": "#24292F",
-    "brand_gradient": "linear-gradient(135deg, #0d1117 0%, #161b22 50%, #30363d 100%)",
+    "brand_color": "#24292E",
+    "brand_gradient": "linear-gradient(135deg, #0d1117 0%, #24292e 50%, #4b5563 100%)",
     "brand_label": "GitHub Copilot",
     "icon": "assets/official_icons/github.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال فوري عند أي مشكلة.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "مساعد المطور الذكي الأول في العالم مدمج داخل VS Code و IntelliJ، يكتب الدوال والأكواد ويشرحها تلقائياً.",
+    "card_desc": "وكلاء البرمجة Copilot Agents لبناء الميزات وطلبات الدمج تلقائياً، مع رصيد نماذج متعددة (Claude و OpenAI) ومراجعة الأكواد السحابية.",
     "modal_data": {
-      "raw_description_ar": "الأداة الرسمية من مايكروسوفت وجيت هب لكتابة الأكواد بالذكاء الاصطناعي مع دعم كامل لمختلف لغات البرمجة.",
+      "raw_description_ar": "تطوّر GitHub Copilot Pro إلى بيئة برمجية متكاملة بقدرات الوكلاء المستقلين؛ حيث يخطّط الميزات ويكتب الاختبارات وينشئ طلبات الدمج (Pull Requests)، مع اختيار حر لأقوى النماذج عبر رصيد الذكاء الاصطناعي الشهري.",
       "features": [
-        "إكمال تلقائي للأكواد والدوال بالكامل داخل محررك البرمجي",
-        "شات تفاعلي مدمج GitHub Copilot Chat لشرح وحل الثغرات",
-        "توليد اختبارات الوحدة Unit Tests بنقرة زر",
-        "دعم VS Code و Visual Studio و JetBrains و Neovim"
+        "وكلاء Copilot Agents للبحث في المستودع ووضع خطة التنفيذ وكتابة الاختبارات وإنشاء Pull Requests",
+        "رصيد شهري من GitHub AI Credits لاستخدام نماذج متعددة مثل Claude وأحدث نماذج OpenAI",
+        "اقتراحات التعديل التالي (Next-Edit Suggestions) والإكمال الفوري للكود داخل محررك",
+        "مراجعة تلقائية للأكواد وحل تعارضات الدمج مباشرة عبر الويب والجوال و VS Code و JetBrains"
       ],
       "where_to_use": [
-        "محررات VS Code و PyCharm و IntelliJ و WebStorm"
+        "VS Code و JetBrains IDEs و Visual Studio و GitHub.com وتطبيق GitHub للجوال"
       ],
       "how_to_use": [
-        "كتابة التعليقات لتحويلها تلقائياً لأكواد برمجية جاهزة"
+        "فعّل إضافة Copilot في محررك أو وجّه Copilot Agent مباشرة من صفحات GitHub Issues"
       ],
-      "activation_methods": "حساب جيت هب رسمي مفعل جاهز للاستخدام.",
+      "activation_methods": "تفعيل مباشر لحسابك على GitHub أو حساب جاهز حسب اختيارك.",
       "step_by_step_activation": [
-        "سجل دخولك في GitHub داخل إضافة VS Code.",
-        "ابدأ البرمجة وستظهر الاقتراحات التلقائية فوراً."
+        "تواصل معنا عبر واتساب لتفعيل الباقة على حسابك.",
+        "أعد فتح VS Code أو محررك المفضل وسجّل الدخول بحساب GitHub.",
+        "ابدأ استخدام Copilot Agents واختيار النماذج مباشرة."
       ],
-      "account_type": "حساب جيت هب رسمي",
+      "account_type": "اشتراك رسمي للمطورين",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_deepseek_tokens",
-    "raw_name": "DeepSeek R1 Pro Full Access Package",
-    "title": "باقة ديب سيك بريميوم (DeepSeek-R1 Full Access)",
+    "raw_name": "DeepSeek V4 Thinking & API Access",
+    "title": "باقة ديب سيك بريميوم (DeepSeek Thinking & API)",
     "service_key": "deepseek",
     "service_name": "ديب سيك (DeepSeek AI)",
     "category": "ai",
-    "brand_color": "#1E40AF",
-    "brand_gradient": "linear-gradient(135deg, #172554 0%, #1e40af 50%, #3b82f6 100%)",
-    "brand_label": "DeepSeek R1",
+    "brand_color": "#4D6BFE",
+    "brand_gradient": "linear-gradient(135deg, #1e1b4b 0%, #3730a3 50%, #4d6bfe 100%)",
+    "brand_label": "DeepSeek AI",
     "icon": "assets/official_icons/deepseek.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل",
-    "warranty_policy": "ضمان رصيد وتشغيل معتمد.",
-    "duration": "دائم / بحسب الاستهلاك",
+    "duration": "حسب الاستهلاك / رصيد API",
     "in_stock": true,
-    "card_desc": "النموذج الصيني الثوري في التفكير المنطقي والرياضيات وكتابة الأكواد بتكلفة منخفضة جداً وأداء يضاهي o1.",
+    "card_desc": "رصيد API ووصول متقدم لأحدث نماذج DeepSeek-V4.1 مع وضع التفكير العميق، والرؤية متعددة الوسائط، وسياق 1 مليون توكن، وأتمتة Computer Use.",
     "modal_data": {
-      "raw_description_ar": "استفد من ثورة DeepSeek-R1 للاستدلال المنطقي وحل المسائل البرمجية والرياضية المعقدة بسرعة وأمان.",
+      "raw_description_ar": "توفر باقة DeepSeek للمطورين وأنظمة الوكلاء وصولاً عالي الكفاءة لأحدث عائلة DeepSeek-V4.1 مع وضع التفكير المنطقي العميق (الجيل الأحدث بعد R1) وسياق يصل إلى مليون توكن وتكلفة فائقة الكفاءة.",
       "features": [
-        "وصول لنموذج DeepSeek-R1 للتفكير المنطقي العميق",
-        "توليد أكواد عالية الدقة وحل المعادلات الرياضية",
-        "استهلاك اقتصادي جداً مع استجابة فائقة السرعة",
-        "دعم الاستخدام المباشر عبر الويب ومفاتيح API"
+        "أحدث نماذج DeepSeek-V4.1-Flash مع وضع التفكير العميق (Thinking Mode) للاستدلال والبرمجة",
+        "دعم أصلي للرؤية وفهم الصور (Multimodal) وقدرات أتمتة سطح المكتب Computer Use",
+        "نافذة سياق عملاقة تصل إلى 1 مليون توكن مع تقنية تخزين مؤقت (Context Caching) عالية الكفاءة",
+        "مفتاح API متوافق بالكامل مع OpenAI SDK وسهل الربط مع Cursor و Cline وتطبيقاتك"
       ],
       "where_to_use": [
-        "موقع deepseek.com وتطبيقات الذكاء الاصطناعي"
+        "منصة DeepSeek وجميع محررات البرمجة وتطبيقات الوكلاء الداعمة لـ OpenAI-compatible API"
       ],
       "how_to_use": [
-        "تحليل المسائل المعقدة واستخراج الاستنتاجات العلمية المنطقية"
+        "أدخل مفتاح الـ API في تطبيقك أو بيئة التطوير لتشغيل الاستدلال والوكلاء بتكلفة اقتصادية"
       ],
-      "activation_methods": "حساب رسمي مفعّل برصيد وافر.",
+      "activation_methods": "شحن رصيد رسمي أو تسليم حساب/مفتاح API جاهز عبر واتساب.",
       "step_by_step_activation": [
-        "سجل دخولك عبر الموقع بالبيانات المرسلة.",
-        "ابدأ تشغيل نموذج DeepSeek-R1 فوراً."
+        "تواصل معنا عبر واتساب لتحديد حجم الرصيد المطلوب.",
+        "استلم مفتاح الـ API أو بيانات الحساب المفعّل وأضفه لمشروعك فوراً."
       ],
-      "account_type": "حساب بريميوم رسمي",
+      "account_type": "رصيد API رسمي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_midjourney",
-    "raw_name": "Midjourney Standard Plan 1 Month",
-    "title": "اشتراك ميدجورني لتوليد وتصميم الصور (Midjourney)",
+    "raw_name": "Midjourney v7 Pro AI Art",
+    "title": "اشتراك ميدجورني لتوليد الصور (Midjourney v7)",
     "service_key": "midjourney",
-    "service_name": "ميدجورني (Midjourney)",
+    "service_name": "ميدجورني (Midjourney AI)",
     "category": "design",
-    "brand_color": "#1E293B",
-    "brand_gradient": "linear-gradient(135deg, #020617 0%, #0f172a 50%, #334155 100%)",
+    "brand_color": "#000000",
+    "brand_gradient": "linear-gradient(135deg, #000000 0%, #27272a 50%, #52525b 100%)",
     "brand_label": "Midjourney",
     "icon": "assets/official_icons/midjourney.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال مدة الاشتراك",
-    "warranty_policy": "ضمان استبدال فوري طوال 30 يوماً.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "المنصة الأولى عالمياً في صناعة الصور الفنية الواقعية والخيالية والشعارات ثلاثية الأبعاد بدقة استثنائية.",
+    "card_desc": "توليد صور واقعية بأحدث إصدارات Midjourney v7 مع ميزة Omni Reference لتثبيت الشخصيات، ووضع Draft السريع 10×، وتخصيص الأسلوب التلقائي.",
     "modal_data": {
-      "raw_description_ar": "اشتراك رسمي في منصة Midjourney يمنحك ساعات توليد سريع Fast GPU غير محدودة لتصميم أروع الصور والشعارات والتصاميم السينمائية.",
+      "raw_description_ar": "يقدم Midjourney أحدث قدرات التصميم البصري فائق الواقعية عبر واجهة الويب المحسّنة وإصدار v7 وما يليه، مع تحكم دقيق بتثبيت الشخصيات والأسلوب وسرعة توليد فائقة في وضع المسودة.",
       "features": [
-        "ساعات توليد سريع Fast Generation مع خيار توليد غير محدود Relax Mode",
-        "دعم أحدث الإصدارات V6.1 للتصاميم الواقعية ثلاثية الأبعاد",
-        "حقوق الملكية التجارية الكاملة للصور الناتجة",
-        "إمكانية استخدام واجهة الويب الجديدة midjourney.com بالإضافة للديسكورد"
+        "ميزة Omni Reference (--oref) لتثبيت ملامح الشخصيات والعناصر والأسلوب بدقة عالية",
+        "وضع المسودة Draft Mode لتوليد الأفكار بسرعة مضاعفة 10× قبل الترقية للدقة النهائية",
+        "ملفات التخصيص التلقائي (Personalization Profiles) لتكييف النتائج مع ذوقك الفني تلقائياً",
+        "دقة فائقة في رسم النصوص داخل الصور وتفاصيل واقعية للأيدي والوجوه والإضاءة"
       ],
       "where_to_use": [
-        "موقع midjourney.com وسيرفر ديسكورد الرسمي"
+        "موقع Midjourney الرسمي على الويب (midjourney.com) وتطبيق Discord"
       ],
       "how_to_use": [
-        "كتابة وصف المشهد المطلوب باللغة الإنجليزية لتوليده بدقة سينمائية"
+        "اكتب وصف المشهد في المحرر الرسمي واستخدم Draft Mode و Omni Reference لبناء تصاميم متسقة"
       ],
-      "activation_methods": "حساب مفعل جاهز أو تفعيل على حسابك في ديسكورد.",
+      "activation_methods": "حساب رسمي مفعل جاهز عبر الويب و Discord.",
       "step_by_step_activation": [
-        "استلم بيانات الدخول للحساب المفعل.",
-        "ادخل عبر موقع Midjourney أو تطبيق Discord.",
-        "ابدأ بأمر /imagine واصنع تصاميمك المذهلة فوراً."
+        "استلم بيانات الحساب عبر واتساب.",
+        "سجّل الدخول عبر midjourney.com وابدأ إنشاء صورك فوراً."
       ],
-      "account_type": "حساب ستاندرد رسمي",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_capcut_pro",
-    "raw_name": "CapCut Pro 1 Month Official Plan",
+    "raw_name": "CapCut Pro Video Editing Suite",
     "title": "اشتراك كاب كات برو للمونتاج (CapCut Pro) - شهر كامل",
     "service_key": "capcut",
     "service_name": "كاب كات برو (CapCut Pro)",
     "category": "design",
-    "brand_color": "#000000",
-    "brand_gradient": "linear-gradient(135deg, #111827 0%, #1f2937 50%, #374151 100%)",
+    "brand_color": "#111827",
+    "brand_gradient": "linear-gradient(135deg, #000000 0%, #1f2937 50%, #374151 100%)",
     "brand_label": "CapCut Pro",
     "icon": "assets/official_icons/capcut.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال مدة الاشتراك",
-    "warranty_policy": "ضمان استبدال رسمي معتمد طوال الشهر.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "فتح كافة فلاتر ومؤثرات Pro الاحترافية، وتصدير الفيديو بجودة 4K 60fps بدون علامة مائية، وأدوات الذكاء الاصطناعي.",
+    "card_desc": "أدوات مونتاج الذكاء الاصطناعي، وتحويل النص لفيديو، والتدفق البصري 4K Optical Flow، وإزالة الخلفيات والتتبع العصبي مع المزامنة السحابية.",
     "modal_data": {
-      "raw_description_ar": "البرنامج الأفضل عالمياً لصناع المحتوى على تيك توك ويوتيوب وإنستغرام، يمنحك كافة مميزات Pro والفلاتر الحصرية بدون علامة مائية.",
+      "raw_description_ar": "يفتح اشتراك CapCut Pro كامل ترسانة المونتاج الاحترافي وصناعة المحتوى السريع مع أدوات الذكاء الاصطناعي المتقدمة للفيديو والحوار واستنساخ الصوت وتصدير 4K بلا علامة مائية.",
       "features": [
-        "تصدير بدقة 4K فائقة الوضوح وبمعدل 60 إطار في الثانية",
-        "توليد الترجمة التلقائية التفاعلية Auto Captions باللغة العربية",
-        "عزل الخلفيات الذكي بنقرة زر واحدة بدون شاشة خضراء",
-        "مكتبة مؤثرات صوتية وبصرية وانتقالات حصرية لا محدودة"
+        "حزمة الذكاء الاصطناعي للفيديو والحوار مع تحويل النص لفيديو واستنساخ الأصوات والترجمة التلقائية",
+        "معالجة التدفق البصري 4K Optical Flow للحركة البطيئة السلسة ومنحنيات السرعة الاحترافية",
+        "تفريغ وعزل الأشخاص والخلفيات بدقة عالية وإزالة العناصر غير المرغوبة بالتتبع العصبي",
+        "مكتبة كاملة من المؤثرات والانتقالات والخطوط والـ LUTs وتصدير 4K HDR مع مزامنة سحابية"
       ],
       "where_to_use": [
-        "تطبيق الهاتف (iPhone & Android) وبرنامج الكمبيوتر (Windows & Mac)"
+        "تطبيق CapCut على iOS و Android وبرنامج Windows و macOS ونسخة الويب"
       ],
       "how_to_use": [
-        "مونتاج فيديوهات ريلز وتيك توك ويوتيوب وإضافة مؤثرات احترافية"
+        "صمّم فيديوهات Reels و TikTok و YouTube وصدّرها بجودة 4K فائقة بدون علامة مائية"
       ],
-      "activation_methods": "حساب رسمي مفعل جاهز للتسليم الفوري مع كود التفعيل.",
+      "activation_methods": "حساب CapCut Pro جاهز للاستخدام على جميع أجهزتك.",
       "step_by_step_activation": [
-        "افتح تطبيق CapCut على الهاتف أو الكمبيوتر.",
-        "سجل الدخول بالبريد الإلكتروني وكلمة المرور المسلمة لك.",
-        "تأكد من ظهور شعار Pro بجانب اسم الحساب واستمتع بكافة الميزات."
+        "استلم بيانات الحساب عبر واتساب.",
+        "سجّل الدخول في تطبيق CapCut لتفعيل شارة Pro فوراً."
       ],
-      "account_type": "حساب برو رسمي خاص",
+      "account_type": "حساب Pro مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_canva_pro",
-    "raw_name": "Canva Pro Educational/Pro 1 Year Subscription",
+    "raw_name": "Canva Pro Annual AI 2.0",
     "title": "اشتراك كانفا برو للتصميم (Canva Pro) - سنة كاملة",
     "service_key": "canva",
     "service_name": "كانفا برو (Canva Pro)",
     "category": "design",
     "brand_color": "#00C4CC",
-    "brand_gradient": "linear-gradient(135deg, #007780 0%, #00a4ad 50%, #00c4cc 100%)",
+    "brand_gradient": "linear-gradient(135deg, #0077b6 0%, #00b4d8 50%, #7c3aed 100%)",
     "brand_label": "Canva Pro",
     "icon": "assets/official_icons/canva.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة (12 شهر)",
-    "warranty_policy": "ضمان استبدال وإعادة تفعيل طوال السنة.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "وصول غير محدود لأكثر من 100 مليون قالب وصورة وعنصر مدفوع مع إزالة خلفيات الصور والفيديو بنقرة زر واحدة وتغيير المقاسات السحري.",
+    "card_desc": "قوة Canva AI 2.0 مع Style Match وتحويل الصور إلى فيديو بنقرة واحدة، والممحاة السحرية المطوّرة، وملايين القوالب والهوية البصرية على حسابك.",
     "modal_data": {
-      "raw_description_ar": "الاشتراك الأفضل لرواد الأعمال والمصممين والمسوقين لتصميم المنشورات والعروض التقديمية واللوجوهات والشعارات باحترافية وسرعة مذهلة.",
+      "raw_description_ar": "يمنحك Canva Pro بيئة التصميم الشاملة المدعومة بـ Canva AI 2.0 مباشرة على حسابك الشخصي لمدة عام كامل، لتصميم المنشورات والعروض والمواقع والفيديوهات بأعلى سرعة واحترافية.",
       "features": [
-        "إزالة الخلفية السحرية من الصور ومقاطع الفيديو بنقرة واحدة",
-        "تغيير مقاسات التصاميم تلقائياً لتناسب كافة منصات التواصل Magic Switch",
-        "مكتبة عملاقة تحتوي ملايين الخطوط العربية والعالمية الحصرية",
-        "تنزيل التصاميم بأعلى دقة وخلفية شفافة PNG و PDF للطباعة"
+        "أدوات Canva AI 2.0 وميزة Style Match لتحويل الصور إلى تصاميم متوافقة مع هويتك فوراً",
+        "تحويل الصور الثابتة (بما فيها البورتريه) إلى مقاطع فيديو متحركة بنقرة واحدة",
+        "أداة Magic SEO لمواقع كانفا وتكامل مباشر مع أدوات الذكاء الاصطناعي مثل Claude و ChatGPT",
+        "ممحاة سحرية ومزيل خلفيات مطوّر بدون آثار ظلال، مع تحرير محسن ووضع عمل دون اتصال",
+        "أكثر من 100 مليون قالب وصورة وخط عربي وإنجليزي وأدوات طقم العلامة التجارية Brand Kit"
       ],
       "where_to_use": [
-        "موقع canva.com وتطبيقات iPhone و Android وأجهزة الكمبيوتر"
+        "المتصفح عبر canva.com وتطبيقات iOS و Android و Windows و macOS"
       ],
       "how_to_use": [
-        "تصميم منشورات السوشيال ميديا والإعلانات والشهادات والبطاقات"
+        "صمّم هويات بصرية، عروضاً تقديمية، ومنشورات سوشيال ميديا ومواقع بسهولة تامة"
       ],
-      "activation_methods": "دعوة رسمية لتفعيل حسابك الشخصي أو حساب مفعل جاهز.",
+      "activation_methods": "تفعيل رسمي مباشر على بريدك الإلكتروني الشخصي عبر دعوة معتمدة.",
       "step_by_step_activation": [
-        "أرسل بريدك الإلكتروني المسجل في كانفا.",
-        "ستصلك دعوة رسمية للانضمام إلى الفريق التعليمي أو فريق Pro.",
-        "اضغط على قبول الدعوة وسيتحول حسابك فوراً إلى Canva Pro لمدة سنة كاملة."
+        "أرسل بريدك الإلكتروني المسجّل في Canva عبر واتساب.",
+        "اقبل الدعوة الواردة إلى بريدك الإلكتروني.",
+        "ستظهر شارة التاج الذهبي وتُفتح جميع ميزات Pro على حسابك فوراً."
       ],
-      "account_type": "تفعيل على بريدك الشخصي",
+      "account_type": "تفعيل على حسابك الشخصي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_adobe_creative_cloud",
-    "raw_name": "Adobe Creative Cloud All Apps 1 Month Official",
-    "title": "حزمة أدوبي الشاملة (Adobe Creative Cloud All Apps)",
+    "raw_name": "Adobe Creative Cloud Pro All Apps",
+    "title": "حزمة أدوبي الشاملة (Adobe Creative Cloud Pro)",
     "service_key": "adobe",
-    "service_name": "أدوبي (Adobe)",
+    "service_name": "أدوبي كريتيف كلاود (Adobe CC Pro)",
     "category": "design",
-    "brand_color": "#FF0000",
-    "brand_gradient": "linear-gradient(135deg, #990000 0%, #cc0000 50%, #ff0000 100%)",
-    "brand_label": "Adobe CC",
+    "brand_color": "#FA0F00",
+    "brand_gradient": "linear-gradient(135deg, #7f1d1d 0%, #dc2626 50%, #fa0f00 100%)",
+    "brand_label": "Adobe CC Pro",
     "icon": "assets/official_icons/adobe.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال مدة الاشتراك",
-    "warranty_policy": "ضمان رسمي معتمد طوال المدة.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "اشتراك رسمي شامل لأكثر من 20 تطبيقاً: Photoshop و Premiere Pro و Illustrator و After Effects مع 100GB مساحة سحابية والذكاء الاصطناعي Firefly.",
+    "card_desc": "أكثر من 20 تطبيقاً رسمياً من أدوبي مع مساعد Firefly AI، وأدوات Photoshop Relight و Generative Restyle، و Premiere Media Intelligence.",
     "modal_data": {
-      "raw_description_ar": "الحزمة الإبداعية الاحترافية الكاملة من شركة Adobe العالمية للمصممين ومحرري الفيديو وصناع الأفلام الرقمية.",
+      "raw_description_ar": "حزمة Adobe Creative Cloud Pro تضع بين يديك أحدث إصدارات Photoshop و Premiere Pro و Illustrator و After Effects مع أحدث قدرات Firefly AI وتخزين سحابي وتحديثات مستمرة من أدوبي.",
       "features": [
-        "وصول وتحديث رسمي لكافة برامج أدوبي (فوتوشوب، إليستريتور، بريمير، أفترإفكتس)",
-        "توليد الصور وتعديل الأبعاد بالذكاء الاصطناعي التوليدي Adobe Firefly",
-        "مساحة تخزين سحابية 100GB لحفظ ومزامنة المشاريع",
-        "دعم الخطوط الاحترافية من Adobe Fonts وقوالب Adobe Stock"
+        "تشمل أكثر من 20 برنامجاً: Photoshop و Premiere Pro و Illustrator و After Effects و Lightroom",
+        "أدوات Photoshop Relight لإضافة مصادر إضاءة افتراضية و Generative Restyle للتحكم الدقيق بالتوليد",
+        "ذكاء الوسائط Premiere Pro Media Intelligence للبحث الفوري في ساعات الفيديو وتنقية الصوت بالذكاء الاصطناعي",
+        "قفزة أداء تصل إلى 5 أضعاف في أدوات وتأثيرات Illustrator الأساسية مع مساعد Firefly AI",
+        "تحكم كامل في تفعيل أو إيقاف الميزات التوليدية لتناسب المشاريع التجارية والتحريرية"
       ],
       "where_to_use": [
-        "برنامج Adobe Creative Cloud على أجهزة Windows و Mac والآيباد"
+        "تطبيق Creative Cloud Desktop على Windows و macOS وتطبيقات iPad والجوال"
       ],
       "how_to_use": [
-        "تصميم الجرافيك وتعديل الصور ومونتاج الفيديوهات السينمائية"
+        "حمّل البرامج مباشرة من Creative Cloud واستفد من التحديثات السحابية وأدوات Firefly"
       ],
-      "activation_methods": "حساب رسمي جاهز أو تفعيل بريدك الإلكتروني.",
+      "activation_methods": "تفعيل رسمي على بريدك الإلكتروني أو حساب أدوبي مفعل.",
       "step_by_step_activation": [
-        "سجل دخولك في تطبيق Adobe Creative Cloud Desktop بالبيانات المسلمة.",
-        "حمل أي برنامج تريده مباشرة وافتحه بنقرة واحدة."
+        "تواصل معنا عبر واتساب لتأكيد الباقة وإرسال بريدك.",
+        "سجّل الدخول في تطبيق Creative Cloud وثبّت التطبيقات المطلوبة مباشرة."
       ],
-      "account_type": "اشتراك رسمي كامل",
+      "account_type": "اشتراك رسمي على بريدك",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_figma_pro",
-    "raw_name": "Figma Professional Team Workspace 1 Year",
-    "title": "اشتراك فيجما برو لتصميم الواجهات (Figma Professional)",
+    "raw_name": "Figma Professional Design & Motion",
+    "title": "اشتراك فيجما برو (Figma Professional) - سنة كاملة",
     "service_key": "figma",
-    "service_name": "فيجما (Figma)",
+    "service_name": "فيجما (Figma Professional)",
     "category": "design",
     "brand_color": "#F24E1E",
-    "brand_gradient": "linear-gradient(135deg, #a22405 0%, #d83b01 50%, #f24e1e 100%)",
+    "brand_gradient": "linear-gradient(135deg, #1e1b4b 0%, #6d28d9 50%, #f24e1e 100%)",
     "brand_label": "Figma Pro",
     "icon": "assets/official_icons/figma.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة",
-    "warranty_policy": "ضمان رسمي معتمد.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "المنصة الأولى عالمياً لتصميم واجهات وتجارب المستخدم UI/UX مع ملفات غير محدودة ومكتبات الفريق وأدوات Dev Mode.",
+    "card_desc": "منصة التصميم والمنتجات المتكاملة مع Figma Design Agent، والتحريك المدمج Figma Motion، و Code Layers و Figma Sites و Dev Mode.",
     "modal_data": {
-      "raw_description_ar": "الأداة المعيارية لمصممي المواقع والتطبيقات مع ميزات التعاون الحي وحفظ تاريخ الإصدارات بدون حدود.",
+      "raw_description_ar": "تحوّل Figma Professional إلى منصة شاملة لتصميم الواجهات وبناء المواقع والتحريك والتعاون مع المطورين، مدعومة بوكيل التصميم Figma Design Agent وأداة Figma Motion الأصلية ووضع المطورين Dev Mode.",
       "features": [
-        "عدد غير محدود من مشاريع وملفات فيجما وفيجام FigJam",
-        "تاريخ إصدارات ومراجعات للمشاريع غير محدود Version History",
-        "مكتبات عناصر وتصاميم مشتركة للفريق Shared Team Libraries",
-        "تفعيل وضع المطورين Dev Mode لفحص الأكواد والقياسات بسهولة"
+        "وكيل التصميم Figma Design Agent المرتبط بأنظمة التصميم لتوليد واجهات ومكونات جاهزة للإنتاج",
+        "أداة التحريك الأصلية Figma Motion بالخط الزمني ومنحنيات الحركة دون الحاجة لإضافات خارجية",
+        "طبقات الكود الحية (Code Layers) ومؤثرات WebGL Shaders بالذكاء الاصطناعي داخل الملف",
+        "أدوات Figma Sites لنشر المواقع المتجاوبة و Figma Slides للعروض مع وضع Dev Mode الكامل"
       ],
       "where_to_use": [
-        "المتصفح وتطبيق Figma لسطح المكتب"
+        "المتصفح عبر figma.com وتطبيقات سطح المكتب لنظامي Windows و macOS"
       ],
       "how_to_use": [
-        "تصميم واجهات التطبيقات والمواقع ومشاركة النماذج الأولية Prototypes"
+        "صمّم واجهات المواقع والتطبيقات وحرّكها وسلّم الأكواد للمطورين من منصة واحدة"
       ],
-      "activation_methods": "ترقية حسابك الشخصي أو حساب مفعل جاهز.",
+      "activation_methods": "تفعيل رسمي مباشر على حسابك في فيجما لمدة سنة كاملة.",
       "step_by_step_activation": [
-        "أرسل بريدك في فيجما وستصلك دعوة الترقية فوراً.",
-        "اقبل الدعوة واستمتع بكافة قدرات Professional."
+        "أرسل بريدك في Figma عبر واتساب بعد تأكيد الباقة.",
+        "يتم تفعيل ترقية Figma Professional على حسابك مباشرة."
       ],
-      "account_type": "حساب فيجما احترافي",
+      "account_type": "ترقية على حسابك الشخصي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_freepik_premium",
-    "raw_name": "Freepik Premium Downloads 1 Year",
+    "raw_name": "Freepik Premium & Magnific AI Suite",
     "title": "اشتراك فريبك بريميوم للمصممين (Freepik Premium)",
     "service_key": "freepik",
-    "service_name": "فريبك (Freepik)",
+    "service_name": "فريبك بريميوم (Freepik & AI Suite)",
     "category": "design",
     "brand_color": "#1273EB",
-    "brand_gradient": "linear-gradient(135deg, #0b4998 0%, #1273eb 50%, #4da3ff 100%)",
+    "brand_gradient": "linear-gradient(135deg, #0c2d57 0%, #1273eb 50%, #38bdf8 100%)",
     "brand_label": "Freepik",
     "icon": "assets/official_icons/freepik.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "تحميل غير محدود لملفات PSD والملفات المتجهة Vectors والصور عالية الدقة بدون نسب الفضل مع قوالب احترافية.",
+    "card_desc": "مكتبة ضخمة من ملفات PSD والفيكتور والصور مع رصيد لأدوات الذكاء الاصطناعي للصور والفيديو والصوت ومنظومة Magnific Upscaler.",
     "modal_data": {
-      "raw_description_ar": "الكنز الأكبر لمصممي الجرافيك والدعاية والإعلان لتحميل آلاف الملحقات والتصاميم المفتوحة الجاهزة.",
+      "raw_description_ar": "يجمع Freepik Premium بين أكبر مكتبة أصول تصميم احترافية وترخيص تجاري كامل، وبين حزمة الذكاء الاصطناعي المتكاملة (المتصلة الآن بمنظومة Magnific) لتوليد الصور والفيديوهات وتحسين الدقة.",
       "features": [
-        "تحميل ملايين ملفات الفيكتور والمتجهات وملفات الفوتوشوب المفتوحة PSD",
-        "ترخيص تجاري كامل لاستخدام التصاميم دون الحاجة لذكر المصدر",
-        "تصفح بدون أي إعلانات وسرعة تحميل قصوى",
-        "وصول حصري لأداة توليد وتعديل الصور بالذكاء الاصطناعي Freepik Pikaso"
+        "تحميل موسّع لملفات الفيكتور و PSD والصور والأيقونات والـ Mockups مع ترخيص تجاري دون إسناد",
+        "رصيد لأدوات الذكاء الاصطناعي لتوليد الصور والفيديو والصوتيات مع تكامل منظومة Magnific",
+        "أدوات تحسين ورفع دقة الصور (Upscaler) وإزالة الخلفيات وتنقيح التصاميم داخل المنصة",
+        "تحديثات يومية بملايين الأصول الجاهزة لوكالات الإعلان ومصممي السوشيال ميديا"
       ],
       "where_to_use": [
-        "موقع freepik.com"
+        "المتصفح عبر freepik.com ومنظومة Magnific المرتبطة بحسابك"
       ],
       "how_to_use": [
-        "تحميل القوالب والمخطوطات وتصاميم السوشيال ميديا المفتوحة"
+        "ابحث وحمّل الأصول البريميوم أو أنشئ صوراً وفيديوهات بالذكاء الاصطناعي لمشاريعك التجارية"
       ],
-      "activation_methods": "حساب بريميوم جاهز للاستخدام المباشر.",
+      "activation_methods": "حساب Freepik Premium مفعل وجاهز للاستخدام المباشر.",
       "step_by_step_activation": [
-        "سجل دخولك بالبريد وكلمة المرور في موقع Freepik.",
-        "حمل أي تصميم مميز تحتاجه فوراً بنقرة زر."
+        "استلم بيانات الحساب عبر واتساب.",
+        "سجّل الدخول على freepik.com وابدأ التحميل والتصميم فوراً."
       ],
-      "account_type": "حساب بريميوم مفعل",
+      "account_type": "حساب Premium مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_runway_gen3",
-    "raw_name": "Runway Gen-3 Alpha Video Creator 1 Month",
-    "title": "اشتراك رن واي لتوليد الفيديو (Runway Gen-3 Alpha)",
+    "raw_name": "Runway Gen-4.5 AI Video Studio",
+    "title": "اشتراك رن واي لتوليد الفيديو (Runway Gen-4.5)",
     "service_key": "runway",
-    "service_name": "رن واي (Runway AI)",
+    "service_name": "رن واي فيديو (Runway Gen-4 & 4.5)",
     "category": "design",
-    "brand_color": "#111827",
-    "brand_gradient": "linear-gradient(135deg, #030712 0%, #111827 50%, #374151 100%)",
-    "brand_label": "Runway Gen-3",
+    "brand_color": "#0F172A",
+    "brand_gradient": "linear-gradient(135deg, #000000 0%, #1e1b4b 50%, #312e81 100%)",
+    "brand_label": "Runway Gen-4.5",
     "icon": "assets/official_icons/runway.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "توليد مقاطع فيديو سينمائية مذهلة من النصوص والصور بأعلى واقعية باستخدام نموذج Gen-3 Alpha الرائد عالمياً.",
+    "card_desc": "الجيل الأحدث Gen-4 و Gen-4.5 لتوليد الفيديو السينمائي بدقة فيزيائية عالية، وكتابة تسلسل الأحداث Event Scripting، وتحكم إخراجي متكامل.",
     "modal_data": {
-      "raw_description_ar": "التقنية الأحدث عالمياً لإنتاج المقاطع المرئية التوليدية للمخرجين وصناع الإعلانات والمحتوى الرقمي.",
+      "raw_description_ar": "يمثل Runway Gen-4 و Gen-4.5 نقلة نوعية في صناعة الفيديو بالذكاء الاصطناعي من النصوص والصور، بواقعية فيزيائية متقدمة للحركة والسوائل والأوزان، مع قدرة كتابة مشاهد متتابعة الأحداث بدقة سينمائية.",
       "features": [
-        "توليد فيديو فائق الواقعية بدقة عالية عبر نموذج Gen-3 Alpha",
-        "التحكم الكامل بحركة الكاميرا والإضاءة والزوايا السينمائية",
-        "تحويل الصور الثابتة إلى مشاهد حركية ديناميكية مبهرة",
-        "أدوات إزالة العناصر وتعديل الخلفيات في الفيديو بالذكاء الاصطناعي"
+        "الوصول لأحدث نماذج Runway Gen-4 و Gen-4.5 لتحويل النصوص والصور إلى فيديو سينمائي",
+        "دقة فيزيائية متقدمة لحركة الأجسام والسوائل والجاذبية مع تقليل التشوهات والاهتزاز",
+        "ميزة Event Scripting لبرمجة أحداث متتالية داخل اللقطة بأسلوب نصي طبيعي",
+        "أدوات تحريك الشخصيات وتعديل الكاميرا وتصدير بجودة عالية بدون علامات مائية"
       ],
       "where_to_use": [
-        "موقع runwayml.com"
+        "منصة runwayml.com عبر متصفح الكمبيوتر وتطبيق iOS"
       ],
       "how_to_use": [
-        "كتابة وصف المشهد السينمائي وتحديد سرعة وحركة الكاميرا"
+        "صف المشهد أو ارفع صورة مرجعية وحدّد تسلسل الحركة لإنتاج لقطات إعلانية وسينمائية"
       ],
-      "activation_methods": "حساب رسمي مفعل بخطة Standard/Pro.",
+      "activation_methods": "حساب Runway مفعل برصيد توليد جاهز عبر واتساب.",
       "step_by_step_activation": [
-        "سجل الدخول على منصة Runway بالبيانات المسلمة.",
-        "ابدأ إنتاج مقاطع الفيديو السينمائية فوراً."
+        "استلم بيانات حساب Runway عبر واتساب.",
+        "افتح runwayml.com واختر نموذج Gen-4.5 للبدء بالإنتاج فوراً."
       ],
-      "account_type": "حساب بريميوم رسمي",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_elevenlabs_pro",
-    "raw_name": "ElevenLabs AI Voice Creator 1 Month",
-    "title": "اشتراك إليفن لابس للتعليق الصوتي (ElevenLabs AI Voice)",
+    "raw_name": "ElevenLabs v3 AI Voice & Audio",
+    "title": "اشتراك إليفن لابس للتعليق الصوتي (ElevenLabs v3)",
     "service_key": "elevenlabs",
-    "service_name": "إليفن لابس (ElevenLabs)",
+    "service_name": "إليفن لابس (ElevenLabs AI Voice)",
     "category": "design",
-    "brand_color": "#111827",
-    "brand_gradient": "linear-gradient(135deg, #09090b 0%, #18181b 50%, #27272a 100%)",
-    "brand_label": "ElevenLabs",
+    "brand_color": "#18181B",
+    "brand_gradient": "linear-gradient(135deg, #09090b 0%, #27272a 50%, #3f3f46 100%)",
+    "brand_label": "ElevenLabs v3",
     "icon": "assets/official_icons/elevenlabs.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "توليد تعليق صوتي بشري فائق الواقعية باللغة العربية واللهجات الخليجية واليمنية والعالمية مع استنساخ الأصوات بدقة مذهلة.",
+    "card_desc": "محرك Eleven v3 فائق التعبير مع وسوم المشاعر الصوتية Audio Tags، ووضع الحوار متعدد المتحدثين، ودعم 70+ لغة منها العربية الفصحى واللهجات.",
     "modal_data": {
-      "raw_description_ar": "المنصة الأكثر واقعية على الإطلاق في تحويل النصوص إلى أصوات بشرية تنبض بالحياة والمشاعر لمقاطع الإعلانات واليوتيوب.",
+      "raw_description_ar": "يقدّم ElevenLabs v3 تجربة تعليق صوتي ودبلجة شبه بشرية بالكامل مع تحكم إخراجي بالمشاعر عبر Audio Tags ووضع الحوارات المتعددة ودقة عالية جداً في نطق الأرقام والمصطلحات التقنية.",
       "features": [
-        "أصوات بشرية عربية فصيحة وبلهجات متعددة ذات نبرة طبيعية لا مثيل لها",
-        "ميزة استنساخ الصوت Voice Cloning لإنشاء نسختك الصوتية الخاصة",
-        "تعديل طبقة الصوت والسرعة ومستوى المشاعر والانفعالات",
-        "ترخيص تجاري كامل لاستخدام الأصوات في الإعلانات والأفلام الوثائقية"
+        "محرك Eleven v3 الجديد مع وسوم المشاعر الصوتية (Audio Tags) مثل الهمس والضحك والحماس والتصفيق",
+        "وضع الحوار المتقدم (Dialogue Mode) لإنتاج محادثات وبودكاست بين عدة متحدثين بانسجام طبيعي",
+        "دعم أكثر من 70 لغة منها العربية الفصحى واللهجات بدقة فائقة في نطق الأرقام والرموز",
+        "استنساخ الأصوات الاحترافي ودبلجة الفيديوهات وتوليد المؤثرات الصوتية بالذكاء الاصطناعي"
       ],
       "where_to_use": [
-        "منصة elevenlabs.io"
+        "منصة elevenlabs.io عبر المتصفح وواجهة API للمطورين"
       ],
       "how_to_use": [
-        "لصق النص العربي واختيار الصوت المناسب وتحميل ملف MP3 فوراً"
+        "أدخل النص وأضف وسوم الأداء العاطفي لتوليد تعليق صوتي جاهز للفيديوهات والبودكاست"
       ],
-      "activation_methods": "حساب رسمي مفعل باشتراك Starter أو Creator.",
+      "activation_methods": "حساب ElevenLabs رسمي مفعل وجاهز للتسليم عبر واتساب.",
       "step_by_step_activation": [
-        "سجل دخولك بالبيانات على elevenlabs.io.",
-        "اختر نبرة الصوت والصق نصك واستمع للنتيجة المذهلة."
+        "استلم بيانات الحساب عبر واتساب.",
+        "سجّل الدخول على elevenlabs.io واختر محرك Eleven v3 للبدء فوراً."
       ],
       "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_suno_ai",
-    "raw_name": "Suno AI Music Generator Pro 1 Month",
-    "title": "اشتراك سونو لتوليد الموسيقى والألحان (Suno AI Music)",
+    "raw_name": "Suno AI v5 Pro Music Studio",
+    "title": "اشتراك سونو للموسيقى والألحان (Suno AI v5)",
     "service_key": "suno",
-    "service_name": "سونو للذكاء الاصطناعي (Suno AI)",
+    "service_name": "سونو للموسيقى (Suno AI)",
     "category": "design",
     "brand_color": "#E11D48",
-    "brand_gradient": "linear-gradient(135deg, #881337 0%, #be123c 50%, #e11d48 100%)",
-    "brand_label": "Suno AI",
+    "brand_gradient": "linear-gradient(135deg, #4c0519 0%, #be123c 50%, #f43f5e 100%)",
+    "brand_label": "Suno AI v5",
     "icon": "assets/official_icons/suno.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "توليد أناشيد وأغانٍ وألحان كاملة من الكلمات والنصوص باللغة العربية والإنجليزية بجودة استوديو احترافية وحقوق تجارية.",
+    "card_desc": "محرك Suno v5 لإنتاج الأغاني والموسيقى بجودة أستوديو مع Suno Studio لفصل المسارات Stems وبناء نماذج صوتية مخصصة وحقوق تجارية.",
     "modal_data": {
-      "raw_description_ar": "المنصة الرائدة في تحويل الكلمات والأشعار إلى مقطوعات موسيقية وأناشيد متكاملة اللحن والغناء بالذكاء الاصطناعي.",
+      "raw_description_ar": "يمنحك Suno AI v5 أدوات إنتاج موسيقي متكاملة بجودة أستوديو عالية، مع فصل كامل لمسارات الصوت والآلات (Stems)، وتعديل المقاطع، وبناء نماذج صوتية خاصة مع حقوق استخدام تجارية.",
       "features": [
-        "توليد حتى 500 أغنية أو نشيد شهرياً بجودة صوتية عالية",
-        "حقوق الملكية التجارية الكاملة للأعمال المنتجة",
-        "دعم الأنماط الموسيقية والإنشادية المختلفة واللغة العربية",
-        "إمكانية تمديد المقاطع وتخصيص نمط العزف والإيقاع بدقة"
+        "توليد أغانٍ وموسيقى بجودة أستوديو عبر محرك Suno v5 بوضوح صوتي فائق ومقاطع تتجاوز 4 دقائق",
+        "أداة Suno Studio لفصل المسارات (Stems: الصوت، الطبول، البيس، الآلات) وتحرير متعدد المسارات",
+        "رفع عينات صوتية لبناء نماذج صوت مخصصة والتحكم بكل مقطع في الأغنية على حدة",
+        "دعم الأوامر السلبية (Negative Prompting) وحقوق ملكية تجارية كاملة لأعمالك ومنشوراتك"
       ],
       "where_to_use": [
-        "موقع suno.com وتطبيق الهاتف"
+        "منصة suno.com عبر المتصفح وتطبيق الهاتف الرسمي"
       ],
       "how_to_use": [
-        "كتابة كلمات القصيدة أو النشيد واختيار النمط الفني"
+        "اكتب الكلمات أو النمط الموسيقي وأنشئ مقاطع صوتية احترافية للإعلانات والمحتوى والبودكاست"
       ],
-      "activation_methods": "حساب مفعل جاهز بخطة Pro.",
+      "activation_methods": "حساب Suno Pro مفعل وجاهز للتسليم عبر واتساب.",
       "step_by_step_activation": [
-        "سجل الدخول على موقع suno.com.",
-        "اكتب كلماتك واضغط Create للاستماع لإنتاجك فوراً."
+        "استلم بيانات الحساب عبر واتساب.",
+        "سجّل الدخول إلى suno.com وابدأ استخدام محرك v5 و Suno Studio."
       ],
-      "account_type": "حساب برو رسمي",
+      "account_type": "حساب Pro مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_netflix_premium",
-    "raw_name": "Netflix Premium 4K UHD 1 Month",
-    "title": "اشتراك نتفلكس بريميوم 4K (Netflix UHD) - شهر كامل",
-    "service_key": "entertainment",
-    "service_name": "نتفلكس (Netflix)",
+    "raw_name": "Netflix Premium 4K HDR Spatial Audio",
+    "title": "اشتراك نتفلكس بريميوم 4K (Netflix Premium) - شهر كامل",
+    "service_key": "netflix",
+    "service_name": "نتفلكس بريميوم (Netflix)",
     "category": "entertainment",
     "brand_color": "#E50914",
-    "brand_gradient": "linear-gradient(135deg, #7f0000 0%, #b30710 50%, #e50914 100%)",
+    "brand_gradient": "linear-gradient(135deg, #450a0a 0%, #b91c1c 50%, #e50914 100%)",
     "brand_label": "Netflix 4K",
     "icon": "assets/official_icons/netflix.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال مدة الاشتراك (30 يوم)",
-    "warranty_policy": "ضمان استبدال فوري وحل أي توقف طوال الشهر كاملاً.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "أعلى باقة بريميوم بجودة 4K Ultra HD وصوت دولبي أتموس، بدون أي إعلانات، مع ملف شخصي خاص بك برقم سري PIN.",
+    "card_desc": "مشاهدة سينمائية بجودة 4K Ultra HD و HDR مع الصوت المكاني Netflix Spatial Audio، بدون إعلانات، مع دعم التحميل للمشاهدة دون إنترنت.",
     "modal_data": {
-      "raw_description_ar": "استمتع بمشاهدة أحدث الأفلام والمسلسلات والوثائقيات العالمية والمسلسلات المعربة بأعلى جودة ممكنة 4K UHD بدون أي إعلانات.",
+      "raw_description_ar": "استمتع بأعلى فئة مشاهدة من Netflix مع جودة 4K UHD و HDR وتقنية الصوت المكاني Netflix Spatial Audio الغامرة، وملف شخصي خاص مقفل برمز PIN لمشاهدة مستقرة بدون إعلانات.",
       "features": [
-        "مشاهدة بأعلى دقة 4K Ultra HD مع تقنية الألوان HDR و Dolby Vision",
-        "ملف شخصي خاص بك Profile محمي برمز سري PIN لخصوصية تامة",
-        "إمكانية تنزيل الحلقات والأفلام للمشاهدة بدون إنترنت",
-        "يعمل بسلاسة على الشاشات الذكية Smart TV وأجهزة الهاتف واللابتوب"
+        "أعلى دقة بث 4K Ultra HD + HDR لمكتبة الأفلام والمسلسلات والوثائقيات العالمية",
+        "تقنية الصوت المكاني Netflix Spatial Audio لصوت سينمائي غامر على السماعات والشاشات",
+        "مشاهدة كاملة بدون أي إعلانات مع ترجمة عربية احترافية متكاملة",
+        "ملف شخصي خاص بك برمز قفل PIN مع إمكانية تحميل الحلقات للمشاهدة دون اتصال"
       ],
       "where_to_use": [
-        "الشاشات الذكية (سامسونج، إل جي)، الهواتف (Android & iPhone)، والكمبيوتر"
+        "الشاشات الذكية (Samsung / LG / Android TV / Apple TV) والهواتف والأجهزة اللوحية والكمبيوتر"
       ],
       "how_to_use": [
-        "تسجيل الدخول واختيار ملفك المخصص وإدخال رمزك السري"
+        "سجّل الدخول واختر ملفك الشخصي الخاص للاستمتاع بالمشاهدة بأعلى دقة"
       ],
-      "activation_methods": "ملف بريميوم خاص بك داخل حساب رسمي مستقر ومضمون طوال الشهر.",
+      "activation_methods": "ملف بريميوم خاص ومستقل داخل حساب رسمي أو حساب كامل حسب طلبك عبر واتساب.",
       "step_by_step_activation": [
-        "استلم إيميل الحساب وكلمة المرور ورقم ملفك والـ PIN.",
-        "افتح تطبيق Netflix وسجل الدخول.",
-        "اختر ملفك الخاص واستمتع بالمشاهدة الممتعة بجودة فائقة."
+        "استلم بيانات الدخول ورمز ملفك الشخصي عبر واتساب.",
+        "سجّل الدخول في تطبيق Netflix واختر ملفك الخاص لبدء المشاهدة."
       ],
-      "account_type": "ملف بريميوم خاص 4K",
+      "account_type": "ملف خاص أو حساب كامل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني وضمان استبدال فوري عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_youtube_premium",
-    "raw_name": "YouTube Premium Individual/Family 1 Month",
+    "raw_name": "YouTube Premium & Music",
     "title": "اشتراك يوتيوب بريميوم (YouTube Premium) - شهر كامل",
-    "service_key": "entertainment",
-    "service_name": "يوتيوب بريميوم (YouTube)",
+    "service_key": "youtube",
+    "service_name": "يوتيوب بريميوم (YouTube Premium)",
     "category": "entertainment",
     "brand_color": "#FF0000",
-    "brand_gradient": "linear-gradient(135deg, #880000 0%, #cc0000 50%, #ff0000 100%)",
+    "brand_gradient": "linear-gradient(135deg, #450a0a 0%, #dc2626 50%, #ff0000 100%)",
     "brand_label": "YouTube Premium",
     "icon": "assets/official_icons/youtube.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان رسمي معتمد طوال المدة.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "مشاهدة كافة مقاطع يوتيوب بدون أي إعلانات مزعجة، والتشغيل في الخلفية أثناء إغلاق الشاشة، واشتراك مجاني في تطبيق YouTube Music.",
+    "card_desc": "مشاهدة بلا إعلانات مع YouTube Music، وتخصيص أيقونة التطبيق، و8 خلاصات مخصصة، وقوائم التشغيل على التلفاز الذكي، وميزة Ask Music.",
     "modal_data": {
-      "raw_description_ar": "الترقية الرسمية لحسابك في يوتيوب للاستمتاع بتجربة مشاهدة نقية خالية تماماً من الإعلانات مع إمكانية تشغيل الصوت في الخلفية.",
+      "raw_description_ar": "يمنحك YouTube Premium تجربة متكاملة بلا إعلانات على الفيديوهات و Shorts مع تطبيق YouTube Music وأحدث مزايا التخصيص والتشغيل في الخلفية وقوائم التشغيل على الشاشات الذكية.",
       "features": [
-        "حذف كافة الإعلانات قبل وأثناء مقاطع الفيديو نهائياً",
-        "ميزة تشغيل الفيديو والصوت في الخلفية عند قفل الشاشة أو فتح تطبيقات أخرى",
-        "تنزيل مقاطع الفيديو لمشاهدتها في أي وقت دون اتصال بالإنترنت",
-        "وصول مجاني وغير محدود لتطبيق الموسيقى الرسمي YouTube Music"
+        "مشاهدة كاملة بدون إعلانات للفيديوهات و Shorts مع التشغيل في الخلفية والتحميل دون إنترنت",
+        "إنشاء حتى 8 خلاصات محتوى مخصصة (Custom Feeds) وتخصيص أيقونة تطبيق يوتيوب على جوالك",
+        "إدارة قوائم تشغيل الفيديو المستمرة (Video Queues) مباشرة على الشاشات الذكية والهواتف",
+        "اشتراك YouTube Music Premium مدمج بالكامل مع ميزة Ask Music الذكية ووضع الاستماع أثناء التنقل"
       ],
       "where_to_use": [
-        "كافة الأجهزة: الهواتف، الشاشات الذكية، أجهزة الكمبيوتر، والسيارات"
+        "تطبيق YouTube و YouTube Music على iOS و Android والشاشات الذكية والمتصفح"
       ],
       "how_to_use": [
-        "استخدام تطبيق يوتيوب الرسمي كالمعتاد بدون أي إعلانات"
+        "استمتع بالتشغيل في الخلفية ومحتوى يوتيوب وميوزك بلا إعلانات على حسابك الشخصي"
       ],
-      "activation_methods": "تفعيل رسمي ومباشر على بريدك الإلكتروني الشخصي (بدون طلب كلمة السر).",
+      "activation_methods": "تفعيل رسمي مباشر على حساب Gmail الشخصي الخاص بك بدون كلمة مرور.",
       "step_by_step_activation": [
-        "أرسل بريدك الإلكتروني (Gmail) عند الطلب.",
-        "ستصلك رسالة دعوة رسمية من Google إلى بريدك.",
-        "اضغط على قبول الدعوة وسيتحول حسابك فوراً إلى YouTube Premium."
+        "أرسل بريدك Gmail عبر واتساب لتأكيد الباقة.",
+        "اقبل دعوة الانضمام الرسمية في بريدك لتفعيل YouTube Premium فوراً."
       ],
-      "account_type": "تفعيل رسمي على إيميلك الشخصي",
+      "account_type": "تفعيل على حسابك الشخصي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_spotify_premium",
-    "raw_name": "Spotify Premium Individual 1 Month",
+    "raw_name": "Spotify Premium Lossless & AI",
     "title": "اشتراك سبوتيفاي بريميوم (Spotify Premium) - شهر كامل",
-    "service_key": "entertainment",
-    "service_name": "سبوتيفاي (Spotify)",
+    "service_key": "spotify",
+    "service_name": "سبوتيفاي بريميوم (Spotify)",
     "category": "entertainment",
     "brand_color": "#1DB954",
-    "brand_gradient": "linear-gradient(135deg, #0d5926 0%, #168a3f 50%, #1db954 100%)",
+    "brand_gradient": "linear-gradient(135deg, #052e16 0%, #15803d 50%, #1db954 100%)",
     "brand_label": "Spotify",
     "icon": "assets/official_icons/spotify.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد طوال الشهر.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "استماع غير محدود للموسيقى والبودكاست بدون إعلانات، بجودة صوتية نقية فائقة، مع إمكانية التنزيل والاستماع أوفلاين وتخطي لا محدود.",
+    "card_desc": "استماع بلا إعلانات وبجودة صوت نقية Lossless FLAC، مع رفع ملفاتك الصوتية الشخصية، وأدوات AI Playlists و Spotify DJ والتحميل دون نت.",
     "modal_data": {
-      "raw_description_ar": "الاشتراك الصوتي الأول عالمياً للاستماع لكافة المقاطع الصوتية والبودكاست بدون أي فواصل إعلانية وبأعلى جودة صوتية.",
+      "raw_description_ar": "ترتقي باقة Spotify Premium بتجربة الصوتيات مع دعم الصوت فائق النقاء Lossless FLAC ومزامنة ملفاتك الصوتية الشخصية وأدوات قوائم الذكاء الاصطناعي مع الاستماع دون اتصال ودون إعلانات.",
       "features": [
-        "استماع نقي بدون أي إعلانات تجارية مزعجة نهائياً",
-        "تخطي الأغاني والمقاطع الصوتية بشكل غير محدود Unlimited Skips",
-        "تنزيل الألبومات والبودكاست للاستماع بدون اتصال بالإنترنت",
-        "أعلى جودة صوتية Very High Quality (320kbps) تفاعلية"
+        "بث صوتي عالي النقاء Lossless FLAC (حتى 24-bit/44.1 kHz) على الأجهزة والسماعات المدعومة",
+        "إمكانية رفع وبث ملفاتك الصوتية الخاصة ومزامنتها عبر جميع أجهزتك داخل مكتبتك",
+        "أدوات الاكتشاف الذكية مثل AI Playlists و Spotify DJ و Daylist المخصصة لذوقك",
+        "استماع كامل بدون إعلانات مع تخطي لا محدود وتحميل المقاطع والبودكاست دون إنترنت"
       ],
       "where_to_use": [
-        "تطبيق Spotify على الهواتف والشاشات والسيارات وسماعات البلوتوث"
+        "تطبيق Spotify على iOS و Android و Windows و macOS وأجهزة البث والسيارات"
       ],
       "how_to_use": [
-        "تشغيل قوائم التشغيل المفضلة والبودكاست يومياً"
+        "حمّل قوائمك الصوتية واستمتع بأعلى جودة صوتية بلا انقطاع في أي مكان"
       ],
-      "activation_methods": "ترقية حسابك الشخصي رسمياً أو حساب جاهز.",
+      "activation_methods": "تفعيل مباشر لحسابك الشخصي أو حساب جديد مفعل عبر واتساب.",
       "step_by_step_activation": [
-        "أرسل بريد حسابك أو استلم الحساب الجاهز المفعل.",
-        "سجل دخولك واستمتع بالموسيقى والبودكاست بلا حدود."
+        "تواصل عبر واتساب لتأكيد الباقة وتفعيل اشتراكك.",
+        "سجّل الدخول في تطبيق Spotify واضبط جودة الصوت من الإعدادات."
       ],
-      "account_type": "حساب بريميوم رسمي",
+      "account_type": "تفعيل رسمي مباشر",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_discord_nitro",
-    "raw_name": "Discord Nitro Full Boost Plan 1 Month",
+    "raw_name": "Discord Nitro Full Perks",
     "title": "اشتراك ديسكورد نيترو (Discord Nitro) - شهر كامل",
     "service_key": "discord",
-    "service_name": "ديسكورد (Discord)",
+    "service_name": "ديسكورد نيترو (Discord Nitro)",
     "category": "entertainment",
     "brand_color": "#5865F2",
-    "brand_gradient": "linear-gradient(135deg, #2b327b 0%, #4752c4 50%, #5865f2 100%)",
+    "brand_gradient": "linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #5865f2 100%)",
     "brand_label": "Discord Nitro",
     "icon": "assets/official_icons/discord.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان رسمي معتمد.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "باقة نيترو الكاملة مع 2 سيرفر بوست، وبث ألعاب بدقة 4K 60fps، ورفع ملفات بحجم 500MB، واستخدام الرموز التعبيرية في أي مكان.",
+    "card_desc": "رفع ملفات حتى 1 جيجابايت، وبث شاشة 4K 60fps، وتعزيزين للسيرفرات (2 Boosts)، وتخصيص كامل للملف الشخصي والأيقونات والرموز التعبيرية.",
     "modal_data": {
-      "raw_description_ar": "الاشتراك الأفضل لمحبي الألعاب ومجتمعات التقنية على ديسكورد مع فتح كافة ميزات التخصيص والمظهر والبث.",
+      "raw_description_ar": "يمنحك Discord Nitro أقصى إمكانات التواصل والبث ومشاركة الملفات الكبيرة حتى 1 جيجابايت مع تحسينات الأداء الحديثة وتخصيص فريد لملفك الشخصي وتعزيز سيرفراتك المفضلة.",
       "features": [
-        "2 ترقيات مجانية للسيرفرات (2 Server Boosts) شهرياً مع خصم 30% للبقية",
-        "مشاركة شاشة وبث بدقة فائقة HD 4K بمعدل 60 إطار في الثانية",
-        "رفع ملفات ومستندات وفيديوهات ضخمة حتى 500 ميجابايت",
-        "تخصيص كامل للملف الشخصي: صور متحركة GIF وبانر مخصص وشارات نادرة"
+        "رفع ومشاركة الملفات ومقاطع الفيديو عالية الدقة بحجم يصل إلى 1 جيجابايت مباشرة",
+        "بث شاشة وألعاب بدقة 4K وسرعة 60 إطاراً في الثانية مع تعزيزين للسيرفرات (2 Server Boosts)",
+        "تخصيص كامل للملف الشخصي بصورة وغلاف متحركين وثيمات لونية وأيقونات مخصصة للتطبيق",
+        "استخدام الإيموجي والملصقات المتحركة في كل السيرفرات مع مزايا الأداء الحديثة للتطبيق"
       ],
       "where_to_use": [
-        "تطبيق Discord على الكمبيوتر والهاتف والمتصفح"
+        "تطبيق Discord على Windows و macOS و iOS و Android ومنصات الألعاب والويب"
       ],
       "how_to_use": [
-        "تفعيل الرابط في حسابك أو استلام كود الهدية الرسمي"
+        "فعّل الباقة على حسابك واستمتع ببث 4K والملفات الضخمة وتخصيص ملفك فوراً"
       ],
-      "activation_methods": "رابط تفعيل رسمي مباشر (Gift Link) لحسابك الشخصي.",
+      "activation_methods": "تفعيل رسمي مباشر على حسابك في ديسكورد عبر واتساب.",
       "step_by_step_activation": [
-        "استلم رابط هدية ديسكورد نيترو عبر واتساب.",
-        "افتح الرابط وأنت مسجل في حسابك واضغط قبول Accept Gift.",
-        "سيتم تفعيل نيترو في حسابك فوراً بكل مميزاته."
+        "تواصل معنا عبر واتساب لتأكيد الباقة وإتمام التفعيل على حسابك.",
+        "أعد فتح تطبيق Discord لتظهر شارة Nitro وتُفتح جميع المزايا."
       ],
-      "account_type": "رابط تفعيل رسمي",
+      "account_type": "تفعيل على حسابك الشخصي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_telegram_premium",
-    "raw_name": "Telegram Premium Official 3 Months",
+    "raw_name": "Telegram Premium Official Gift",
     "title": "اشتراك تيليجرام بريميوم رسمي (Telegram Premium) - 3 أشهر",
     "service_key": "telegram",
-    "service_name": "تيليجرام (Telegram)",
+    "service_name": "تيليجرام بريميوم (Telegram Premium)",
     "category": "productivity",
-    "brand_color": "#229ED9",
-    "brand_gradient": "linear-gradient(135deg, #0f5478 0%, #1773a4 50%, #229ed9 100%)",
+    "brand_color": "#0088CC",
+    "brand_gradient": "linear-gradient(135deg, #0c4a6e 0%, #0284c7 50%, #38bdf8 100%)",
     "brand_label": "Telegram Premium",
     "icon": "assets/official_icons/telegram.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال مدة الاشتراك (3 أشهر)",
-    "warranty_policy": "ضمان رسمي كامل موثق على يوزر حسابك بدون الحاجة لكلمة المرور.",
     "duration": "3 أشهر (90 يوم)",
     "in_stock": true,
-    "card_desc": "تفعيل رسمي على يوزر حسابك: شارة النجمة المضيئة، رفع ملفات حتى 4GB، تحويل الرسائل الصوتية لنصوص، وسرعة تنزيل مضاعفة.",
+    "card_desc": "منع إعادة التوجيه ولقطات الشاشة في المحادثات الخاصة، ورفع 4GB، وتحويل الصوت لنص، والترجمة الفورية، ومضاعفة حدود القنوات والمجلدات.",
     "modal_data": {
-      "raw_description_ar": "الترقية الرسمية المرموقة لتطبيق تيليجرام تمنحك شارة النجمة الزرقاء المضيئة بجانب اسمك، ومضاعفة كافة حدود التطبيق وإلغاء أي إعلانات بالقنوات.",
+      "raw_description_ar": "يُفعّل Telegram Premium رسمياً عبر اسم المستخدم فقط بدون كلمة مرور، ويمنحك أحدث ميزات الخصوصية والسرعة القصوى والترجمة الفورية وتحويل الرسائل الصوتية والمرئية إلى نص مكتوب.",
       "features": [
-        "شارة النجمة المميزة بجانب اسمك في المحادثات والقنوات",
-        "رفع ومشاركة ملفات عملاقة تصل إلى 4 جيجابايت للملف الواحد",
-        "تحويل التسجيلات الصوتية ومقاطع الفيديو إلى نصوص مكتوبة فوراً",
-        "سرعة تنزيل فائقة غير محدودة للوسائط والملفات والأفلام",
-        "مضاعفة عدد القنوات والمجلدات والمحادثات المثبتة مرتين"
+        "ميزة خصوصية متقدمة لتعطيل التوجيه والحفظ ولقطات الشاشة داخل المحادثات الخاصة 1-on-1",
+        "رفع ملفات بحجم 4 جيجابايت وسرعة تحميل قصوى ومضاعفة الحدود (1,000 قناة و30 مجلداً)",
+        "تحويل الرسائل الصوتية والمرئية إلى نص مقروء وترجمة فورية لكامل المحادثات والقنوات",
+        "إخفاء الإعلانات الممولة في القنوات العامة مع نجمة التوثيق وميزات الأعمال Telegram Business"
       ],
       "where_to_use": [
-        "تطبيق Telegram على الهواتف وأجهزة الكمبيوتر والمتصفح"
+        "تطبيق Telegram على iOS و Android و Windows و macOS ونسخة الويب"
       ],
       "how_to_use": [
-        "إرسال اسم المستخدم الخاص بك (Username) فقط لنرسل لك التفعيل كهدية رسمية"
+        "أرسل اسم المستخدم (@username) فقط ويصل الاشتراك كهدية رسمية موثقة في محادثتك"
       ],
-      "activation_methods": "إهداء رسمي مباشر عبر منصة Fragment التابعة لتيليجرام إلى اسم مستخدم حسابك (بدون طلب رقم الهاتف أو كلمة السر إطلاقاً).",
+      "activation_methods": "إهداء رسمي مباشر عبر اسم المستخدم (@username) فقط بدون الحاجة لكلمة المرور.",
       "step_by_step_activation": [
-        "أرسل اسم المستخدم الخاص بك في تيليجرام (@username).",
-        "نرسل لك اشتراك الترقية الرسمية كهدية مباشرة.",
-        "ستصلك رسالة تهنئة من تيليجرام وتتحول شارة حسابك إلى Premium فوراً."
+        "أرسل معرفك (@username) عبر واتساب.",
+        "سيصلك إشعار التفعيل الرسمي داخل تيليجرام فوراً وتظهر نجمة Premium بجانب اسمك."
       ],
-      "account_type": "تفعيل رسمي على حسابك الشخصي",
+      "account_type": "تفعيل فوري عبر اليوزر فقط",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_notion_ai",
-    "raw_name": "Notion Plus & Notion AI 1 Year",
-    "title": "اشتراك نوشن الذكي للإنتاجية (Notion AI Pro) - سنة كاملة",
+    "raw_name": "Notion AI Agents & Workspace",
+    "title": "اشتراك نوشن الذكي للإنتاجية (Notion AI) - سنة كاملة",
     "service_key": "notion",
-    "service_name": "نوشن (Notion)",
+    "service_name": "نوشن (Notion & AI)",
     "category": "productivity",
-    "brand_color": "#000000",
-    "brand_gradient": "linear-gradient(135deg, #18181b 0%, #27272a 50%, #3f3f46 100%)",
+    "brand_color": "#0F172A",
+    "brand_gradient": "linear-gradient(135deg, #000000 0%, #1f2937 50%, #4b5563 100%)",
     "brand_label": "Notion AI",
     "icon": "assets/official_icons/notion.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة",
-    "warranty_policy": "ضمان استبدال معتمد طوال السنة.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "منصة إدارة المشاريع وتنظيم الحياة والأعمال الأولى عالمياً مع المساعد الذكي لكتابة الملاحظات وتلخيص الجداول والمشاريع.",
+    "card_desc": "وكلاء Notion AI متعددو النماذج (Claude و GPT و Gemini)، وتدوين الاجتماعات التلقائي AI Meeting Notes، ووضع البحث والبحث المؤسسي.",
     "modal_data": {
-      "raw_description_ar": "الأداة الشاملة للطلاب والشركات لإدارة قواعد البيانات والمهام اليومية وتوثيق المشاريع بالذكاء الاصطناعي التوليدي.",
+      "raw_description_ar": "تحوّل Notion AI إلى مساحة عمل ذكية مدعومة بالوكلاء المستقلين؛ يدوّن اجتماعاتك ويستخرج المهام، ويبحث عبر تطبيقاتك المرتبطة مثل Slack و Google Drive، مع التبديل بين أقوى نماذج الذكاء الاصطناعي.",
       "features": [
-        "وصول كامل للذكاء الاصطناعي المدمج Notion AI لتلخيص وكتابة النصوص",
-        "مساحة تخزين غير محدودة لرفع الملفات والمرفقات",
-        "تاريخ تعديل الصفحات غير محدود واستعادة الإصدارات السابقة",
-        "دعوة حتى 100 ضيف للمشاركة والتعاون على صفحات محددة"
+        "وكلاء Notion AI Agents المستقلون لتنفيذ المهام متعددة الخطوات بنماذج Claude و GPT و Gemini",
+        "ميزة AI Meeting Notes لتفريغ الاجتماعات تلقائياً واستخراج الملخصات ونقاط العمل",
+        "وضع البحث (Research Mode) لصياغة تقارير شاملة تجمع بيانات مساحة عملك والويب",
+        "البحث المؤسسي الموحّد (Enterprise Search) عبر أدوات العمل مثل Slack و Google Drive و Jira"
       ],
       "where_to_use": [
-        "المتصفح وتطبيقات سطح المكتب لنظامي Windows و Mac وتطبيقات الهواتف"
+        "موقع notion.so وتطبيقات سطح المكتب والهاتف (Windows / macOS / iOS / Android)"
       ],
       "how_to_use": [
-        "بناء مساحات العمل ولوحات كانبان وقواعد البيانات وجداول المذاكرة"
+        "نظّم مشاريعك ووثائقك واستدعِ وكلاء Notion AI لكتابة التقارير ومتابعة المهام"
       ],
-      "activation_methods": "حساب رسمي مفعّل بالكامل أو ترقية مساحة عملك.",
+      "activation_methods": "تفعيل على حسابك أو تسليم حساب مفعل جاهز عبر واتساب.",
       "step_by_step_activation": [
-        "سجل دخولك بالبيانات المسلمة لك.",
-        "ابدأ ببناء قوالبك واستخدم الذكاء الاصطناعي لكتابة المحتوى فوراً."
+        "تواصل عبر واتساب لتأكيد الباقة وتفعيلها.",
+        "افتح مساحة عملك في Notion واستفد من وكلاء الذكاء الاصطناعي وملاحظات الاجتماعات."
       ],
-      "account_type": "حساب برو مفعل",
+      "account_type": "اشتراك رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_duolingo_super",
-    "raw_name": "Duolingo Super Family Plan 1 Year",
-    "title": "اشتراك دوولينجو لتعلم اللغات (Duolingo Super) - سنة كاملة",
+    "raw_name": "Super Duolingo Annual Subscription",
+    "title": "اشتراك دوولينجو سوبر (Super Duolingo) - سنة كاملة",
     "service_key": "duolingo",
-    "service_name": "دوولينجو (Duolingo)",
+    "service_name": "دوولينجو سوبر (Super Duolingo)",
     "category": "productivity",
     "brand_color": "#58CC02",
-    "brand_gradient": "linear-gradient(135deg, #2d6a01 0%, #3f9502 50%, #58cc02 100%)",
-    "brand_label": "Duolingo Super",
+    "brand_gradient": "linear-gradient(135deg, #1a2e05 0%, #4d7c0f 50%, #58cc02 100%)",
+    "brand_label": "Super Duolingo",
     "icon": "assets/official_icons/duolingo.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة (12 شهر)",
-    "warranty_policy": "ضمان رسمي معتمد طوال السنة.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "تعلم الإنجليزية واللغات بدون إعلانات، مع قلوب غير محدودة لعدم التوقف عند الخطأ، واختبارات تخطي المستويات بدون قيود.",
+    "card_desc": "تعلّم اللغات بلا إعلانات مع قلوب غير محدودة، ومركز التدريب الشخصي لمراجعة الأخطاء، وتحديات المستوى الأسطوري المفتوحة على حسابك.",
     "modal_data": {
-      "raw_description_ar": "التطبيق الأكثر متعة وفعالية لتعلم اللغات الأجنبية بالكامل مع ميزات Super الحصرية لتسريع التعلم وإتقان المحادثة.",
+      "raw_description_ar": "يمنحك Super Duolingo تجربة تعلّم متواصلة بدون أي إعلانات أو انقطاع، مع قلوب غير محدودة ومراجعات ذكية مخصصة لأخطائك السابقة لتطوير مستواك في الإنجليزية وأكثر من 40 لغة.",
       "features": [
-        "قلوب وطاقة غير محدودة Unlimited Hearts للاستمرار في التعلم دون انتظار",
-        "إلغاء كافة الإعلانات الترويجية لتوفير بيئة تعليمية هادئة وسريعة",
-        "مراجعة الأخطاء وتدريبات مخصصة لتثبيت القواعد والمفردات الصعبة",
-        "اختبارات قياس المستوى وتجاوز الدروس السهلة مجاناً"
+        "قلوب غير محدودة (Unlimited Hearts) تتيح لك التعلّم والتدريب دون التوقف عند الأخطاء",
+        "مركز تدريب شخصي (Personalized Practice) يركّز تلقائياً على أخطائك ونقاط الضعف",
+        "تحديات المستوى الأسطوري (Legendary Challenges) مفتوحة بالكامل دون استهلاك الجواهر",
+        "تجربة تعلّم نظيفة وسريعة خالية تماماً من الإعلانات على حسابك الشخصي"
       ],
       "where_to_use": [
-        "تطبيق Duolingo على أجهزة iPhone و Android والمتصفح"
+        "تطبيق Duolingo على iOS و Android والموقع الرسمي duolingo.com"
       ],
       "how_to_use": [
-        "الممارسة اليومية للدروس التفاعلية والاستماع للمحادثات"
+        "تعلّم يومياً بلا انقطاع وراجع أخطاءك عبر مركز التدريب المخصص"
       ],
-      "activation_methods": "إضافة رسمية على بريد حسابك الشخصي بدون الحاجة لكلمة المرور.",
+      "activation_methods": "تفعيل رسمي مباشر على حسابك الشخصي في Duolingo لمدة سنة كاملة.",
       "step_by_step_activation": [
-        "أرسل بريدك الإلكتروني المسجل في دوولينجو.",
-        "ستصلك دعوة رسمية للانضمام إلى خطة Super العائلية.",
-        "اقبل الدعوة واستمتع بقلوب غير محدودة وبدون إعلانات لمدة سنة كاملة."
+        "أرسل اسم المستخدم أو البريد المسجّل في Duolingo عبر واتساب.",
+        "اقبل الدعوة الرسمية لتفعيل باقة Super على حسابك مع الاحتفاظ بكامل تقدمك."
       ],
-      "account_type": "تفعيل رسمي على حسابك الشخصي",
+      "account_type": "ترقية على حسابك الشخصي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_tradingview_premium",
-    "raw_name": "TradingView Premium Plan 1 Month",
-    "title": "اشتراك تريدنج فيو لتحليل الأسواق (TradingView Premium)",
+    "raw_name": "TradingView Premium Pro Analytics",
+    "title": "اشتراك تريدنج فيو بريميوم (TradingView Premium)",
     "service_key": "tradingview",
     "service_name": "تريدنج فيو (TradingView)",
     "category": "productivity",
     "brand_color": "#2962FF",
-    "brand_gradient": "linear-gradient(135deg, #1034a6 0%, #1e4bd8 50%, #2962ff 100%)",
+    "brand_gradient": "linear-gradient(135deg, #0f172a 0%, #1d4ed8 50%, #2962ff 100%)",
     "brand_label": "TradingView",
     "icon": "assets/official_icons/tradingview.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال المدة",
-    "warranty_policy": "ضمان استبدال معتمد طوال الشهر.",
     "duration": "شهر كامل (30 يوم)",
     "in_stock": true,
-    "card_desc": "المنصة الأولى لمتداولي العملات الرقمية والأسهم والفوركس مع 25 مؤشر في الرسم البياني الواحد، و8 رسوم بيانية في شاشة واحدة.",
+    "card_desc": "أقوى أدوات التحليل الفني: حتى 8 رسوم بيانية في تبويب واحد، و25 مؤشراً لكل شارت، وأطر زمنية بالثانية، و400 تنبيه، واختبار تاريخي عميق.",
     "modal_data": {
-      "raw_description_ar": "الاشتراك الاحترافي الأقوى للمتداولين والمحللين الماليين لتحليل حركة الأسواق المالية العالمية بدقة متناهية.",
+      "raw_description_ar": "صُممت باقة TradingView Premium للمتداولين والمحللين المحترفين في الأسهم والعملات والكريبتو، لتوفير أوسع مساحة تحليل متعددة الشارتات وأطر زمنية بالثواني وتنبيهات فورية متقدمة.",
       "features": [
-        "إمكانية فتح حتى 8 شاشات ورسوم بيانية في نافذة واحدة متزامنة",
-        "إضافة حتى 25 مؤشراً فنياً لكل شاشة تحليلية",
-        "تنبيهات فورية غير محدودة عبر الرسائل القصيرة والبريد والتطبيق",
-        "بيانات وفواصل زمنية ثانية فائقة الدقة لتحليل حركة السيولة"
+        "عرض حتى 8 رسوم بيانية (Charts) متزامنة في تبويب واحد و25 مؤشراً فنياً لكل رسم",
+        "أطر زمنية دقيقة بالثانية (Second-based intervals) وميزة إعادة عرض الشموع Bar Replay",
+        "مئات التنبيهات السعرية والفنية النشطة وتنبيهات قوائم المراقبة (Watchlist Alerts)",
+        "اختبار الاستراتيجيات التاريخي العميق (Deep Backtesting) واكتشاف أنماط الشارت التلقائي"
       ],
       "where_to_use": [
-        "موقع tradingview.com وتطبيقات الكمبيوتر والهواتف"
+        "موقع tradingview.com وتطبيقات سطح المكتب والجوال (Windows / macOS / iOS / Android)"
       ],
       "how_to_use": [
-        "التحليل الفني للعملات الرقمية والذهب والعملات الأجنبية"
+        "حلّل الأسواق العالمية بدقة عالية وفعّل التنبيهات الآلية على مؤشراتك واستراتيجياتك"
       ],
-      "activation_methods": "حساب بريميوم رسمي جاهز للاستخدام الفوري.",
+      "activation_methods": "حساب TradingView Premium مفعل وجاهز للتسليم عبر واتساب.",
       "step_by_step_activation": [
-        "سجل دخولك في تريدنج فيو بالبيانات المسلمة.",
-        "افتح الشارت واستمتع بكافة مؤشرات باقة Premium فوراً."
+        "استلم بيانات حساب TradingView Premium عبر واتساب.",
+        "سجّل الدخول عبر tradingview.com أو التطبيق وابدأ التحليل فوراً."
       ],
-      "account_type": "حساب بريميوم رسمي",
+      "account_type": "حساب Premium مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_win11_pro",
-    "raw_name": "Windows 11 Pro OEM/Retail Original License Key",
+    "raw_name": "Windows 11 Pro Original Retail Key",
     "title": "مفتاح تنشيط ويندوز 11 برو أصلي (Windows 11 Pro) - مدى الحياة",
-    "service_key": "microsoft",
-    "service_name": "مايكروسوفت ويندوز (Windows)",
+    "service_key": "windows",
+    "service_name": "مايكروسوفت ويندوز (Windows 11 Pro)",
     "category": "microsoft",
     "brand_color": "#0078D4",
-    "brand_gradient": "linear-gradient(135deg, #003e73 0%, #005a9e 50%, #0078d4 100%)",
-    "brand_label": "Windows 11",
+    "brand_gradient": "linear-gradient(135deg, #002050 0%, #0078d4 50%, #38bdf8 100%)",
+    "brand_label": "Windows 11 Pro",
     "icon": "assets/official_icons/windows.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان مدى الحياة وتنشيط رسمي دائم",
-    "warranty_policy": "ضمان تنشيط رقمي رسمي دائم يرتبط باللوحة الأم لجهازك مدى الحياة.",
     "duration": "مدى الحياة (تنشيط دائم)",
     "in_stock": true,
-    "card_desc": "مفتاح رقمي أصلي 100% لتنشيط Windows 11 Pro مدى الحياة مع استلام كافة التحديثات الأمنية الرسمية من سيرفرات مايكروسوفت مباشرة.",
+    "card_desc": "مفتاح أصلي رسمي لنظام Windows 11 Pro مع تشفير BitLocker، و Windows Hello للأعمال، و Smart App Control، و Hyper-V، ودعم ميزات الذكاء الاصطناعي.",
     "modal_data": {
-      "raw_description_ar": "تخلص من علامة التنشيط المائية المزعجة واحصل على ترقية رسمية كاملة لنظام التشغيل ويندوز 11 برو لتفعيل كافة ميزات الأمان والأداء العالي.",
+      "raw_description_ar": "مفتاح تنشيط أصلي رسمي لنظام Windows 11 Pro يمنح جهازك كافة مزايا الأمان والإنتاجية الاحترافية والتحديثات الأمنية المباشرة من سيرفرات مايكروسوفت مدى الحياة.",
       "features": [
-        "تنشيط رقمي أصلي مدى الحياة لجهاز كمبيوتر واحد (يرتبط بالعتاد Hardware)",
-        "يدعم التحديثات الأمنية الرسمية المباشرة من شركة Microsoft دون أي مشاكل",
-        "يدعم اللغتين العربية والإنجليزية وكافة اللغات العالمية بنقرة واحدة",
-        "تفعيل تشفير الأقراص المتقدم BitLocker وميزات الأمان الافتراضية Hyper-V"
+        "تنشيط رقمي أصلي ودائم مع جميع التحديثات الأمنية والرسمية مباشرة من مايكروسوفت",
+        "حماية مؤسسية متقدمة تشمل BitLocker و Windows Hello for Business و Smart App Control",
+        "دعم كامل لسطح المكتب البعيد Remote Desktop وبيئة Hyper-V و Windows Sandbox",
+        "تنظيم النوافذ الذكي Snap Layouts ودعم قدرات الذكاء الاصطناعي ومسرّعات NPU على الأجهزة المتوافقة"
       ],
       "where_to_use": [
-        "أجهزة الكمبيوتر المكتبية (PC) واللابتوب بمختلف الأنواع"
+        "أجهزة الكمبيوتر واللابتوب العاملة بنظام Windows 11 Pro (يدعم جميع اللغات)"
       ],
       "how_to_use": [
-        "إدخال المفتاح الرقمي المكون من 25 حرفاً في إعدادات النظام لتنشيط ويندوز فوراً"
+        "الإعدادات ← النظام ← التنشيط ← تغيير مفتاح المنتج ← أدخل المفتاح الرسمي"
       ],
-      "activation_methods": "مفتاح ترخيص رقمي أصلي (Retail / OEM Key) مكون من 25 رمزاً.",
+      "activation_methods": "مفتاح رقمي أصلي مكوّن من 25 خانة للتنشيط الرسمي المباشر.",
       "step_by_step_activation": [
-        "افتح الإعدادات (Settings) في جهازك ثم اختر (System) ثم (Activation).",
-        "اضغط على تغيير مفتاح المنتج (Change product key).",
-        "أدخل الكود المكون من 25 رمزاً واضغط تنشيط (Activate).",
-        "سيظهر لك فوراً: (Windows is activated with a digital license)."
+        "استلم مفتاح التنشيط الأصلي عبر واتساب.",
+        "افتح الإعدادات (Settings) ثم النظام (System) ثم التنشيط (Activation).",
+        "أدخل المفتاح ليتم تنشيط Windows 11 Pro رسمياً فوراً."
       ],
-      "account_type": "مفتاح تنشيط رقمي أصلي",
+      "account_type": "مفتاح رقمي أصلي (Retail Key)",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني خطوة بخطوة حتى تمام التنشيط عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_win10_pro",
-    "raw_name": "Windows 10 Pro OEM/Retail Original License Key",
+    "raw_name": "Windows 10 Pro Original Key",
     "title": "مفتاح تنشيط ويندوز 10 برو أصلي (Windows 10 Pro) - مدى الحياة",
-    "service_key": "microsoft",
-    "service_name": "مايكروسوفت ويندوز (Windows)",
+    "service_key": "windows",
+    "service_name": "مايكروسوفت ويندوز (Windows 10 Pro)",
     "category": "microsoft",
-    "brand_color": "#0078D4",
-    "brand_gradient": "linear-gradient(135deg, #002b54 0%, #004b87 50%, #0078d4 100%)",
-    "brand_label": "Windows 10",
+    "brand_color": "#0067B8",
+    "brand_gradient": "linear-gradient(135deg, #002050 0%, #0067b8 50%, #0ea5e9 100%)",
+    "brand_label": "Windows 10 Pro",
     "icon": "assets/official_icons/windows.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان مدى الحياة وتنشيط رسمي دائم",
-    "warranty_policy": "ضمان تنشيط أصلي معتمد مدى الحياة.",
     "duration": "مدى الحياة (تنشيط دائم)",
     "in_stock": true,
-    "card_desc": "تنشيط أصلي دائم لنظام ويندوز 10 برو يدعم النواتين 32 و 64 بت مع دعم كامل للتحديثات وحماية أمنية متكاملة مدى الحياة.",
+    "card_desc": "مفتاح أصلي رسمي لنظام Windows 10 Pro مع BitLocker و Remote Desktop و Hyper-V وأهلية الترقية الرسمية إلى Windows 11 Pro.",
     "modal_data": {
-      "raw_description_ar": "المفتاح الرقمي المعتمد لتفعيل نظام Windows 10 Pro لجهازك بشكل دائم وقانوني 100% للتخلص من مشاكل التوقف والتهنيج.",
+      "raw_description_ar": "مفتاح تنشيط أصلي رسمي لتفعيل نسخة Windows 10 Pro وإزالة العلامة المائية بجميع خصائص النسخة الاحترافية، مع قابلية الترقية الرسمية لاحقاً إلى Windows 11 Pro على الأجهزة المتوافقة.",
       "features": [
-        "تنشيط أصلي مدى الحياة لجهاز كمبيوتر أو لابتوب واحد",
-        "استلام التحديثات الأمنية وإصلاحات الاستقرار من مايكروسوفت مباشرة",
-        "دعم كامل للنواة 32-bit و 64-bit باللغة العربية والإنجليزية",
-        "تفعيل كامل لصلاحيات سطح المكتب البعيد Remote Desktop وتشفير BitLocker"
+        "تنشيط أصلي رسمي ودائم يزيل علامة التفعيل ويفتح كامل إعدادات التخصيص والنظام",
+        "تشفير الأقراص BitLocker والاتصال عبر Remote Desktop وإدارة نهج المجموعة Group Policy",
+        "تشغيل الأنظمة الافتراضية Hyper-V ودعم كامل للغتين العربية والإنجليزية",
+        "قابل للترقية الرسمية المجانية إلى Windows 11 Pro متى رغبت على الأجهزة المتوافقة"
       ],
       "where_to_use": [
-        "كافة أجهزة الكمبيوتر المكتبية واللابتوب بنظام Windows 10"
+        "أجهزة الكمبيوتر واللابتوب العاملة بنظام Windows 10 Pro"
       ],
       "how_to_use": [
-        "إدخال الكود في قائمة التنشيط Activation Settings"
+        "الإعدادات ← التحديث والأمان ← التنشيط ← تغيير مفتاح المنتج"
       ],
-      "activation_methods": "مفتاح تنشيط رقمي مكوّن من 25 رمزاً.",
+      "activation_methods": "مفتاح تنشيط أصلي مكوّن من 25 خانة عبر واتساب.",
       "step_by_step_activation": [
-        "ادخل على الإعدادات ثم التحديث والأمان ثم التنشيط.",
-        "اختر تغيير مفتاح المنتج وألصق المفتاح المرسل لك واضغط تنشيط."
+        "استلم مفتاح التنشيط الأصلي عبر واتساب.",
+        "افتح إعدادات التنشيط في جهازك وأدخل المفتاح للتنشيط الدائم."
       ],
-      "account_type": "مفتاح ترخيص رقمي أصلي",
+      "account_type": "مفتاح رقمي أصلي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_office_365",
-    "raw_name": "Microsoft 365 Pro Enterprise 5 Devices 1TB OneDrive 1 Year",
-    "title": "اشتراك مايكروسوفت 365 وسعة 1TB (Office 365) - سنة كاملة",
+    "raw_name": "Microsoft 365 + Copilot & 1TB OneDrive",
+    "title": "اشتراك مايكروسوفت 365 وسعة 1TB (Microsoft 365) - سنة كاملة",
     "service_key": "microsoft",
-    "service_name": "مايكروسوفت أوفيس (Office 365)",
+    "service_name": "مايكروسوفت 365 (Microsoft 365)",
     "category": "microsoft",
     "brand_color": "#D83B01",
-    "brand_gradient": "linear-gradient(135deg, #7c1c00 0%, #aa2b01 50%, #d83b01 100%)",
-    "brand_label": "Office 365",
+    "brand_gradient": "linear-gradient(135deg, #431407 0%, #c2410c 50%, #ea580c 100%)",
+    "brand_label": "Microsoft 365",
     "icon": "assets/official_icons/microsoft.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة (12 شهر)",
-    "warranty_policy": "ضمان رسمي معتمد طوال فترة الاشتراك.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "تثبيت رسمي لبرامج Word و Excel و PowerPoint على 5 أجهزة مختلفة (كمبيوتر، ماك، آيباد، جوال) مع مساحة سحابية 1000 جيجابايت 1TB OneDrive.",
+    "card_desc": "تطبيقات Word و Excel و PowerPoint و Outlook الرسمية مع تكامل Microsoft Copilot للذكاء الاصطناعي وسعة 1TB على OneDrive حتى 5 أجهزة.",
     "modal_data": {
-      "raw_description_ar": "الحزمة المكتبية الأهم للطلاب والباحثين والموظفين، تتضمن أحدث إصدارات برامج الأوفيس مع مساحة سحابية ضخمة 1 تيرابايت لحفظ ملفاتك وصورك بأمان فائق.",
+      "raw_description_ar": "حزمة Microsoft 365 الرسمية تجمع كامل تطبيقات الأوفيس الحديثة وتحديثاتها المستمرة مع تكامل قدرات Microsoft Copilot للكتابة وتحليل الجداول والعروض، بالإضافة إلى 1 تيرابايت تخزين سحابي آمن على OneDrive.",
       "features": [
-        "تثبيت رسمي لبرامج Office الأصلية على 5 أجهزة لنفس المستخدم (PC, Mac, Tablet, Phone)",
-        "مساحة تخزين سحابية خاصة بك 1000GB (1TB) على OneDrive مع ميزة المزامنة التلقائية",
-        "أحدث إصدارات وورد وإكسل وبوربوينت مع تحديثات الميزات الجديدة شهرياً",
-        "دعم كامل لقوالب العمل الاحترافية والتدقيق الإملائي باللغة العربية"
+        "كامل تطبيقات مايكروسوفت الأصلية: Word و Excel و PowerPoint و Outlook و OneNote و Teams",
+        "تكامل ذكي مع Microsoft Copilot للمساعدة في صياغة المستندات وتحليل بيانات Excel وبناء العروض",
+        "مساحة تخزين سحابية 1 تيرابايت (1000GB) على OneDrive مع حماية Microsoft Defender",
+        "يعمل على حتى 5 أجهزة معاً (Windows و macOS و iPad و iOS و Android) بتحديثات مستمرة"
       ],
       "where_to_use": [
-        "أجهزة الكمبيوتر (Windows & Mac) والأجهزة اللوحية والهواتف الذكية"
+        "أنظمة Windows و macOS وأجهزة Android و iOS وتطبيقات Microsoft 365 على الويب"
       ],
       "how_to_use": [
-        "تسجيل الدخول في موقع portal.office.com وتحميل الحزمة وتثبيتها"
+        "سجّل الدخول على portal.office.com وحمّل الحزمة الكاملة مباشرة على أجهزتك"
       ],
-      "activation_methods": "حساب مايكروسوفت رسمي خاص بك مع كلمة سر أولية تقوم بتغييرها بنفسك.",
+      "activation_methods": "تفعيل رسمي على حسابك أو حساب Microsoft 365 خاص بك لمدة سنة كاملة.",
       "step_by_step_activation": [
-        "ادخل على الرابط الرسمي portal.office.com.",
-        "سجل الدخول بالبريد الإلكتروني وكلمة المرور المسلمة لك.",
-        "قم بتعيين كلمة سر جديدة خاصة بك فور الدخول الأول.",
-        "اضغط على زر (Install Apps) لتحميل حزمة البرامج وتثبيتها على جهازك مباشرة."
+        "تواصل عبر واتساب لتأكيد الباقة واستلام بيانات التفعيل.",
+        "سجّل الدخول في office.com وثبّت تطبيقات Microsoft 365 مباشرة."
       ],
-      "account_type": "حساب مايكروسوفت رسمي خاص",
+      "account_type": "اشتراك رسمي متعدد الأجهزة",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني وتثبيت عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_nordvpn",
-    "raw_name": "NordVPN Ultimate Security 1 Year",
-    "title": "اشتراك نورد في بي إن للأمان (NordVPN) - سنة كاملة",
-    "service_key": "security",
+    "raw_name": "NordVPN Threat Protection Pro Annual",
+    "title": "اشتراك نورد في بي إن (NordVPN) - سنة كاملة",
+    "service_key": "vpn",
     "service_name": "نورد في بي إن (NordVPN)",
     "category": "security",
     "brand_color": "#4687FF",
-    "brand_gradient": "linear-gradient(135deg, #1d4ed8 0%, #4687ff 50%, #93c5fd 100%)",
+    "brand_gradient": "linear-gradient(135deg, #172554 0%, #1d4ed8 50%, #4687ff 100%)",
     "brand_label": "NordVPN",
     "icon": "assets/official_icons/nordvpn.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان كامل طوال السنة",
-    "warranty_policy": "ضمان استبدال رسمي معتمد طوال السنة.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "تصفح آمن ومحمي 100%، وتشفير عسكري لبياناتك، وفتح كافة المواقع والخدمات المحجوبة بأكثر من 6000 سيرفر عالمي فائق السرعة.",
+    "card_desc": "تصفح فائق السرعة ببروتوكول NordLynx، مع حماية Threat Protection Pro ضد البرمجيات الخبيثة والتتبع والإعلانات، وميزة Meshnet.",
     "modal_data": {
-      "raw_description_ar": "الخدمة الأقوى عالمياً في حماية الخصوصية وتأمين الاتصال، تدعم تشغيل الألعاب والبث بجودة 4K دون أي بطء أو انقطاع.",
+      "raw_description_ar": "يُعد NordVPN من أقوى خدمات الحماية والخصوصية عالمياً، بفضل بروتوكول NordLynx السريع، وطبقات Threat Protection Pro لحجب الروابط الضارة والإعلانات، وشبكة Meshnet للربط الآمن بين أجهزتك.",
       "features": [
-        "تشفير عسكري متقدم وحماية من التتبع والمواقع الضارة وباب الثغرات",
-        "سيرفرات فائقة السرعة تدعم بروتوكول NordLynx الثوري للألعاب والبث",
-        "يعمل على أنظمة Windows و Mac و iOS و Android والشاشات وأجهزة الراوتر",
-        "ميزة حماية التهديدات المدمجة Threat Protection لحظر الإعلانات والبرمجيات الخبيثة"
+        "اتصال فائق السرعة ومستقر عبر بروتوكول NordLynx وشبكة خوادم عالمية واسعة",
+        "طبقة Threat Protection Pro لحجب البرمجيات الخبيثة ومواقع التصيّد والإعلانات والمتتبعات",
+        "ميزة Meshnet لإنشاء شبكة مشفرة وآمنة بين أجهزتك مباشرة مع دعم Onion Over VPN",
+        "سياسة صارمة لعدم الاحتفاظ بالسجلات (No-Logs) مع تطبيقات لكل الأنظمة"
       ],
       "where_to_use": [
-        "تطبيق NordVPN الرسمي على كافة أجهزتك الذكية"
+        "تطبيقات NordVPN على Windows و macOS و iOS و Android و Linux والشاشات الذكية"
       ],
       "how_to_use": [
-        "اختيار الدولة المراد الاتصال بها والضغط على Connect بنقرة زر واحدة"
+        "اختر الدولة أو اضغط اتصال سريع لتشفير كامل اتصالك بالإنترنت فوراً"
       ],
-      "activation_methods": "حساب بريميوم رسمي مفعل جاهز للتسليم الفوري.",
+      "activation_methods": "حساب NordVPN رسمي مفعل لمدة سنة كاملة.",
       "step_by_step_activation": [
-        "حمل تطبيق NordVPN الرسمي على جهازك.",
-        "سجل الدخول بالبريد الإلكتروني وكلمة المرور المسلمة لك.",
-        "اختر الدولة واضغط اتصال (Quick Connect) واستمتع بحرية التصفح بأمان."
+        "حمّل تطبيق NordVPN الرسمي على جهازك.",
+        "سجّل الدخول ببيانات الباقة المستلمة عبر واتساب واتصل فوراً."
       ],
-      "account_type": "حساب بريميوم مفعل",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_expressvpn",
-    "raw_name": "ExpressVPN Ultra Fast 1 Year",
+    "raw_name": "ExpressVPN Lightway TrustedServer Annual",
     "title": "اشتراك إكسبريس في بي إن (ExpressVPN) - سنة كاملة",
-    "service_key": "security",
+    "service_key": "vpn",
     "service_name": "إكسبريس في بي إن (ExpressVPN)",
     "category": "security",
-    "brand_color": "#DA291C",
-    "brand_gradient": "linear-gradient(135deg, #7c140d 0%, #b21e14 50%, #da291c 100%)",
+    "brand_color": "#DA3940",
+    "brand_gradient": "linear-gradient(135deg, #450a0a 0%, #b91c1c 50%, #da3940 100%)",
     "brand_label": "ExpressVPN",
     "icon": "assets/official_icons/expressvpn.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة",
-    "warranty_policy": "ضمان استبدال معتمد طوال المدة.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "سيرفرات فائقة السرعة في 105 دولة، تشفير متقدم 256-bit، وبروتوكول Lightway الحصري لتجاوز الحجب الصارم في أصعب البيئات.",
+    "card_desc": "أداء ثابت للبث والألعاب ببروتوكول Lightway، وتقنية خوادم TrustedServer العاملة بذاكرة RAM فقط لحذف أي بيانات عند إعادة التشغيل.",
     "modal_data": {
-      "raw_description_ar": "الخيار الأول لمن يبحث عن أقصى سرعة وثبات في الاتصال وفتح المنصات والبثوث العالمية بدون أي تقطيع.",
+      "raw_description_ar": "يجمع ExpressVPN بين سهولة الاستخدام الفائقة والأمان المعماري العالي عبر تقنية TrustedServer التي تعمل كلياً على ذاكرة RAM، مع بروتوكول Lightway السريع وثبات استثنائي لمنصات البث.",
       "features": [
-        "سيرفرات منتشرة في أكثر من 105 دول حول العالم",
-        "بروتوكول Lightway الحصري فائق السرعة والأمان وخفة الوزن",
-        "سياسة صارمة لمنع تسجيل السجلات والأنشطة (No-Logs Policy)",
-        "سهولة الاستخدام بنقرة زر واحدة وتوافق مع كافة الأنظمة"
+        "تقنية خوادم TrustedServer العاملة بذاكرة RAM فقط دون تخزين أي بيانات على الأقراص",
+        "بروتوكول Lightway فائق السرعة وموفر للبطارية ومستقر عند تبديل الشبكات",
+        "موثوقية عالية لتشغيل منصات البث العالمية والعمل عن بُعد من أكثر من 105 دول",
+        "تشفير AES-256 وحماية مدمجة ضد التتبع مع تطبيقات سهلة لجميع الأجهزة والراوترات"
       ],
       "where_to_use": [
-        "الهواتف والكمبيوتر والشاشات الذكية"
+        "تطبيقات ExpressVPN على Windows و macOS و iOS و Android و Smart TV والراوترات"
       ],
       "how_to_use": [
-        "إدخال كود التنشيط Activation Code في التطبيق"
+        "ثبّت التطبيق وسجّل الدخول واتصل بضغطة زر واحدة لحماية اتصالك"
       ],
-      "activation_methods": "كود تنشيط رسمي أصلي أو حساب مفعل جاهز.",
+      "activation_methods": "حساب ExpressVPN مفعل لمدة سنة كاملة عبر واتساب.",
       "step_by_step_activation": [
-        "حمل تطبيق ExpressVPN على جهازك.",
-        "ألصق كود التنشيط المسلم لك في خانة Activation Code.",
-        "اتصل فوراً بأي دولة في العالم بسرعات قياسية."
+        "استلم بيانات الباقة عبر واتساب.",
+        "سجّل الدخول في تطبيق ExpressVPN واختر الموقع المطلوب."
       ],
-      "account_type": "اشتراك بريميوم مفعل",
+      "account_type": "حساب رسمي مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_protonvpn",
-    "raw_name": "ProtonVPN Plus Swiss Privacy 1 Year",
-    "title": "اشتراك بروتون في بي إن السويسري (ProtonVPN Plus)",
-    "service_key": "security",
-    "service_name": "بروتون في بي إن (ProtonVPN)",
+    "raw_name": "Proton VPN Plus Swiss Privacy",
+    "title": "اشتراك بروتون في بي إن السويسري (Proton VPN Plus)",
+    "service_key": "vpn",
+    "service_name": "بروتون في بي إن (Proton VPN)",
     "category": "security",
     "brand_color": "#6D4AFF",
-    "brand_gradient": "linear-gradient(135deg, #371b8f 0%, #522ec4 50%, #6d4aff 100%)",
-    "brand_label": "ProtonVPN",
+    "brand_gradient": "linear-gradient(135deg, #2e1065 0%, #5b21b6 50%, #6d4aff 100%)",
+    "brand_label": "Proton VPN",
     "icon": "assets/official_icons/protonvpn.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان سنة كاملة",
-    "warranty_policy": "ضمان استبدال معتمد.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "أعلى معايير الخصوصية المشفرة تحت حماية القوانين السويسرية الصارمة مع ميزة التوجيه الآمن Secure Core وسرعات 10Gbps.",
+    "card_desc": "أعلى معايير الخصوصية السويسرية بتطبيقات مفتوحة المصدر ومدققة، ومعمارية Secure Core متعددة القفزات، وحاجب الإعلانات NetShield.",
     "modal_data": {
-      "raw_description_ar": "الشبكة السويسرية الآمنة المصممة خصيصاً للمدافعين عن الخصوصية والمستخدمين الذين يطلبون أقصى درجات السرية والتشفير.",
+      "raw_description_ar": "يقدّم Proton VPN Plus خصوصية سويسرية صارمة وتطبيقات مفتوحة المصدر خضعت لتدقيق مستقل، مع ميزة Secure Core لتمرير الاتصال عبر أكثر من خادم آمن ومانع الإعلانات والبرمجيات الضارة NetShield.",
       "features": [
-        "خوادم مشفرة تحت الأرض في سويسرا بنظام التوجيه المزدوج Secure Core",
-        "سرعات فائقة تصل إلى 10Gbps مع ميزة VPN Accelerator",
-        "حماية NetShield المتقدمة لمنع الإعلانات وبرمجيات التجسس",
-        "تشفير AES-256 مدعوم بالقوانين السويسرية الأكثر صرامة في العالم"
+        "معمارية Secure Core لتمرير اتصالك عبر خوادم سويسرية وأيسلندية عالية التحصين قبل الخروج",
+        "تطبيقات مفتوحة المصدر ومدقّقة أمنياً بالكامل تحت قوانين الخصوصية السويسرية الصارمة",
+        "حاجب NetShield المدمج لمنع الإعلانات والروابط الخبيثة وأدوات التتبع بسرعة عالية",
+        "دعم Tor over VPN ومسرّع الاتصال VPN Accelerator وتشغيل حتى 10 أجهزة في وقت واحد"
       ],
       "where_to_use": [
-        "كافة أنظمة التشغيل Windows و Mac و Linux و iOS و Android"
+        "Windows و macOS و Linux و Android و iOS و Android TV وإضافات المتصفح"
       ],
       "how_to_use": [
-        "تسجيل الدخول والاتصال بالخادم السويسري أو أي خادم عالمي"
+        "فعّل NetShield أو Secure Core من التطبيق لتصفح خاص وآمن تماماً"
       ],
-      "activation_methods": "حساب رسمي مفعل باشتراك Plus.",
+      "activation_methods": "حساب Proton VPN Plus مفعل وجاهز عبر واتساب.",
       "step_by_step_activation": [
-        "سجل دخولك في تطبيق ProtonVPN بالبيانات المسلمة.",
-        "اختر Secure Core أو أي دولة واتصل بأمان مطلق."
+        "حمّل تطبيق Proton VPN الرسمي.",
+        "سجّل الدخول ببياناتك المستلمة عبر واتساب واستمتع بخصوصية كاملة."
       ],
-      "account_type": "حساب بريميوم رسمي",
+      "account_type": "حساب Plus مفعل",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   },
   {
     "id": "prod_kaspersky",
-    "raw_name": "Kaspersky Total Security 1 Device 1 Year",
-    "title": "حماية كاسبرسكي توتال سيكيورتي (Kaspersky Total Security)",
-    "service_key": "security",
-    "service_name": "كاسبرسكي (Kaspersky)",
+    "raw_name": "Kaspersky Plus & Premium Security",
+    "title": "حماية كاسبرسكي المتكاملة (Kaspersky Security) - سنة كاملة",
+    "service_key": "kaspersky",
+    "service_name": "كاسبرسكي للحماية (Kaspersky)",
     "category": "security",
     "brand_color": "#00A88E",
-    "brand_gradient": "linear-gradient(135deg, #005c4e 0%, #00a88e 50%, #5eead4 100%)",
+    "brand_gradient": "linear-gradient(135deg, #064e3b 0%, #047857 50%, #00a88e 100%)",
     "brand_label": "Kaspersky",
     "icon": "assets/official_icons/kaspersky.svg",
-    "is_guaranteed": true,
-    "warranty_text": "ضمان رسمي كامل سنة كاملة",
-    "warranty_policy": "ضمان أصلي معتمد من سيرفرات كاسبرسكي الرسمية طوال السنة.",
     "duration": "سنة كاملة (12 شهر)",
     "in_stock": true,
-    "card_desc": "درع الحماية الشامل ضد الفيروسات وبرامج الفدية والتجسس وحماية المعاملات البنكية ومكافحة الاختراق مع فحص دائم وفوري.",
+    "card_desc": "حماية شاملة متعددة الطبقات ضد الفيروسات وبرامج الفدية، مع تأمين المعاملات البنكية، ومدير كلمات المرور، ومكون VPN مدمج.",
     "modal_data": {
-      "raw_description_ar": "البرنامج الأفضل عالمياً لحماية الكمبيوتر والهاتف من كافة التهديدات الرقمية والاختراقات الخبيثة وتأمين بيانات البطاقات والمدفوعات الإلكترونية.",
+      "raw_description_ar": "توفر باقة كاسبرسكي للحماية المتكاملة دفاعاً فورياً متعدد الطبقات لأجهزتك ضد الفيروسات وبرامج الفدية وهجمات التصيّد، مع أدوات حماية المعاملات المالية وإدارة كلمات المرور و VPN آمن.",
       "features": [
-        "مكافحة فيروسات فورية وشاملة تفحص الملفات والروابط المشبوهة في أجزاء من الثانية",
-        "حماية المعاملات والمدفوعات الإلكترونية ومواقع البنوك عبر متصفح Safe Money المشفر",
-        "أداة متقدمة لتنظيف وتسريع الجهاز وحذف الملفات المؤقتة وبقايا البرامج",
-        "جدار ناري ذكي ومكافحة برامج الفدية المشفرة وتأمين كاميرا الويب من التجسس"
+        "حماية فورية متعددة الطبقات ضد الفيروسات وبرامج الفدية (Ransomware) والاختراقات",
+        "تأمين المعاملات البنكية والتسوق الإلكتروني وحماية ضد مواقع التصيّد الاحتيالي",
+        "مكون VPN آمن مدمج لتشفير الاتصال وأداة مدير كلمات المرور Password Manager",
+        "تحسين أداء الجهاز ومراقبة تسريبات البيانات دون إبطاء الكمبيوتر أو الهاتف"
       ],
       "where_to_use": [
-        "الكمبيوتر المكتبي PC واللابتوب والهواتف الذكية"
+        "أجهزة الكمبيوتر Windows و macOS وهواتف Android و iOS"
       ],
       "how_to_use": [
-        "إدخال كود التفعيل الرقمي المكون من 20 رمزاً في برنامج كاسبرسكي"
+        "ثبّت تطبيق Kaspersky الرسمي وأدخل مفتاح التفعيل أو اربطه بحسابك في My Kaspersky"
       ],
-      "activation_methods": "كود تفعيل رقمي أصلي (Retail Key) يرتبط بحسابك في My Kaspersky.",
+      "activation_methods": "مفتاح تنشيط أصلي رسمي يتم ربطه بحسابك الشخصي في My Kaspersky.",
       "step_by_step_activation": [
-        "حمل برنامج كاسبرسكي الرسمي من الموقع الرسمي my.kaspersky.com.",
-        "افتح البرنامج واضغط على خانة إدخال رمز التنشيط (Enter activation code).",
-        "ألصق الكود المكون من 20 رمزاً واضغط تفعيل (Activate).",
-        "سيظهر لك التنشيط بنجاح مع ظهور مدة 365 يوماً حماية كاملة."
+        "استلم مفتاح التفعيل الأصلي عبر واتساب.",
+        "ثبّت برنامج Kaspersky وأدخل المفتاح لتفعيل الحماية الكاملة لمدة عام."
       ],
-      "account_type": "مفتاح ترخيص رقمي رسمي",
+      "account_type": "مفتاح رسمي أصلي",
       "delivery_format": "التواصل والطلب والتفعيل المباشر عبر واتساب: 782611415",
-      "support_info": "دعم فني وإرشادات تثبيت عبر واتساب 782611415."
+      "support_info": "دعم فني مباشر عبر واتساب 782611415."
     }
   }
 ]

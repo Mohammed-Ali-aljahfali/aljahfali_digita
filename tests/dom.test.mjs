@@ -71,14 +71,21 @@ test('subscriptions.html renders dual-track marquee, price-free cards, WhatsApp 
   assert.equal(h.get('cartBadge'), null, 'no cart badge');
   assert.equal(h.document.querySelector('.price-value'), null, 'no price values rendered');
 
-  // Cards & WhatsApp CTA
+  // Cards & WhatsApp CTA — zero prices, zero "مضمون" or "ضمان كامل"
   assert.equal(h.document.querySelectorAll('.product-card').length, 12);
+  assert.doesNotMatch(h.get('productsGrid').textContent, /مضمون|ضمان كامل/);
   const waLinks = [...h.document.querySelectorAll('.product-card .btn-whatsapp')];
   assert.equal(waLinks.length, 12);
   waLinks.forEach(link => {
     assert.match(link.getAttribute('href'), /^https:\/\/wa\.me\/967782611415\?text=/);
     assert.equal(link.getAttribute('rel'), 'noopener noreferrer');
   });
+
+  // Floating dock: WhatsApp + icon-only AI assistant replacing Telegram
+  assert.equal(h.document.querySelector('.floating-btn.tg'), null, 'no floating Telegram button');
+  const dockedAssistant = h.document.querySelector('.floating-actions .sa-launch.sa-launch-docked');
+  assert.ok(dockedAssistant, 'AI assistant docked inside .floating-actions');
+  assert.equal(dockedAssistant.textContent.trim(), '');
 
   // Search in English & Arabic
   h.input('searchInput', 'ChatGPT');
@@ -124,14 +131,15 @@ test('product.html renders full descriptive details and WhatsApp CTA with zero p
   assert.ok(h.document.querySelectorAll('#relatedGrid .product-card').length > 0);
 });
 
-test('index.html has zero wallets links, populates homepage subscriptions marquee, and mounts icon-only assistant', async t => {
+test('index.html has zero wallets/Telegram floating buttons, populates homepage marquee, and docks icon-only assistant', async t => {
   const h = await openPage(t, 'index.html');
   assert.equal(h.document.querySelector('a[href*="wallets"]'), null);
+  assert.equal(h.document.querySelector('.floating-btn.tg'), null);
   const topTiles = h.document.querySelectorAll('#homeSubMarqueeTop .home-ticker-tile');
   const bottomTiles = h.document.querySelectorAll('#homeSubMarqueeBottom .home-ticker-tile');
   assert.equal(topTiles.length + bottomTiles.length, catalog.length * 2);
 
-  const assistantBtn = h.document.querySelector('.sa-launch');
+  const assistantBtn = h.document.querySelector('.floating-actions .sa-launch.sa-launch-docked');
   assert.ok(assistantBtn);
   assert.equal(assistantBtn.textContent.trim(), '');
 });

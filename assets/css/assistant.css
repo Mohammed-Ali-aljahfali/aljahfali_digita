@@ -55,39 +55,52 @@
   flex: none;
 }
 
-/* Icon-Only Floating Launcher Button */
-.store-assistant .sa-launch {
+/* Icon-Only Floating Launcher Button — Replaces Telegram Slot at Bottom-Left */
+.store-assistant .sa-launch,
+.floating-actions .sa-launch {
   position: fixed;
   z-index: 1005;
-  right: max(22px, env(safe-area-inset-right));
+  left: max(22px, env(safe-area-inset-left));
   bottom: calc(22px + env(safe-area-inset-bottom));
   display: grid;
   place-items: center;
-  width: 58px;
-  height: 58px;
+  width: 56px;
+  height: 56px;
   padding: 0;
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 50%;
   color: #fff;
-  background: linear-gradient(135deg, var(--sa-accent), var(--sa-cyan));
-  box-shadow: 0 12px 30px rgba(0, 112, 240, 0.36), 0 3px 10px rgba(6, 20, 38, 0.18);
+  background: linear-gradient(135deg, #0070f0, #00aeef);
+  box-shadow: 0 10px 30px rgba(0, 112, 240, 0.36), 0 3px 10px rgba(6, 20, 38, 0.18);
   transition: transform 0.22s ease, box-shadow 0.22s ease;
+  cursor: pointer;
 }
 
-.store-assistant .sa-launch:hover {
-  transform: translateY(-3px) scale(1.05);
+.floating-actions .sa-launch.sa-launch-docked {
+  position: relative;
+  left: auto;
+  bottom: auto;
+  z-index: auto;
+}
+
+.store-assistant .sa-launch:hover,
+.floating-actions .sa-launch:hover {
+  transform: scale(1.08) translateY(-3px);
   box-shadow: 0 16px 36px rgba(0, 112, 240, 0.45), 0 4px 12px rgba(6, 20, 38, 0.22);
 }
 
-.store-assistant .sa-launch:active {
+.store-assistant .sa-launch:active,
+.floating-actions .sa-launch:active {
   transform: scale(0.96);
 }
 
-.store-assistant .sa-launch[aria-expanded="true"] {
+.store-assistant .sa-launch[aria-expanded="true"],
+.floating-actions .sa-launch[aria-expanded="true"] {
   visibility: hidden;
 }
 
-.store-assistant .sa-launch-mark {
+.store-assistant .sa-launch-mark,
+.floating-actions .sa-launch .sa-launch-mark {
   display: grid;
   place-items: center;
   width: 100%;
@@ -95,9 +108,15 @@
   color: #fff;
 }
 
-.store-assistant .sa-launch-mark svg {
-  width: 26px;
-  height: 26px;
+.store-assistant .sa-launch-mark svg,
+.floating-actions .sa-launch svg {
+  width: 25px;
+  height: 25px;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .store-assistant .sa-mark {
@@ -120,7 +139,7 @@
 /* Dialog Panel */
 .store-assistant .sa-panel {
   position: fixed;
-  inset: auto max(22px, env(safe-area-inset-right)) calc(22px + env(safe-area-inset-bottom)) auto;
+  inset: auto auto calc(22px + env(safe-area-inset-bottom)) max(22px, env(safe-area-inset-left));
   margin: 0;
   padding: 0;
   width: min(430px, calc(100vw - 32px));
@@ -568,18 +587,26 @@
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
-@media (max-width: 560px) {
-  .store-assistant .sa-launch {
-    right: 16px;
+@media (max-width: 768px) {
+  .store-assistant .sa-launch,
+  .floating-actions .sa-launch {
+    width: 48px;
+    height: 48px;
+  }
+  .store-assistant .sa-launch:not(.sa-launch-docked) {
+    left: 16px;
     bottom: calc(16px + env(safe-area-inset-bottom));
-    width: 52px;
-    height: 52px;
   }
-  .store-assistant .sa-launch-mark svg {
-    width: 23px;
-    height: 23px;
+  .store-assistant .sa-launch-mark svg,
+  .floating-actions .sa-launch svg {
+    width: 22px;
+    height: 22px;
   }
+}
+
+@media (max-width: 560px) {
   .store-assistant .sa-panel {
+    left: 0;
     right: 0;
     bottom: 0;
     width: 100%;

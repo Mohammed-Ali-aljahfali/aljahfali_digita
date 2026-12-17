@@ -12,7 +12,8 @@ const forbiddenPatterns = [
   { re: /wallets-hub|wallets-dashboard|wallets-directory|wallet\.html|pay\.html|اجمع محافظك/i, label: 'removed wallets reference' },
   { re: /supabase\.min\.js|supabase-client\.js|supabase\.co|sb_publishable_|sb_secret_|gsk_/i, label: 'database or secret key reference' },
   { re: /ADMIN_PIN/i, label: 'legacy client PIN' },
-  { re: /cart\.html|checkout\.html|login\.html|account\.html|admin\.html/i, label: 'removed commerce/account page link' }
+  { re: /cart\.html|checkout\.html|login\.html|account\.html|admin\.html/i, label: 'removed commerce/account page link' },
+  { re: /floating-btn\s+tg/i, label: 'removed floating Telegram button' }
 ];
 
 for (const file of htmlFiles) {
@@ -62,6 +63,9 @@ for (const p of products) {
   if (!fs.existsSync(p.icon)) errors.push(`${p.id}: missing icon ${p.icon}`);
   if ('prices' in p || 'previous_prices' in p || 'compare_at_prices' in p) {
     errors.push(`${p.id}: catalog still contains price field`);
+  }
+  if (/مضمون|ضمان كامل/.test(JSON.stringify(p))) {
+    errors.push(`${p.id}: catalog still contains forbidden guarantee label`);
   }
 }
 
