@@ -13,7 +13,8 @@ const forbiddenPatterns = [
   { re: /supabase\.min\.js|supabase-client\.js|supabase\.co|sb_publishable_|sb_secret_|gsk_/i, label: 'database or secret key reference' },
   { re: /ADMIN_PIN/i, label: 'legacy client PIN' },
   { re: /cart\.html|checkout\.html|login\.html|account\.html|admin\.html/i, label: 'removed commerce/account page link' },
-  { re: /floating-btn\s+tg/i, label: 'removed floating Telegram button' }
+  { re: /floating-btn\s+tg/i, label: 'removed floating Telegram button' },
+  { re: /https?:\/\/t\.me\/|AljahfaliDigitalBot|Mohammed_Ali_Aljahfali|btn-telegram|social-btn\s+telegram/i, label: 'removed Telegram contact link or button' }
 ];
 
 for (const file of htmlFiles) {

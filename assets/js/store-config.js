@@ -5,6 +5,5 @@ window.ALJAHFALI_CONFIG = Object.freeze({
   supportPhone: '967782611415',
   supportDisplayPhone: '782611415',
   supportEmail: 'aljahfalisolutiondigital@gmail.com',
-  telegramBot: 'https://t.me/AljahfaliDigitalBot',
   assistant: Object.freeze({ enabled: true })
 });

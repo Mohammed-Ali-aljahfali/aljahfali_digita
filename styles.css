@@ -337,17 +337,6 @@ button {
   box-shadow: 0 14px 30px rgba(22, 163, 74, 0.38);
 }
 
-.btn-telegram {
-  background: #0284c7;
-  color: #fff;
-  box-shadow: 0 10px 24px rgba(2, 132, 199, 0.24);
-}
-
-.btn-telegram:hover {
-  background: #0369a1;
-  transform: translateY(-2px);
-}
-
 .btn-block {
   width: 100%;
 }
@@ -1682,7 +1671,7 @@ button {
 
 .form-actions {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 12px;
   margin-top: 8px;
 }
@@ -1805,7 +1794,6 @@ button {
 }
 
 .social-btn.whatsapp:hover { background: #25d366; }
-.social-btn.telegram:hover { background: #0088cc; }
 .social-btn.phone:hover { background: var(--blue); }
 .social-btn.email:hover { background: #ea4335; }
 .social-btn.facebook:hover { background: #1877f2; }

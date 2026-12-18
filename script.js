@@ -55,7 +55,7 @@
     window.open(url, '_blank', 'noopener,noreferrer');
   }
 
-  // Contact forms handler — builds a WhatsApp or Telegram message locally (no database).
+  // Contact forms handler — builds a WhatsApp message locally (no database).
   document.querySelectorAll('.contact-form').forEach(form => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -79,30 +79,11 @@
       text += '------------------------------------------\n';
       text += 'تم الإرسال من موقع: aljahfalidigital.com';
 
-      const submitter = e.submitter;
-      const action = submitter ? submitter.getAttribute('data-action') : 'whatsapp';
       const note = form.querySelector('.form-note') || document.getElementById('formNote');
-
-      if (action === 'telegram') {
-        const tgUrl = 'https://t.me/AljahfaliDigitalBot';
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(() => {
-            if (note) note.textContent = 'تم نسخ تفاصيل طلبك تلقائياً! سيفتح تليجرام الآن، يرجى لصق الرسالة وإرسالها للبوت.';
-            setTimeout(() => openExternalSafe(tgUrl), 1200);
-          }).catch(() => {
-            if (note) note.textContent = 'يرجى فتح تليجرام ومراسلة البوت @AljahfaliDigitalBot مباشرة.';
-            openExternalSafe(tgUrl);
-          });
-        } else {
-          if (note) note.textContent = 'سيفتح تليجرام الآن لمراسلة البوت @AljahfaliDigitalBot.';
-          openExternalSafe(tgUrl);
-        }
-      } else {
-        const supportPhone = window.ALJAHFALI_CONFIG?.supportPhone || '967782611415';
-        const url = `https://wa.me/${supportPhone}?text=${encodeURIComponent(text)}`;
-        if (note) note.textContent = 'تم تجهيز رسالتك، سيتم فتح واتساب لإرسال الطلب.';
-        openExternalSafe(url);
-      }
+      const supportPhone = window.ALJAHFALI_CONFIG?.supportPhone || '967782611415';
+      const url = `https://wa.me/${supportPhone}?text=${encodeURIComponent(text)}`;
+      if (note) note.textContent = 'تم تجهيز رسالتك، سيتم فتح واتساب لإرسال الطلب.';
+      openExternalSafe(url);
     });
   });
 
